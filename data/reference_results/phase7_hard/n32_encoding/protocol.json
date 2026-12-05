@@ -1,0 +1,49 @@
+{
+  "status": "FROZEN",
+  "grid": {
+    "A_factor": [
+      1,
+      2
+    ],
+    "lam1": [
+      0.5,
+      1,
+      2,
+      4
+    ],
+    "lam2": [
+      0.5,
+      1,
+      2,
+      4,
+      8
+    ]
+  },
+  "selection": "maximize all-ground-optimal cases; then mean (best non-optimal - best optimal) energy gap; then minimize maximum absolute QUBO coefficient",
+  "validation_levels": [
+    "L0",
+    "L1",
+    "L2"
+  ],
+  "enumeration_max_qubits": 22,
+  "sources_sha256": {
+    "experiments\\hard\\encoding.py": "870a90ab991b4f47716c182113ef7b2a65b86e71d2a624f0c97629d23f842d68",
+    "data\\benchmarks\\nt409_hard_v1\\validation.json": "935b58da98ab1a1b9089acaefad87a476d26e90761f3a60116a6fec75919fce6",
+    "data\\benchmarks\\nt409_hard_v1\\dataset.json": "d8ba03c7aae13fe43fbb301e7df80a1dcd59aa3b6d704bf3f670712fbcb1b87a"
+  },
+  "package_versions": {
+    "numpy": "2.5.4",
+    "qiskit": "2.6.0",
+    "qiskit-optimization": "0.7.0"
+  },
+  "choice": {
+    "A": 4,
+    "lam1": 4,
+    "lam2": 8
+  },
+  "validation_cases": 120,
+  "validation_ground_optimal": 118,
+  "validation_mean_gap": 0.7770886729245315,
+  "max_abs_coefficient": 191.50222222222226,
+  "tune_seconds": 41.307
+}
