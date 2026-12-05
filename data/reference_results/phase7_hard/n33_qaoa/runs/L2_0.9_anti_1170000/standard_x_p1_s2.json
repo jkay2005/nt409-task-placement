@@ -1,0 +1,238 @@
+{
+  "tier": 1,
+  "case": "L2_0.9_anti_1170000",
+  "variant": "standard_x",
+  "p": 1,
+  "seed": 2,
+  "status": "done",
+  "history": [
+    {
+      "eval": 1,
+      "energy": 192.69480940711043,
+      "seconds": 0.06324790000053326
+    },
+    {
+      "eval": 2,
+      "energy": 129.7429257249298,
+      "seconds": 0.06579150000015943
+    },
+    {
+      "eval": 3,
+      "energy": 119.96402811155357,
+      "seconds": 0.06860140000026149
+    },
+    {
+      "eval": 4,
+      "energy": 113.27844784512789,
+      "seconds": 0.05870210000011866
+    },
+    {
+      "eval": 5,
+      "energy": 100.30943956842002,
+      "seconds": 0.06538820000059786
+    },
+    {
+      "eval": 6,
+      "energy": 86.10749962064196,
+      "seconds": 0.06624680000004446
+    },
+    {
+      "eval": 7,
+      "energy": 93.77319260574254,
+      "seconds": 0.06381250000049477
+    },
+    {
+      "eval": 8,
+      "energy": 78.91138943940851,
+      "seconds": 0.06759789999978238
+    },
+    {
+      "eval": 9,
+      "energy": 89.36165550131503,
+      "seconds": 0.0665963000001284
+    },
+    {
+      "eval": 10,
+      "energy": 90.01748076816965,
+      "seconds": 0.06663729999945645
+    },
+    {
+      "eval": 11,
+      "energy": 91.28479447277056,
+      "seconds": 0.06434619999981805
+    },
+    {
+      "eval": 12,
+      "energy": 82.77444062635976,
+      "seconds": 0.06703809999999066
+    },
+    {
+      "eval": 13,
+      "energy": 77.19360857645334,
+      "seconds": 0.06856940000034228
+    },
+    {
+      "eval": 14,
+      "energy": 79.8149976885099,
+      "seconds": 0.06291039999996428
+    },
+    {
+      "eval": 15,
+      "energy": 77.57765925716721,
+      "seconds": 0.06588460000057239
+    },
+    {
+      "eval": 16,
+      "energy": 77.0128623257093,
+      "seconds": 0.06648710000081337
+    },
+    {
+      "eval": 17,
+      "energy": 77.29333945565271,
+      "seconds": 0.05788940000002185
+    },
+    {
+      "eval": 18,
+      "energy": 77.08466291308878,
+      "seconds": 0.05755070000031992
+    },
+    {
+      "eval": 19,
+      "energy": 77.07172920080072,
+      "seconds": 0.06379220000053465
+    },
+    {
+      "eval": 20,
+      "energy": 76.94717517571686,
+      "seconds": 0.05858710000029532
+    },
+    {
+      "eval": 21,
+      "energy": 76.95726112354554,
+      "seconds": 0.0659817000005205
+    },
+    {
+      "eval": 22,
+      "energy": 76.94710735586833,
+      "seconds": 0.0663009999998394
+    },
+    {
+      "eval": 23,
+      "energy": 76.94264049065067,
+      "seconds": 0.06708900000012363
+    },
+    {
+      "eval": 24,
+      "energy": 76.95062625676663,
+      "seconds": 0.060591999999815016
+    },
+    {
+      "eval": 25,
+      "energy": 76.94251671975161,
+      "seconds": 0.06609990000015387
+    },
+    {
+      "eval": 26,
+      "energy": 76.94282614165553,
+      "seconds": 0.06051819999993313
+    },
+    {
+      "eval": 27,
+      "energy": 76.94252104407883,
+      "seconds": 0.06630070000028354
+    },
+    {
+      "eval": 28,
+      "energy": 76.94257935043372,
+      "seconds": 0.06849270000020624
+    },
+    {
+      "eval": 29,
+      "energy": 76.94256335490542,
+      "seconds": 0.06660420000025624
+    },
+    {
+      "eval": 30,
+      "energy": 76.942533541598,
+      "seconds": 0.06361779999951978
+    },
+    {
+      "eval": 31,
+      "energy": 76.9425173934919,
+      "seconds": 0.06692349999957514
+    },
+    {
+      "eval": 32,
+      "energy": 76.94251691474518,
+      "seconds": 0.05449339999995573
+    },
+    {
+      "eval": 33,
+      "energy": 76.94251750272741,
+      "seconds": 0.06475289999980305
+    },
+    {
+      "eval": 34,
+      "energy": 76.94251606968034,
+      "seconds": 0.06683969999994588
+    },
+    {
+      "eval": 35,
+      "energy": 76.94251665174171,
+      "seconds": 0.05796069999996689
+    }
+  ],
+  "qubits": 19,
+  "depth": 36,
+  "gate_counts": {
+    "rzz": 152,
+    "h": 19,
+    "rz": 19,
+    "rx": 19
+  },
+  "scaling": {
+    "method": "max_abs",
+    "scale": 17.033333333333335,
+    "raw_max_abs_coefficient": 17.033333333333335,
+    "execution_max_abs_coefficient": 1.0
+  },
+  "simulator": "AerSimulator statevector probabilities",
+  "p_domain": 0.10011291503974012,
+  "p_feasible": 0.0002746581756600067,
+  "p_opt": 0.0002746581756600067,
+  "p_ground": 1.1444062359827713e-05,
+  "p_opt_given_feasible": 1.0,
+  "amplification_vs_uniform": 0.9999999000030111,
+  "amplification_vs_uniform_feasible": 1.0,
+  "point": [
+    3.1415930279483475,
+    5.442186515294575
+  ],
+  "nfev": 35,
+  "shot_index": 475447,
+  "placement": [
+    2,
+    1,
+    2,
+    0,
+    1,
+    0,
+    0,
+    1
+  ],
+  "hosts": null,
+  "feasible": false,
+  "optimal": false,
+  "milp_hosts": 3,
+  "best_shot_hosts": null,
+  "energy": 4.486703397612489,
+  "optimizer_stop": {
+    "status": 0,
+    "success": true,
+    "message": "Return from COBYLA because the trust region radius reaches its lower bound.",
+    "nfev": 35
+  },
+  "time_s": 2.6801326000004337,
+  "peak_rss_mb": 276.43359375,
+  "attempt": 1
+}
