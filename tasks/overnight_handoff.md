@@ -15,12 +15,13 @@ File này là sổ tiến độ bền. Cập nhật sau mỗi bước. Phiên m�
 |---|---|---|---|
 | N31a | xong | fa615c8 | hình cũ vẽ lại |
 | N31 | xong | 2a30bba | nt409_hard_v1, 120 test + 200 val |
-| N32 | xong | (commit N32) | encoding.py, encoding_study.py, phase7_hard/n32_encoding |
-| N33b-build | Codex đang build (task n33b-build) | - | experiments/rl_hard, smoke timing |
+| N32 | xong | 2546869 | encoding.py, encoding_study.py, phase7_hard/n32_encoding |
+| N33b-build | xong | f70982d | rl_hard; smoke ~2-2.7 s/1000 steps; ước 9 run x 300k ≈ 2h |
 | Pilot | chờ | - | đo thời gian/eval và RSS Q-DW-UP 13/15/19 qubit |
-| N33 | chờ | - | QAOA p=1,2(,3), 5 seed, L0-L2 |
-| N33b | chờ | - | RL rl_hard, L0-L4 |
-| N34 | chờ | - | tractability |
+| N33-build | xong | e88daaa | pilot: tổng ETA 5 tầng ≈ 3.4h |
+| N33 | ĐANG CHẠY (chain, 22:21) | - | QAOA p=1,2(,3), 5 seed, L0-L2 |
+| N33b | chờ trong chain (sau N33) | - | RL rl_hard, L0-L4 |
+| N34 | Codex build (task n34-build); chain tự chạy nếu tractability.py đã commit | - | tractability |
 
 ## Prompt Codex
 Lưu ở `tasks/codex_prompt_<bước>.md`.
@@ -31,3 +32,10 @@ Lưu ở `tasks/codex_prompt_<bước>.md`.
 - P_uniform(opt) trên mọi bitstring: 0.015 / 0.010 / 0.0065 (L0/L1/L2).
 - P(opt | khả thi) khi lấy mẫu đều: 0.77 / 0.69 / 0.68. Baseline uniform-feasible rất mạnh; QAOA phải vượt mức này mới nói được "hơn random có mask".
 - Hệ số QUBO lớn nhất khoảng 191: N33 nên scale Ising (src/ising.scale_ising) trước COBYLA.
+
+## Chuỗi chạy đêm
+- Script: `tasks/overnight_chain.ps1`, chạy tách khỏi phiên Claude (Start-Process, PID 19432 lúc 22:21).
+- Log: `tasks/overnight_logs/chain.log` và một log cho mỗi stage.
+- Mỗi stage xong là tự commit local. Mất điện hoặc lỗi giữa chừng: chạy lại đúng script, các stage resume từ ledger/checkpoint.
+- Thứ tự: N33 run (cap 300') -> summarize -> commit -> N33b freeze/run (cap 240') -> evaluate -> commit -> N34 (nếu có) -> commit.
+- Sáng mai: gộp results.csv của N33 và N33b, vẽ bộ hình chuẩn, viết N33/N34 README và VALIDATION.
