@@ -1,0 +1,439 @@
+{
+  "seed": 70,
+  "split": "tune",
+  "tune_count": 80,
+  "steps": 100000,
+  "config": {
+    "eval_every": 5000
+  },
+  "baselines": {
+    "FirstFit": {
+      "valid_rate": 0.9375,
+      "optimal_rate": 0.65
+    },
+    "BFD": {
+      "valid_rate": 0.9,
+      "optimal_rate": 0.5
+    },
+    "random": {
+      "valid_rate": 0.774375,
+      "optimal_rate": 0.344
+    }
+  },
+  "agents": {
+    "linear_q": {
+      "evaluations": [
+        {
+          "step": 5000,
+          "valid_rate": 0.9,
+          "optimal_rate": 0.6875,
+          "mean_return": -3.1125
+        },
+        {
+          "step": 10000,
+          "valid_rate": 0.9,
+          "optimal_rate": 0.7,
+          "mean_return": -3.1
+        },
+        {
+          "step": 15000,
+          "valid_rate": 0.8875,
+          "optimal_rate": 0.7625,
+          "mean_return": -3.0625
+        },
+        {
+          "step": 20000,
+          "valid_rate": 0.8875,
+          "optimal_rate": 0.725,
+          "mean_return": -3.1
+        },
+        {
+          "step": 25000,
+          "valid_rate": 0.9,
+          "optimal_rate": 0.7625,
+          "mean_return": -3.0375
+        },
+        {
+          "step": 30000,
+          "valid_rate": 0.9,
+          "optimal_rate": 0.775,
+          "mean_return": -3.0125
+        },
+        {
+          "step": 35000,
+          "valid_rate": 0.9,
+          "optimal_rate": 0.8,
+          "mean_return": -2.9875
+        },
+        {
+          "step": 40000,
+          "valid_rate": 0.8875,
+          "optimal_rate": 0.775,
+          "mean_return": -3.05
+        },
+        {
+          "step": 45000,
+          "valid_rate": 0.9,
+          "optimal_rate": 0.7875,
+          "mean_return": -3.0
+        },
+        {
+          "step": 50000,
+          "valid_rate": 0.8875,
+          "optimal_rate": 0.7,
+          "mean_return": -3.125
+        },
+        {
+          "step": 55000,
+          "valid_rate": 0.8875,
+          "optimal_rate": 0.7125,
+          "mean_return": -3.1125
+        },
+        {
+          "step": 60000,
+          "valid_rate": 0.9125,
+          "optimal_rate": 0.75,
+          "mean_return": -3.0
+        },
+        {
+          "step": 65000,
+          "valid_rate": 0.9125,
+          "optimal_rate": 0.7625,
+          "mean_return": -2.9875
+        },
+        {
+          "step": 70000,
+          "valid_rate": 0.9,
+          "optimal_rate": 0.7625,
+          "mean_return": -3.0375
+        },
+        {
+          "step": 75000,
+          "valid_rate": 0.8875,
+          "optimal_rate": 0.75,
+          "mean_return": -3.0875
+        },
+        {
+          "step": 80000,
+          "valid_rate": 0.925,
+          "optimal_rate": 0.8,
+          "mean_return": -2.925
+        },
+        {
+          "step": 85000,
+          "valid_rate": 0.925,
+          "optimal_rate": 0.775,
+          "mean_return": -2.9375
+        },
+        {
+          "step": 90000,
+          "valid_rate": 0.8875,
+          "optimal_rate": 0.7375,
+          "mean_return": -3.1
+        },
+        {
+          "step": 95000,
+          "valid_rate": 0.9,
+          "optimal_rate": 0.7875,
+          "mean_return": -3.025
+        },
+        {
+          "step": 100000,
+          "valid_rate": 0.925,
+          "optimal_rate": 0.775,
+          "mean_return": -2.9375
+        }
+      ],
+      "wall_seconds": 159.8608576000006,
+      "environment_steps": 100000,
+      "config": {
+        "eval_every": 5000,
+        "gamma": 1.0,
+        "epsilon_start": 1.0,
+        "epsilon_end": 0.05,
+        "epsilon_half_fraction": 0.5,
+        "linear_lr": 0.03,
+        "linear_lr_decay": 0.9
+      }
+    },
+    "dqn": {
+      "evaluations": [
+        {
+          "step": 5000,
+          "valid_rate": 0.875,
+          "optimal_rate": 0.65,
+          "mean_return": -3.225
+        },
+        {
+          "step": 10000,
+          "valid_rate": 0.8875,
+          "optimal_rate": 0.625,
+          "mean_return": -3.2
+        },
+        {
+          "step": 15000,
+          "valid_rate": 0.875,
+          "optimal_rate": 0.65,
+          "mean_return": -3.2375
+        },
+        {
+          "step": 20000,
+          "valid_rate": 0.8875,
+          "optimal_rate": 0.6625,
+          "mean_return": -3.175
+        },
+        {
+          "step": 25000,
+          "valid_rate": 0.9,
+          "optimal_rate": 0.7,
+          "mean_return": -3.1
+        },
+        {
+          "step": 30000,
+          "valid_rate": 0.8875,
+          "optimal_rate": 0.675,
+          "mean_return": -3.1625
+        },
+        {
+          "step": 35000,
+          "valid_rate": 0.9125,
+          "optimal_rate": 0.7125,
+          "mean_return": -3.0375
+        },
+        {
+          "step": 40000,
+          "valid_rate": 0.875,
+          "optimal_rate": 0.6875,
+          "mean_return": -3.175
+        },
+        {
+          "step": 45000,
+          "valid_rate": 0.8625,
+          "optimal_rate": 0.675,
+          "mean_return": -3.225
+        },
+        {
+          "step": 50000,
+          "valid_rate": 0.925,
+          "optimal_rate": 0.7125,
+          "mean_return": -3.0125
+        },
+        {
+          "step": 55000,
+          "valid_rate": 0.8625,
+          "optimal_rate": 0.725,
+          "mean_return": -3.175
+        },
+        {
+          "step": 60000,
+          "valid_rate": 0.875,
+          "optimal_rate": 0.7125,
+          "mean_return": -3.1625
+        },
+        {
+          "step": 65000,
+          "valid_rate": 0.9,
+          "optimal_rate": 0.725,
+          "mean_return": -3.0625
+        },
+        {
+          "step": 70000,
+          "valid_rate": 0.925,
+          "optimal_rate": 0.7375,
+          "mean_return": -2.9875
+        },
+        {
+          "step": 75000,
+          "valid_rate": 0.9125,
+          "optimal_rate": 0.6875,
+          "mean_return": -3.0625
+        },
+        {
+          "step": 80000,
+          "valid_rate": 0.9375,
+          "optimal_rate": 0.8,
+          "mean_return": -2.8875
+        },
+        {
+          "step": 85000,
+          "valid_rate": 0.9375,
+          "optimal_rate": 0.7625,
+          "mean_return": -2.9125
+        },
+        {
+          "step": 90000,
+          "valid_rate": 0.925,
+          "optimal_rate": 0.7875,
+          "mean_return": -2.925
+        },
+        {
+          "step": 95000,
+          "valid_rate": 0.925,
+          "optimal_rate": 0.775,
+          "mean_return": -2.9375
+        },
+        {
+          "step": 100000,
+          "valid_rate": 0.9375,
+          "optimal_rate": 0.775,
+          "mean_return": -2.9125
+        }
+      ],
+      "wall_seconds": 184.89638550000018,
+      "environment_steps": 100000,
+      "config": {
+        "eval_every": 5000,
+        "gamma": 1.0,
+        "epsilon_start": 1.0,
+        "epsilon_end": 0.05,
+        "epsilon_half_fraction": 0.5,
+        "dqn_lr": 0.001,
+        "dqn_replay": 50000,
+        "dqn_batch": 128,
+        "dqn_warmup": 1000,
+        "dqn_update_every": 2,
+        "dqn_target_sync": 500
+      }
+    },
+    "ppo": {
+      "evaluations": [
+        {
+          "step": 5000,
+          "valid_rate": 0.725,
+          "optimal_rate": 0.2625,
+          "mean_return": -4.075
+        },
+        {
+          "step": 10000,
+          "valid_rate": 0.75,
+          "optimal_rate": 0.275,
+          "mean_return": -3.9625
+        },
+        {
+          "step": 15000,
+          "valid_rate": 0.7625,
+          "optimal_rate": 0.4875,
+          "mean_return": -3.7125
+        },
+        {
+          "step": 20000,
+          "valid_rate": 0.825,
+          "optimal_rate": 0.55,
+          "mean_return": -3.4625
+        },
+        {
+          "step": 25000,
+          "valid_rate": 0.7875,
+          "optimal_rate": 0.5125,
+          "mean_return": -3.6
+        },
+        {
+          "step": 30000,
+          "valid_rate": 0.8125,
+          "optimal_rate": 0.35,
+          "mean_return": -3.7
+        },
+        {
+          "step": 35000,
+          "valid_rate": 0.7875,
+          "optimal_rate": 0.5125,
+          "mean_return": -3.6
+        },
+        {
+          "step": 40000,
+          "valid_rate": 0.85,
+          "optimal_rate": 0.6125,
+          "mean_return": -3.325
+        },
+        {
+          "step": 45000,
+          "valid_rate": 0.825,
+          "optimal_rate": 0.575,
+          "mean_return": -3.425
+        },
+        {
+          "step": 50000,
+          "valid_rate": 0.8375,
+          "optimal_rate": 0.575,
+          "mean_return": -3.375
+        },
+        {
+          "step": 55000,
+          "valid_rate": 0.8375,
+          "optimal_rate": 0.625,
+          "mean_return": -3.3375
+        },
+        {
+          "step": 60000,
+          "valid_rate": 0.85,
+          "optimal_rate": 0.625,
+          "mean_return": -3.3125
+        },
+        {
+          "step": 65000,
+          "valid_rate": 0.85,
+          "optimal_rate": 0.6,
+          "mean_return": -3.325
+        },
+        {
+          "step": 70000,
+          "valid_rate": 0.8125,
+          "optimal_rate": 0.5625,
+          "mean_return": -3.475
+        },
+        {
+          "step": 75000,
+          "valid_rate": 0.8625,
+          "optimal_rate": 0.6125,
+          "mean_return": -3.2875
+        },
+        {
+          "step": 80000,
+          "valid_rate": 0.825,
+          "optimal_rate": 0.5875,
+          "mean_return": -3.4125
+        },
+        {
+          "step": 85000,
+          "valid_rate": 0.8125,
+          "optimal_rate": 0.575,
+          "mean_return": -3.4625
+        },
+        {
+          "step": 90000,
+          "valid_rate": 0.8125,
+          "optimal_rate": 0.5625,
+          "mean_return": -3.475
+        },
+        {
+          "step": 95000,
+          "valid_rate": 0.825,
+          "optimal_rate": 0.6,
+          "mean_return": -3.4
+        },
+        {
+          "step": 100000,
+          "valid_rate": 0.85,
+          "optimal_rate": 0.6,
+          "mean_return": -3.325
+        }
+      ],
+      "wall_seconds": 69.34953510000014,
+      "environment_steps": 100000,
+      "config": {
+        "eval_every": 5000,
+        "gamma": 1.0,
+        "ppo_lr": 0.0003,
+        "ppo_rollout": 2048,
+        "ppo_epochs": 4,
+        "ppo_batch": 256,
+        "ppo_entropy": 0.01,
+        "ppo_clip": 0.2,
+        "ppo_lambda": 0.95,
+        "ppo_value_coef": 0.5,
+        "ppo_grad_clip": 0.5,
+        "ppo_adv_epsilon": 1e-08
+      }
+    }
+  }
+}

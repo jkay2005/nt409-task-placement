@@ -1,0 +1,1509 @@
+{
+  "inputs_sha256": {
+    "protocol.json": "15a711097e0d4012a35c26d734bbbfa2ec7a23477c5e3dfb7a549bac734f56c1",
+    "splits.json": "cc369e1253c1e16421e3477cf2d714a3e111d6a9de3c2debaae6c6f2a250da81",
+    "training.json": "a2e5e06c0237507eeee07460ef40110cc7cb7f4107bcb9a5bec89aaa8645ace8",
+    "classical_comparison.csv": "3420553663d3327dff80abd192e1dbedcb5e81ff284fd964f6653ee368786472",
+    "quantum_comparison.csv": "98a219c9a51b179757cd420f3729cf0cceeb21172ac378390daf9b2741d12430",
+    "control_comparison.csv": "df28dea3a6231637ca9335073f08445395d3784069d6c0036f5dd44b0dd01300",
+    "checkpoints": {
+      "linear_q_s70.pt": "5ec5e7e796b56dc0026a00b199c577606fad80611a4465c280e087aaa4deddbb",
+      "linear_q_s71.pt": "417311d5320dca6e54acc500988bf488feef7564fec00d85975a869c1b728091",
+      "linear_q_s72.pt": "8349d0c0157d8b0cd46cca7eb3b6eee966b3da6dc3ff7dde6aaa43722d8fa1c8",
+      "linear_q_s73.pt": "bf70c148b0256abf3279a46a04b59e5cfa2fd29ea2982bb36108555737554c38",
+      "linear_q_s74.pt": "132db5f18a031df5cc8c33b722b718fb6084c8d7167dfbef083785648f193597",
+      "dqn_s70.pt": "9d4afded39918ff00073d20771cf44f596e79be3118af1639594f66d11daa7f4",
+      "dqn_s71.pt": "bf544534c8148b1c0babcf34d8a115b45d972657b8929e2d0885a6ada8442a60",
+      "dqn_s72.pt": "d32231843125d47216d05edaf2acbb6208324387325e2e868b136cc03813bc2e",
+      "dqn_s73.pt": "0603a9d788f20af2e14ace90ec5e904c70a491633241050cf47d3e254a6c11c8",
+      "dqn_s74.pt": "49c8799a4210e5e34886e2fd2dc0ef26eb2b6705bbcda99ac1acd132ba19f3b8",
+      "ppo_s70.pt": "8ad21cf66620dab0cdcddad117a1830dd489b3881dd4eb97fd07b890513de7cb",
+      "ppo_s71.pt": "ad87e1b6b03f99760a6eba56a12cb53762250b4647cd93a6d883f705a2658c26",
+      "ppo_s72.pt": "3482ad2a513ea32cf67f279d99c0942656d97fd1774592496833e1e99f9fd83b",
+      "ppo_s73.pt": "77dbf1b2e4aaf60c66c7e1658a3ca0a14b1be5cd1bff9889f4bb921322745452",
+      "ppo_s74.pt": "cf6cd5bbc904576e31a90b4b10668b3a897e00d02c069ed809476fcce159ba35"
+    },
+    "run_json": {
+      "linear_q_s70.json": "d5ef3737ea3a936cbb9a8bfacd2dc5649fb3f7e79bcf4e7700bbca661081bd8b",
+      "linear_q_s71.json": "c3593565d100d5c126f90ebfa721199349dfc5c997fa50871d7562d881b063d1",
+      "linear_q_s72.json": "115447347952337d7d57ce4a9674757b4a436e6f1dd896ba4ead26a4620937df",
+      "linear_q_s73.json": "76abe3b1364d45398ebafd2ac479d869babc34e242099c06034e5a5c45b18ccd",
+      "linear_q_s74.json": "55162d3172cbb6fba1426dbe5ea755b1d296edf462a82ed28a4840482af48410",
+      "dqn_s70.json": "d449aad8317bcc0ec5fea57860bb4d08a67af9ea87165d3f43a3c97eec04a24e",
+      "dqn_s71.json": "84fcc3b2bc503ba7c6db57f204a34661547d45a5742c8608cddcfd46feea9b85",
+      "dqn_s72.json": "1780c4222f9124e427b503f2e4fca81ecb5307b6dd3ddb38d3db529826e9e688",
+      "dqn_s73.json": "517f355ad101f70ba9844b7ed199141da0e112a0da6015fc906d8ad9cfdb41a0",
+      "dqn_s74.json": "748a7dcb3c378cff725af58d399edda342f58ce147b7b283c3843bf655a4ebe7",
+      "ppo_s70.json": "1aff8a6cf1f10abbb2c95bd28846876ec71954494cc72e91e8ba9a05ac0753e5",
+      "ppo_s71.json": "48d5e84f4d1c0293fa7f51e664b3782394f4839e725cf98914d34b65df611661",
+      "ppo_s72.json": "afeace7bae29ce333d091a72be5f84ebe4098637e5e083b15eb4a00f45250d8b",
+      "ppo_s73.json": "0e8650c8775c69be78ba09e6741452fca599df7a7ec19e67573fb9b60cadf489",
+      "ppo_s74.json": "e425ae496e2fa4a3a1bbfe203b17187712fab94c92c3022a0bc8d88914aea46f"
+    }
+  },
+  "train_cost": {
+    "parallel_workers": 4,
+    "train_seconds": {
+      "dqn_s70": 1321.5464364,
+      "dqn_s71": 1304.6524944000012,
+      "dqn_s72": 1314.6461102000012,
+      "dqn_s73": 1326.2669566999994,
+      "dqn_s74": 1306.301495400001,
+      "linear_q_s70": 683.6573087000006,
+      "linear_q_s71": 710.8941133999997,
+      "linear_q_s72": 684.5384486000021,
+      "linear_q_s73": 674.3927188000016,
+      "linear_q_s74": 674.874068699999,
+      "ppo_s70": 370.06059989999994,
+      "ppo_s71": 361.9439859000049,
+      "ppo_s72": 332.2540484000019,
+      "ppo_s73": 325.8913937999987,
+      "ppo_s74": 321.93452480000633
+    }
+  },
+  "heldout": {
+    "FirstFit": {
+      "valid_count": 70,
+      "optimal_count": 45,
+      "mean_gap_valid": 0.35714285714285715,
+      "strata": {
+        "2_loose": 10,
+        "2_tight": 5,
+        "3_loose": 19,
+        "3_tight": 11
+      },
+      "ci95": [
+        0.4534113429694972,
+        0.6658613908385618
+      ]
+    },
+    "BFD": {
+      "valid_count": 75,
+      "optimal_count": 40,
+      "mean_gap_valid": 0.4666666666666667,
+      "strata": {
+        "2_loose": 4,
+        "2_tight": 0,
+        "3_loose": 20,
+        "3_tight": 16
+      },
+      "ci95": [
+        0.3929741508611972,
+        0.6070258491388028
+      ]
+    },
+    "MILP": {
+      "valid_count": 80,
+      "optimal_count": 80,
+      "mean_gap_valid": 0.0,
+      "strata": {
+        "2_loose": 20,
+        "2_tight": 20,
+        "3_loose": 20,
+        "3_tight": 20
+      },
+      "ci95": [
+        0.9541818704644728,
+        0.9999999999999999
+      ]
+    },
+    "linear_q_s70": {
+      "valid_count": 72,
+      "optimal_count": 60,
+      "mean_gap_valid": 0.16666666666666666,
+      "strata": {
+        "2_loose": 19,
+        "2_tight": 8,
+        "3_loose": 18,
+        "3_tight": 15
+      },
+      "ci95": [
+        0.6451532538076602,
+        0.8319376814245761
+      ]
+    },
+    "linear_q_s71": {
+      "valid_count": 75,
+      "optimal_count": 63,
+      "mean_gap_valid": 0.16,
+      "strata": {
+        "2_loose": 18,
+        "2_tight": 9,
+        "3_loose": 19,
+        "3_tight": 17
+      },
+      "ci95": [
+        0.6857784426940333,
+        0.8628761328230384
+      ]
+    },
+    "linear_q_s72": {
+      "valid_count": 76,
+      "optimal_count": 64,
+      "mean_gap_valid": 0.15789473684210525,
+      "strata": {
+        "2_loose": 18,
+        "2_tight": 9,
+        "3_loose": 20,
+        "3_tight": 17
+      },
+      "ci95": [
+        0.6995375627182917,
+        0.8729715595603921
+      ]
+    },
+    "linear_q_s73": {
+      "valid_count": 76,
+      "optimal_count": 64,
+      "mean_gap_valid": 0.15789473684210525,
+      "strata": {
+        "2_loose": 18,
+        "2_tight": 9,
+        "3_loose": 20,
+        "3_tight": 17
+      },
+      "ci95": [
+        0.6995375627182917,
+        0.8729715595603921
+      ]
+    },
+    "linear_q_s74": {
+      "valid_count": 71,
+      "optimal_count": 59,
+      "mean_gap_valid": 0.16901408450704225,
+      "strata": {
+        "2_loose": 19,
+        "2_tight": 8,
+        "3_loose": 17,
+        "3_tight": 15
+      },
+      "ci95": [
+        0.6318104033557184,
+        0.8214259851149064
+      ]
+    },
+    "dqn_s70": {
+      "valid_count": 76,
+      "optimal_count": 56,
+      "mean_gap_valid": 0.2631578947368421,
+      "strata": {
+        "2_loose": 13,
+        "2_tight": 7,
+        "3_loose": 20,
+        "3_tight": 16
+      },
+      "ci95": [
+        0.5923184607866026,
+        0.7893542873991866
+      ]
+    },
+    "dqn_s71": {
+      "valid_count": 77,
+      "optimal_count": 66,
+      "mean_gap_valid": 0.14285714285714285,
+      "strata": {
+        "2_loose": 16,
+        "2_tight": 13,
+        "3_loose": 20,
+        "3_tight": 17
+      },
+      "ci95": [
+        0.7274245802116865,
+        0.8927936355902206
+      ]
+    },
+    "dqn_s72": {
+      "valid_count": 76,
+      "optimal_count": 59,
+      "mean_gap_valid": 0.2236842105263158,
+      "strata": {
+        "2_loose": 14,
+        "2_tight": 8,
+        "3_loose": 20,
+        "3_tight": 17
+      },
+      "ci95": [
+        0.6318104033557184,
+        0.8214259851149064
+      ]
+    },
+    "dqn_s73": {
+      "valid_count": 75,
+      "optimal_count": 65,
+      "mean_gap_valid": 0.13333333333333333,
+      "strata": {
+        "2_loose": 17,
+        "2_tight": 13,
+        "3_loose": 20,
+        "3_tight": 15
+      },
+      "ci95": [
+        0.7134167737100688,
+        0.8829468953302267
+      ]
+    },
+    "dqn_s74": {
+      "valid_count": 76,
+      "optimal_count": 61,
+      "mean_gap_valid": 0.19736842105263158,
+      "strata": {
+        "2_loose": 18,
+        "2_tight": 7,
+        "3_loose": 20,
+        "3_tight": 16
+      },
+      "ci95": [
+        0.6585922106615945,
+        0.8423532713322537
+      ]
+    },
+    "ppo_s70": {
+      "valid_count": 72,
+      "optimal_count": 59,
+      "mean_gap_valid": 0.18055555555555555,
+      "strata": {
+        "2_loose": 14,
+        "2_tight": 12,
+        "3_loose": 20,
+        "3_tight": 13
+      },
+      "ci95": [
+        0.6318104033557184,
+        0.8214259851149064
+      ]
+    },
+    "ppo_s71": {
+      "valid_count": 76,
+      "optimal_count": 62,
+      "mean_gap_valid": 0.18421052631578946,
+      "strata": {
+        "2_loose": 16,
+        "2_tight": 10,
+        "3_loose": 20,
+        "3_tight": 16
+      },
+      "ci95": [
+        0.6721321021639265,
+        0.8526679265915337
+      ]
+    },
+    "ppo_s72": {
+      "valid_count": 76,
+      "optimal_count": 54,
+      "mean_gap_valid": 0.2894736842105263,
+      "strata": {
+        "2_loose": 14,
+        "2_tight": 4,
+        "3_loose": 19,
+        "3_tight": 17
+      },
+      "ci95": [
+        0.5664052731061473,
+        0.7675583815564182
+      ]
+    },
+    "ppo_s73": {
+      "valid_count": 76,
+      "optimal_count": 57,
+      "mean_gap_valid": 0.25,
+      "strata": {
+        "2_loose": 15,
+        "2_tight": 6,
+        "3_loose": 20,
+        "3_tight": 16
+      },
+      "ci95": [
+        0.6053965378701002,
+        0.8001307570773007
+      ]
+    },
+    "ppo_s74": {
+      "valid_count": 71,
+      "optimal_count": 56,
+      "mean_gap_valid": 0.2112676056338028,
+      "strata": {
+        "2_loose": 15,
+        "2_tight": 9,
+        "3_loose": 20,
+        "3_tight": 12
+      },
+      "ci95": [
+        0.5923184607866026,
+        0.7893542873991866
+      ]
+    },
+    "random": {
+      "valid_count": 62.61980770574226,
+      "optimal_count": 27.28052306517947,
+      "mean_gap_valid": 0.5643467448291464,
+      "strata": {
+        "2_loose": 1.4847883486540894,
+        "2_tight": 0.5641055378704188,
+        "3_loose": 15.613303413958176,
+        "3_tight": 9.618325764696795
+      },
+      "ci95": null
+    },
+    "linear_q": {
+      "per_seed_optimal_counts": {
+        "70": 60.0,
+        "71": 63.0,
+        "72": 64.0,
+        "73": 64.0,
+        "74": 59.0
+      },
+      "per_seed_valid_counts": {
+        "70": 72.0,
+        "71": 75.0,
+        "72": 76.0,
+        "73": 76.0,
+        "74": 71.0
+      },
+      "valid_count": 74.0,
+      "optimal_count": 62.0,
+      "mean_gap_valid": 0.16216216216216217,
+      "median_optimal_count": 63.0,
+      "mean_optimal_count": 62.0,
+      "median_valid_count": 75.0,
+      "mean_valid_count": 74.0,
+      "strata": {
+        "2_loose": {
+          "per_seed": {
+            "70": 19,
+            "71": 18,
+            "72": 18,
+            "73": 18,
+            "74": 19
+          },
+          "median": 18.0,
+          "mean": 18.4
+        },
+        "2_tight": {
+          "per_seed": {
+            "70": 8,
+            "71": 9,
+            "72": 9,
+            "73": 9,
+            "74": 8
+          },
+          "median": 9.0,
+          "mean": 8.6
+        },
+        "3_loose": {
+          "per_seed": {
+            "70": 18,
+            "71": 19,
+            "72": 20,
+            "73": 20,
+            "74": 17
+          },
+          "median": 19.0,
+          "mean": 18.8
+        },
+        "3_tight": {
+          "per_seed": {
+            "70": 15,
+            "71": 17,
+            "72": 17,
+            "73": 17,
+            "74": 15
+          },
+          "median": 17.0,
+          "mean": 16.2
+        }
+      },
+      "ci95": [
+        0.6875,
+        0.8574999999999999
+      ]
+    },
+    "dqn": {
+      "per_seed_optimal_counts": {
+        "70": 56.0,
+        "71": 66.0,
+        "72": 59.0,
+        "73": 65.0,
+        "74": 61.0
+      },
+      "per_seed_valid_counts": {
+        "70": 76.0,
+        "71": 77.0,
+        "72": 76.0,
+        "73": 75.0,
+        "74": 76.0
+      },
+      "valid_count": 76.0,
+      "optimal_count": 61.4,
+      "mean_gap_valid": 0.19210526315789472,
+      "median_optimal_count": 61.0,
+      "mean_optimal_count": 61.4,
+      "median_valid_count": 76.0,
+      "mean_valid_count": 76.0,
+      "strata": {
+        "2_loose": {
+          "per_seed": {
+            "70": 13,
+            "71": 16,
+            "72": 14,
+            "73": 17,
+            "74": 18
+          },
+          "median": 16.0,
+          "mean": 15.6
+        },
+        "2_tight": {
+          "per_seed": {
+            "70": 7,
+            "71": 13,
+            "72": 8,
+            "73": 13,
+            "74": 7
+          },
+          "median": 8.0,
+          "mean": 9.6
+        },
+        "3_loose": {
+          "per_seed": {
+            "70": 20,
+            "71": 20,
+            "72": 20,
+            "73": 20,
+            "74": 20
+          },
+          "median": 20.0,
+          "mean": 20.0
+        },
+        "3_tight": {
+          "per_seed": {
+            "70": 16,
+            "71": 17,
+            "72": 17,
+            "73": 15,
+            "74": 16
+          },
+          "median": 16.0,
+          "mean": 16.2
+        }
+      },
+      "ci95": [
+        0.7025,
+        0.8275
+      ]
+    },
+    "ppo": {
+      "per_seed_optimal_counts": {
+        "70": 59.0,
+        "71": 62.0,
+        "72": 54.0,
+        "73": 57.0,
+        "74": 56.0
+      },
+      "per_seed_valid_counts": {
+        "70": 72.0,
+        "71": 76.0,
+        "72": 76.0,
+        "73": 76.0,
+        "74": 71.0
+      },
+      "valid_count": 74.2,
+      "optimal_count": 57.6,
+      "mean_gap_valid": 0.22371967654986524,
+      "median_optimal_count": 57.0,
+      "mean_optimal_count": 57.6,
+      "median_valid_count": 76.0,
+      "mean_valid_count": 74.2,
+      "strata": {
+        "2_loose": {
+          "per_seed": {
+            "70": 14,
+            "71": 16,
+            "72": 14,
+            "73": 15,
+            "74": 15
+          },
+          "median": 15.0,
+          "mean": 14.8
+        },
+        "2_tight": {
+          "per_seed": {
+            "70": 12,
+            "71": 10,
+            "72": 4,
+            "73": 6,
+            "74": 9
+          },
+          "median": 9.0,
+          "mean": 8.2
+        },
+        "3_loose": {
+          "per_seed": {
+            "70": 20,
+            "71": 20,
+            "72": 19,
+            "73": 20,
+            "74": 20
+          },
+          "median": 20.0,
+          "mean": 19.8
+        },
+        "3_tight": {
+          "per_seed": {
+            "70": 13,
+            "71": 16,
+            "72": 17,
+            "73": 16,
+            "74": 12
+          },
+          "median": 16.0,
+          "mean": 14.8
+        }
+      },
+      "ci95": [
+        0.6475000000000001,
+        0.79
+      ]
+    }
+  },
+  "paired": {
+    "linear_q": {
+      "difference": 0.21250000000000002,
+      "ci95": [
+        0.08499999999999999,
+        0.33999999999999997
+      ],
+      "rl_majority_only": 25,
+      "firstfit_only": 6
+    },
+    "dqn": {
+      "difference": 0.20499999999999996,
+      "ci95": [
+        0.10250000000000001,
+        0.305
+      ],
+      "rl_majority_only": 24,
+      "firstfit_only": 4
+    },
+    "ppo": {
+      "difference": 0.15749999999999997,
+      "ci95": [
+        0.06743750000000007,
+        0.25
+      ],
+      "rl_majority_only": 18,
+      "firstfit_only": 2
+    }
+  },
+  "frozen": {
+    "a3_dev_n5": {
+      "FirstFit": {
+        "status": "feasible",
+        "objective": 3,
+        "valid": true,
+        "optimal": false,
+        "gap": 1
+      },
+      "BFD": {
+        "status": "feasible",
+        "objective": 3,
+        "valid": true,
+        "optimal": false,
+        "gap": 1
+      },
+      "MILP": {
+        "status": "optimal",
+        "objective": 2,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "random": {
+        "p_valid": 1.0,
+        "p_opt": 0.06820987654320988,
+        "mean_gap_valid": 0.9317901234567901
+      },
+      "linear_q_s70": {
+        "status": "feasible",
+        "objective": 2,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "linear_q_s71": {
+        "status": "feasible",
+        "objective": 2,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "linear_q_s72": {
+        "status": "feasible",
+        "objective": 2,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "linear_q_s73": {
+        "status": "feasible",
+        "objective": 2,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "linear_q_s74": {
+        "status": "feasible",
+        "objective": 2,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "dqn_s70": {
+        "status": "feasible",
+        "objective": 2,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "dqn_s71": {
+        "status": "feasible",
+        "objective": 2,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "dqn_s72": {
+        "status": "feasible",
+        "objective": 2,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "dqn_s73": {
+        "status": "feasible",
+        "objective": 2,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "dqn_s74": {
+        "status": "feasible",
+        "objective": 2,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "ppo_s70": {
+        "status": "feasible",
+        "objective": 2,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "ppo_s71": {
+        "status": "feasible",
+        "objective": 2,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "ppo_s72": {
+        "status": "feasible",
+        "objective": 2,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "ppo_s73": {
+        "status": "feasible",
+        "objective": 2,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "ppo_s74": {
+        "status": "feasible",
+        "objective": 2,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "ppo_stochastic": {
+        "per_seed": {
+          "70": {
+            "p_valid": 1.0,
+            "p_opt": 0.99609375,
+            "best_valid_objective": 2
+          },
+          "71": {
+            "p_valid": 1.0,
+            "p_opt": 0.9921875,
+            "best_valid_objective": 2
+          },
+          "72": {
+            "p_valid": 1.0,
+            "p_opt": 0.9677734375,
+            "best_valid_objective": 2
+          },
+          "73": {
+            "p_valid": 1.0,
+            "p_opt": 0.998046875,
+            "best_valid_objective": 2
+          },
+          "74": {
+            "p_valid": 1.0,
+            "p_opt": 0.994140625,
+            "best_valid_objective": 2
+          }
+        },
+        "mean_p_valid": 1.0,
+        "mean_p_opt": 0.9896484375,
+        "best_valid_objective": 2
+      }
+    },
+    "v5x3_1": {
+      "FirstFit": {
+        "status": "feasible",
+        "objective": 3,
+        "valid": true,
+        "optimal": false,
+        "gap": 1
+      },
+      "BFD": {
+        "status": "feasible",
+        "objective": 3,
+        "valid": true,
+        "optimal": false,
+        "gap": 1
+      },
+      "MILP": {
+        "status": "optimal",
+        "objective": 2,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "random": {
+        "p_valid": 1.0,
+        "p_opt": 0.03410493827160494,
+        "mean_gap_valid": 0.9658950617283951
+      },
+      "linear_q_s70": {
+        "status": "feasible",
+        "objective": 2,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "linear_q_s71": {
+        "status": "feasible",
+        "objective": 2,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "linear_q_s72": {
+        "status": "feasible",
+        "objective": 2,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "linear_q_s73": {
+        "status": "feasible",
+        "objective": 2,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "linear_q_s74": {
+        "status": "feasible",
+        "objective": 2,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "dqn_s70": {
+        "status": "feasible",
+        "objective": 2,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "dqn_s71": {
+        "status": "feasible",
+        "objective": 2,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "dqn_s72": {
+        "status": "feasible",
+        "objective": 2,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "dqn_s73": {
+        "status": "feasible",
+        "objective": 2,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "dqn_s74": {
+        "status": "feasible",
+        "objective": 3,
+        "valid": true,
+        "optimal": false,
+        "gap": 1
+      },
+      "ppo_s70": {
+        "status": "feasible",
+        "objective": 3,
+        "valid": true,
+        "optimal": false,
+        "gap": 1
+      },
+      "ppo_s71": {
+        "status": "feasible",
+        "objective": 3,
+        "valid": true,
+        "optimal": false,
+        "gap": 1
+      },
+      "ppo_s72": {
+        "status": "feasible",
+        "objective": 3,
+        "valid": true,
+        "optimal": false,
+        "gap": 1
+      },
+      "ppo_s73": {
+        "status": "feasible",
+        "objective": 3,
+        "valid": true,
+        "optimal": false,
+        "gap": 1
+      },
+      "ppo_s74": {
+        "status": "feasible",
+        "objective": 3,
+        "valid": true,
+        "optimal": false,
+        "gap": 1
+      },
+      "ppo_stochastic": {
+        "per_seed": {
+          "70": {
+            "p_valid": 1.0,
+            "p_opt": 0.0615234375,
+            "best_valid_objective": 2
+          },
+          "71": {
+            "p_valid": 1.0,
+            "p_opt": 0.0556640625,
+            "best_valid_objective": 2
+          },
+          "72": {
+            "p_valid": 1.0,
+            "p_opt": 0.021484375,
+            "best_valid_objective": 2
+          },
+          "73": {
+            "p_valid": 1.0,
+            "p_opt": 0.1005859375,
+            "best_valid_objective": 2
+          },
+          "74": {
+            "p_valid": 1.0,
+            "p_opt": 0.1240234375,
+            "best_valid_objective": 2
+          }
+        },
+        "mean_p_valid": 1.0,
+        "mean_p_opt": 0.07265625,
+        "best_valid_objective": 2
+      }
+    },
+    "v5x3_2": {
+      "FirstFit": {
+        "status": "no_placement_found",
+        "objective": null,
+        "valid": false,
+        "optimal": false,
+        "gap": null
+      },
+      "BFD": {
+        "status": "no_placement_found",
+        "objective": null,
+        "valid": false,
+        "optimal": false,
+        "gap": null
+      },
+      "MILP": {
+        "status": "optimal",
+        "objective": 3,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "random": {
+        "p_valid": 0.06512125220458552,
+        "p_opt": 0.06512125220458552,
+        "mean_gap_valid": 0.0
+      },
+      "linear_q_s70": {
+        "status": "feasible",
+        "objective": 3,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "linear_q_s71": {
+        "status": "feasible",
+        "objective": 3,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "linear_q_s72": {
+        "status": "feasible",
+        "objective": 3,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "linear_q_s73": {
+        "status": "feasible",
+        "objective": 3,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "linear_q_s74": {
+        "status": "feasible",
+        "objective": 3,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "dqn_s70": {
+        "status": "no_placement_found",
+        "objective": null,
+        "valid": false,
+        "optimal": false,
+        "gap": null
+      },
+      "dqn_s71": {
+        "status": "no_placement_found",
+        "objective": null,
+        "valid": false,
+        "optimal": false,
+        "gap": null
+      },
+      "dqn_s72": {
+        "status": "no_placement_found",
+        "objective": null,
+        "valid": false,
+        "optimal": false,
+        "gap": null
+      },
+      "dqn_s73": {
+        "status": "no_placement_found",
+        "objective": null,
+        "valid": false,
+        "optimal": false,
+        "gap": null
+      },
+      "dqn_s74": {
+        "status": "no_placement_found",
+        "objective": null,
+        "valid": false,
+        "optimal": false,
+        "gap": null
+      },
+      "ppo_s70": {
+        "status": "no_placement_found",
+        "objective": null,
+        "valid": false,
+        "optimal": false,
+        "gap": null
+      },
+      "ppo_s71": {
+        "status": "no_placement_found",
+        "objective": null,
+        "valid": false,
+        "optimal": false,
+        "gap": null
+      },
+      "ppo_s72": {
+        "status": "no_placement_found",
+        "objective": null,
+        "valid": false,
+        "optimal": false,
+        "gap": null
+      },
+      "ppo_s73": {
+        "status": "no_placement_found",
+        "objective": null,
+        "valid": false,
+        "optimal": false,
+        "gap": null
+      },
+      "ppo_s74": {
+        "status": "no_placement_found",
+        "objective": null,
+        "valid": false,
+        "optimal": false,
+        "gap": null
+      },
+      "ppo_stochastic": {
+        "per_seed": {
+          "70": {
+            "p_valid": 0.009765625,
+            "p_opt": 0.009765625,
+            "best_valid_objective": 3
+          },
+          "71": {
+            "p_valid": 0.0625,
+            "p_opt": 0.0625,
+            "best_valid_objective": 3
+          },
+          "72": {
+            "p_valid": 0.1103515625,
+            "p_opt": 0.1103515625,
+            "best_valid_objective": 3
+          },
+          "73": {
+            "p_valid": 0.283203125,
+            "p_opt": 0.283203125,
+            "best_valid_objective": 3
+          },
+          "74": {
+            "p_valid": 0.1005859375,
+            "p_opt": 0.1005859375,
+            "best_valid_objective": 3
+          }
+        },
+        "mean_p_valid": 0.11328125,
+        "mean_p_opt": 0.11328125,
+        "best_valid_objective": 3
+      }
+    },
+    "v5x3_3": {
+      "FirstFit": {
+        "status": "feasible",
+        "objective": 3,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "BFD": {
+        "status": "feasible",
+        "objective": 3,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "MILP": {
+        "status": "optimal",
+        "objective": 3,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "random": {
+        "p_valid": 0.5699783549783549,
+        "p_opt": 0.5699783549783549,
+        "mean_gap_valid": 0.0
+      },
+      "linear_q_s70": {
+        "status": "feasible",
+        "objective": 3,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "linear_q_s71": {
+        "status": "feasible",
+        "objective": 3,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "linear_q_s72": {
+        "status": "feasible",
+        "objective": 3,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "linear_q_s73": {
+        "status": "feasible",
+        "objective": 3,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "linear_q_s74": {
+        "status": "feasible",
+        "objective": 3,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "dqn_s70": {
+        "status": "feasible",
+        "objective": 3,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "dqn_s71": {
+        "status": "feasible",
+        "objective": 3,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "dqn_s72": {
+        "status": "feasible",
+        "objective": 3,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "dqn_s73": {
+        "status": "feasible",
+        "objective": 3,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "dqn_s74": {
+        "status": "feasible",
+        "objective": 3,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "ppo_s70": {
+        "status": "feasible",
+        "objective": 3,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "ppo_s71": {
+        "status": "feasible",
+        "objective": 3,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "ppo_s72": {
+        "status": "feasible",
+        "objective": 3,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "ppo_s73": {
+        "status": "feasible",
+        "objective": 3,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "ppo_s74": {
+        "status": "feasible",
+        "objective": 3,
+        "valid": true,
+        "optimal": true,
+        "gap": 0
+      },
+      "ppo_stochastic": {
+        "per_seed": {
+          "70": {
+            "p_valid": 0.9765625,
+            "p_opt": 0.9765625,
+            "best_valid_objective": 3
+          },
+          "71": {
+            "p_valid": 1.0,
+            "p_opt": 1.0,
+            "best_valid_objective": 3
+          },
+          "72": {
+            "p_valid": 0.9990234375,
+            "p_opt": 0.9990234375,
+            "best_valid_objective": 3
+          },
+          "73": {
+            "p_valid": 1.0,
+            "p_opt": 1.0,
+            "best_valid_objective": 3
+          },
+          "74": {
+            "p_valid": 1.0,
+            "p_opt": 1.0,
+            "best_valid_objective": 3
+          }
+        },
+        "mean_p_valid": 0.9951171875,
+        "mean_p_opt": 0.9951171875,
+        "best_valid_objective": 3
+      }
+    }
+  },
+  "quantum_p2": [
+    {
+      "instance_id": "a3_dev_n5",
+      "variant": "standard_x",
+      "p_valid": 0.16336144274386027,
+      "p_opt": 0.00836107863450173,
+      "source_campaign": "N27"
+    },
+    {
+      "instance_id": "a3_dev_n5",
+      "variant": "valid_x",
+      "p_valid": 0.07330221545615527,
+      "p_opt": 0.008113817661442101,
+      "source_campaign": "N27"
+    },
+    {
+      "instance_id": "a3_dev_n5",
+      "variant": "valid_dw",
+      "p_valid": 0.2561720267502276,
+      "p_opt": 0.015432838958326816,
+      "source_campaign": "N27"
+    },
+    {
+      "instance_id": "v5x3_1",
+      "variant": "standard_x",
+      "p_valid": 0.11566711119239859,
+      "p_opt": 0.002783488590097428,
+      "source_campaign": "N28"
+    },
+    {
+      "instance_id": "v5x3_1",
+      "variant": "valid_x",
+      "p_valid": 0.07296463463778056,
+      "p_opt": 0.0026011776935724647,
+      "source_campaign": "N28"
+    },
+    {
+      "instance_id": "v5x3_1",
+      "variant": "valid_dw",
+      "p_valid": 0.21618601582914115,
+      "p_opt": 0.008487177171898543,
+      "source_campaign": "N28"
+    },
+    {
+      "instance_id": "v5x3_2",
+      "variant": "standard_x",
+      "p_valid": 0.00036670031125121856,
+      "p_opt": 0.00036670031125121856,
+      "source_campaign": "N28"
+    },
+    {
+      "instance_id": "v5x3_2",
+      "variant": "valid_x",
+      "p_valid": 0.0006733402112052221,
+      "p_opt": 0.0006733402112052221,
+      "source_campaign": "N28"
+    },
+    {
+      "instance_id": "v5x3_2",
+      "variant": "valid_dw",
+      "p_valid": 0.0021001019635823607,
+      "p_opt": 0.0021001019635823607,
+      "source_campaign": "N28"
+    },
+    {
+      "instance_id": "v5x3_3",
+      "variant": "standard_x",
+      "p_valid": 0.03045077458998992,
+      "p_opt": 0.03045077458998992,
+      "source_campaign": "N28"
+    },
+    {
+      "instance_id": "v5x3_3",
+      "variant": "valid_x",
+      "p_valid": 0.013983490568580365,
+      "p_opt": 0.013983490568580365,
+      "source_campaign": "N28"
+    },
+    {
+      "instance_id": "v5x3_3",
+      "variant": "valid_dw",
+      "p_valid": 0.04209420308671752,
+      "p_opt": 0.04209420308671752,
+      "source_campaign": "N28"
+    }
+  ],
+  "controls": [
+    {
+      "instance_id": "a3_dev_n5",
+      "method": "uniform_encoded",
+      "p_valid": 0.011962890625,
+      "p_opt": 0.0009765625
+    },
+    {
+      "instance_id": "a3_dev_n5",
+      "method": "random_host_inferred_y",
+      "p_valid": 0.37037037037037035,
+      "p_opt": 0.03292181069958848
+    },
+    {
+      "instance_id": "v5x3_1",
+      "method": "uniform_encoded",
+      "p_valid": 0.010009765625,
+      "p_opt": 0.00048828125
+    },
+    {
+      "instance_id": "v5x3_1",
+      "method": "random_host_inferred_y",
+      "p_valid": 0.32098765432098764,
+      "p_opt": 0.01646090534979424
+    },
+    {
+      "instance_id": "v5x3_2",
+      "method": "uniform_encoded",
+      "p_valid": 0.0001220703125,
+      "p_opt": 0.0001220703125
+    },
+    {
+      "instance_id": "v5x3_2",
+      "method": "random_host_inferred_y",
+      "p_valid": 0.00411522633744856,
+      "p_opt": 0.00411522633744856
+    },
+    {
+      "instance_id": "v5x3_3",
+      "method": "uniform_encoded",
+      "p_valid": 0.001708984375,
+      "p_opt": 0.001708984375
+    },
+    {
+      "instance_id": "v5x3_3",
+      "method": "random_host_inferred_y",
+      "p_valid": 0.05761316872427984,
+      "p_opt": 0.05761316872427984
+    }
+  ],
+  "negatives": {
+    "negative_0000": {
+      "FirstFit": "no_placement_found",
+      "BFD": "no_placement_found",
+      "MILP": "infeasible",
+      "linear_q_s70": "no_placement_found",
+      "linear_q_s71": "no_placement_found",
+      "linear_q_s72": "no_placement_found",
+      "linear_q_s73": "no_placement_found",
+      "linear_q_s74": "no_placement_found",
+      "dqn_s70": "no_placement_found",
+      "dqn_s71": "no_placement_found",
+      "dqn_s72": "no_placement_found",
+      "dqn_s73": "no_placement_found",
+      "dqn_s74": "no_placement_found",
+      "ppo_s70": "no_placement_found",
+      "ppo_s71": "no_placement_found",
+      "ppo_s72": "no_placement_found",
+      "ppo_s73": "no_placement_found",
+      "ppo_s74": "no_placement_found"
+    },
+    "negative_0001": {
+      "FirstFit": "no_placement_found",
+      "BFD": "no_placement_found",
+      "MILP": "infeasible",
+      "linear_q_s70": "no_placement_found",
+      "linear_q_s71": "no_placement_found",
+      "linear_q_s72": "no_placement_found",
+      "linear_q_s73": "no_placement_found",
+      "linear_q_s74": "no_placement_found",
+      "dqn_s70": "no_placement_found",
+      "dqn_s71": "no_placement_found",
+      "dqn_s72": "no_placement_found",
+      "dqn_s73": "no_placement_found",
+      "dqn_s74": "no_placement_found",
+      "ppo_s70": "no_placement_found",
+      "ppo_s71": "no_placement_found",
+      "ppo_s72": "no_placement_found",
+      "ppo_s73": "no_placement_found",
+      "ppo_s74": "no_placement_found"
+    }
+  },
+  "timing": {
+    "inference_seconds": {
+      "a3_dev_n5": {
+        "linear_q_s70": 0.0062866000000667555,
+        "linear_q_s71": 0.0049996000000192,
+        "linear_q_s72": 0.004994199999941884,
+        "linear_q_s73": 0.005506800000034673,
+        "linear_q_s74": 0.01038770000002387,
+        "dqn_s70": 0.005249700000035773,
+        "dqn_s71": 0.004743399999938447,
+        "dqn_s72": 0.0038138999999546286,
+        "dqn_s73": 0.004339700000059565,
+        "dqn_s74": 0.00435770000001412,
+        "ppo_s70": 0.004192399999965346,
+        "ppo_s71": 0.003275000000030559,
+        "ppo_s72": 0.004057500000044456,
+        "ppo_s73": 0.0043757999999343156,
+        "ppo_s74": 0.004093899999929818
+      },
+      "v5x3_1": {
+        "linear_q_s70": 0.01001629999996112,
+        "linear_q_s71": 0.008531400000038047,
+        "linear_q_s72": 0.006736300000056872,
+        "linear_q_s73": 0.00759410000000571,
+        "linear_q_s74": 0.005786899999975503,
+        "dqn_s70": 0.005727500000034524,
+        "dqn_s71": 0.003233700000009776,
+        "dqn_s72": 0.003306799999904797,
+        "dqn_s73": 0.003993199999968056,
+        "dqn_s74": 0.004579700000022058,
+        "ppo_s70": 0.004372699999976248,
+        "ppo_s71": 0.0041957999999340245,
+        "ppo_s72": 0.005068000000051143,
+        "ppo_s73": 0.004421399999955611,
+        "ppo_s74": 0.0040096999999832406
+      },
+      "v5x3_2": {
+        "linear_q_s70": 0.004224199999953271,
+        "linear_q_s71": 0.004314199999953416,
+        "linear_q_s72": 0.004908100000193372,
+        "linear_q_s73": 0.004237899999907313,
+        "linear_q_s74": 0.005597300000090399,
+        "dqn_s70": 0.0023324999999658758,
+        "dqn_s71": 0.0018523999999615626,
+        "dqn_s72": 0.0017467000000124244,
+        "dqn_s73": 0.0019153999999161897,
+        "dqn_s74": 0.002260799999930896,
+        "ppo_s70": 0.0029900000001816807,
+        "ppo_s71": 0.020522999999911917,
+        "ppo_s72": 0.006719099999827449,
+        "ppo_s73": 0.004127799999878334,
+        "ppo_s74": 0.0037776000001485954
+      },
+      "v5x3_3": {
+        "linear_q_s70": 0.0034472000002097047,
+        "linear_q_s71": 0.003177800000003117,
+        "linear_q_s72": 0.0034410000000661967,
+        "linear_q_s73": 0.003206099999943035,
+        "linear_q_s74": 0.0033405000001494045,
+        "dqn_s70": 0.0035568000000694155,
+        "dqn_s71": 0.00227790000008099,
+        "dqn_s72": 0.0031715000000076543,
+        "dqn_s73": 0.0031840999999985797,
+        "dqn_s74": 0.0024023000000852335,
+        "ppo_s70": 0.0024343000000044412,
+        "ppo_s71": 0.0023377999998501764,
+        "ppo_s72": 0.0021240999999463384,
+        "ppo_s73": 0.002897999999959211,
+        "ppo_s74": 0.0021380999999109918
+      }
+    },
+    "evaluation_seconds": 152.87107000000003
+  }
+}

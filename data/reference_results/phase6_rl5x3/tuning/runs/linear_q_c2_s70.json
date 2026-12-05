@@ -1,0 +1,143 @@
+{
+  "agent": "linear_q",
+  "config_index": 2,
+  "config": {
+    "eval_every": 25000,
+    "gamma": 1.0,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.2,
+    "epsilon_half_fraction": 0.5,
+    "linear_lr": 0.03,
+    "linear_lr_decay": 0.9
+  },
+  "seed": 70,
+  "steps": 300000,
+  "source_hashes": {
+    "agents.py": "a25ff13564d6d83dc7e80b562822a3ed498f5de01929ed74e41a7f7ebae9e355",
+    "env.py": "3df42b440a164d17e8e1201db896296d35dc37760755b387633c82f06d30e53c",
+    "data.py": "0f1f904f5e401b1c599f06d69b90206f5f59c5ae21ecd89395839eeb00f56db5"
+  },
+  "splits_hash": "2a87b30f767342528754e1a853599bdf82a27210c3c8402d15a73bfd6e1cfc70",
+  "curve": [
+    {
+      "step": 25000,
+      "valid_count": 71,
+      "optimal_count": 61,
+      "valid_rate": 0.8875,
+      "optimal_rate": 0.7625,
+      "mean_return": -3.0625
+    },
+    {
+      "step": 50000,
+      "valid_count": 73,
+      "optimal_count": 59,
+      "valid_rate": 0.9125,
+      "optimal_rate": 0.7375,
+      "mean_return": -3.025
+    },
+    {
+      "step": 75000,
+      "valid_count": 72,
+      "optimal_count": 64,
+      "valid_rate": 0.9,
+      "optimal_rate": 0.8,
+      "mean_return": -2.9875
+    },
+    {
+      "step": 100000,
+      "valid_count": 73,
+      "optimal_count": 63,
+      "valid_rate": 0.9125,
+      "optimal_rate": 0.7875,
+      "mean_return": -2.975
+    },
+    {
+      "step": 125000,
+      "valid_count": 72,
+      "optimal_count": 56,
+      "valid_rate": 0.9,
+      "optimal_rate": 0.7,
+      "mean_return": -3.0875
+    },
+    {
+      "step": 150000,
+      "valid_count": 70,
+      "optimal_count": 58,
+      "valid_rate": 0.875,
+      "optimal_rate": 0.725,
+      "mean_return": -3.15
+    },
+    {
+      "step": 175000,
+      "valid_count": 72,
+      "optimal_count": 58,
+      "valid_rate": 0.9,
+      "optimal_rate": 0.725,
+      "mean_return": -3.0625
+    },
+    {
+      "step": 200000,
+      "valid_count": 71,
+      "optimal_count": 60,
+      "valid_rate": 0.8875,
+      "optimal_rate": 0.75,
+      "mean_return": -3.0875
+    },
+    {
+      "step": 225000,
+      "valid_count": 71,
+      "optimal_count": 57,
+      "valid_rate": 0.8875,
+      "optimal_rate": 0.7125,
+      "mean_return": -3.1125
+    },
+    {
+      "step": 250000,
+      "valid_count": 71,
+      "optimal_count": 56,
+      "valid_rate": 0.8875,
+      "optimal_rate": 0.7,
+      "mean_return": -3.125
+    },
+    {
+      "step": 275000,
+      "valid_count": 71,
+      "optimal_count": 57,
+      "valid_rate": 0.8875,
+      "optimal_rate": 0.7125,
+      "mean_return": -3.1125
+    },
+    {
+      "step": 300000,
+      "valid_count": 72,
+      "optimal_count": 57,
+      "valid_rate": 0.9,
+      "optimal_rate": 0.7125,
+      "mean_return": -3.075
+    }
+  ],
+  "final_strata": {
+    "2_loose": 17,
+    "2_tight": 8,
+    "3_loose": 18,
+    "3_tight": 14
+  },
+  "a3_dev": {
+    "result": {
+      "status": "feasible",
+      "found_valid": true,
+      "objective": 2,
+      "placement": [
+        1,
+        1,
+        1,
+        2,
+        2
+      ]
+    },
+    "optimum": 2,
+    "optimal": true,
+    "episode_return": -2
+  },
+  "train_seconds": 619.5550936000036
+}
