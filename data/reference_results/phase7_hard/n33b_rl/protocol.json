@@ -1,0 +1,87 @@
+{
+  "algorithms": [
+    "dqn",
+    "ppo",
+    "linear_q"
+  ],
+  "configs": {
+    "linear_q": {
+      "eval_every": 25000,
+      "gamma": 1.0,
+      "epsilon_start": 1.0,
+      "epsilon_end": 0.2,
+      "epsilon_half_fraction": 0.5,
+      "linear_lr": 0.01,
+      "linear_lr_decay": 0.9
+    },
+    "dqn": {
+      "eval_every": 25000,
+      "gamma": 1.0,
+      "epsilon_start": 1.0,
+      "epsilon_end": 0.05,
+      "epsilon_half_fraction": 0.5,
+      "dqn_lr": 0.0003,
+      "dqn_replay": 50000,
+      "dqn_batch": 128,
+      "dqn_warmup": 1000,
+      "dqn_update_every": 1,
+      "dqn_target_sync": 500
+    },
+    "ppo": {
+      "eval_every": 25000,
+      "gamma": 1.0,
+      "ppo_lr": 0.001,
+      "ppo_rollout": 2048,
+      "ppo_epochs": 10,
+      "ppo_batch": 256,
+      "ppo_entropy": 0.001,
+      "ppo_clip": 0.2,
+      "ppo_lambda": 0.95,
+      "ppo_value_coef": 0.5,
+      "ppo_grad_clip": 0.5,
+      "ppo_adv_epsilon": 1e-08
+    }
+  },
+  "n30_protocol_sha256": "15a711097e0d4012a35c26d734bbbfa2ec7a23477c5e3dfb7a549bac734f56c1",
+  "train_steps": 300000,
+  "seeds": [
+    70,
+    71,
+    72
+  ],
+  "N_max": 10,
+  "M_max": 4,
+  "train_count": 600,
+  "train_seed_range": [
+    3000000,
+    4000000
+  ],
+  "source_sha256": {
+    "experiments\\rl_hard\\__init__.py": "a365b35aba415b21667e00d05224e41c6df16cb371a32e66490e5c037463f062",
+    "experiments\\rl_hard\\agents.py": "bc219b0730194aaa835428e0a00b66b27aa0b6473ef4d12bb0a122d76b91b5fb",
+    "experiments\\rl_hard\\data.py": "a7b8a65a41e6c32427ee2e0f7675c84c12547e003a6b96fd9d01b876cd3788c8",
+    "experiments\\rl_hard\\env.py": "a9e443391b029bebbe2ff274a72a93a279053eb3819f31ccc4407d32579994b9",
+    "experiments\\rl_hard\\official.py": "88e2721b810c790627d887ec49dbe144ace4845b70ad53fa14670a1aa6b26070",
+    "experiments\\rl_5x3\\agents.py": "ce7a441cf37357bf6d64fe46aeabb362e598f3e777dd7a9a475cbd5378d2974a",
+    "experiments\\rl_5x3\\data.py": "00ad3adfd0823f0efe73e324b1c0dfecf92a8b4bf0daa723cf4c7b2c0fa90635",
+    "experiments\\rl_5x3\\env.py": "97e33cf266b6d43d75bd5467083edbde0b4cbcc63bbb414e4de143d94cd33d78",
+    "experiments\\rl_5x3\\evaluate.py": "ea1af2dfa89e22eeeea26fb7fa5d7c6e82f0dc51ebc81f6d8c0992929a6e2940",
+    "experiments\\rl_5x3\\figures.py": "022e72077151337e95abf316a0f409ee5fc40dd32df626d1c6b38faef9e2d3ce",
+    "experiments\\rl_5x3\\official.py": "38e6b24f82c2989a68ec7328a754f512a3281eeb4449321bc9d360b010406c38",
+    "experiments\\rl_5x3\\pilot.py": "d08206f7225b14f7321a423cc3258b06ddc66961f097ff93027ea8122eb50a21",
+    "experiments\\rl_5x3\\tune.py": "769a7df30621bdbd3a781e1d6d90b351dbcd596d0a97d37658e180d43e2988fb"
+  },
+  "package_versions": {
+    "numpy": "2.5.4",
+    "torch": "2.15.0+cpu",
+    "ortools": "9.15.6755"
+  },
+  "dataset_sha256": {
+    "dataset.json": "d8ba03c7aae13fe43fbb301e7df80a1dcd59aa3b6d704bf3f670712fbcb1b87a",
+    "labels.json": "27ed651ef64efbf3851958ed1df051f870804d671563f665c485329c32431709",
+    "manifest.json": "64795d6ffe3a04422cb664a8d25d7f0ca8a713e3b7fb858465d502e2e68776a1",
+    "protocol.json": "6fe7cd3817eeb30e559acac584e042b5d0dd4f15d92d869c4bbce13cee55ffca",
+    "stats.json": "a8173aa92f81fb04873bee1d01968eab04a4e8ad5c5b6b2e6a594a2a583c1268",
+    "validation.json": "935b58da98ab1a1b9089acaefad87a476d26e90761f3a60116a6fec75919fce6"
+  }
+}

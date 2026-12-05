@@ -5,3 +5,12 @@
 2026-12-06T01:47:57 END n33_status exit=1
 2026-12-06T01:47:57 START n33_summarize : -m experiments.hard.qaoa_campaign summarize
 2026-12-06T01:47:59 END n33_summarize exit=1
+2026-12-06T01:48:12 COMMIT data: N33 QAOA campaign results (overnight) -> 1b3d6db
+2026-12-06T01:48:12 START n33b_freeze : -m experiments.rl_hard.official freeze
+2026-12-06T01:48:16 END n33b_freeze exit=0
+2026-12-06T01:48:16 START n33b_run : -m experiments.rl_hard.official run --max-minutes 240
+2026-12-06T03:08:39 END n33b_run exit=0
+2026-12-06T03:08:39 START n33b_status : -m experiments.rl_hard.official status
+2026-12-06T03:08:43 END n33b_status exit=0
+2026-12-06T03:08:43 START n33b_evaluate : -m experiments.rl_hard.official evaluate
+2026-12-06T03:09:14 END n33b_evaluate exit=0
