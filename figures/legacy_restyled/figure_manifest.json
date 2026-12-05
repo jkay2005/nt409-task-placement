@@ -1,0 +1,286 @@
+{
+  "heldout": {
+    "files": [
+      "heldout.svg",
+      "heldout.png"
+    ],
+    "inputs": [
+      {
+        "path": "data/reference_results/phase6_rl5x3/evaluation/heldout_comparison.csv",
+        "sha256": "396538604e587702bb4ac87e5f7fd15b7b669868bb62f767a9039964561dba87"
+      }
+    ],
+    "script": "experiments/replot_legacy.py",
+    "git_commit": "5521efddb3011e69402bbf0426d1c00ba11f18fc"
+  },
+  "three_families": {
+    "files": [
+      "three_families.svg",
+      "three_families.png"
+    ],
+    "inputs": [
+      {
+        "path": "data/reference_results/phase6_rl5x3/evaluation/frozen_comparison.csv",
+        "sha256": "e00fa83e2add073d67a96909df453619f4996913d072e8426ae7f3eedb7c1552"
+      }
+    ],
+    "script": "experiments/replot_legacy.py",
+    "git_commit": "5521efddb3011e69402bbf0426d1c00ba11f18fc"
+  },
+  "learning": {
+    "files": [
+      "learning.svg",
+      "learning.png"
+    ],
+    "inputs": [
+      {
+        "path": "data/reference_results/phase6_rl5x3/official/runs/dqn_s70.json",
+        "sha256": "d449aad8317bcc0ec5fea57860bb4d08a67af9ea87165d3f43a3c97eec04a24e"
+      },
+      {
+        "path": "data/reference_results/phase6_rl5x3/official/runs/dqn_s71.json",
+        "sha256": "84fcc3b2bc503ba7c6db57f204a34661547d45a5742c8608cddcfd46feea9b85"
+      },
+      {
+        "path": "data/reference_results/phase6_rl5x3/official/runs/dqn_s72.json",
+        "sha256": "1780c4222f9124e427b503f2e4fca81ecb5307b6dd3ddb38d3db529826e9e688"
+      },
+      {
+        "path": "data/reference_results/phase6_rl5x3/official/runs/dqn_s73.json",
+        "sha256": "517f355ad101f70ba9844b7ed199141da0e112a0da6015fc906d8ad9cfdb41a0"
+      },
+      {
+        "path": "data/reference_results/phase6_rl5x3/official/runs/dqn_s74.json",
+        "sha256": "748a7dcb3c378cff725af58d399edda342f58ce147b7b283c3843bf655a4ebe7"
+      },
+      {
+        "path": "data/reference_results/phase6_rl5x3/official/runs/linear_q_s70.json",
+        "sha256": "d5ef3737ea3a936cbb9a8bfacd2dc5649fb3f7e79bcf4e7700bbca661081bd8b"
+      },
+      {
+        "path": "data/reference_results/phase6_rl5x3/official/runs/linear_q_s71.json",
+        "sha256": "c3593565d100d5c126f90ebfa721199349dfc5c997fa50871d7562d881b063d1"
+      },
+      {
+        "path": "data/reference_results/phase6_rl5x3/official/runs/linear_q_s72.json",
+        "sha256": "115447347952337d7d57ce4a9674757b4a436e6f1dd896ba4ead26a4620937df"
+      },
+      {
+        "path": "data/reference_results/phase6_rl5x3/official/runs/linear_q_s73.json",
+        "sha256": "76abe3b1364d45398ebafd2ac479d869babc34e242099c06034e5a5c45b18ccd"
+      },
+      {
+        "path": "data/reference_results/phase6_rl5x3/official/runs/linear_q_s74.json",
+        "sha256": "55162d3172cbb6fba1426dbe5ea755b1d296edf462a82ed28a4840482af48410"
+      },
+      {
+        "path": "data/reference_results/phase6_rl5x3/official/runs/ppo_s70.json",
+        "sha256": "1aff8a6cf1f10abbb2c95bd28846876ec71954494cc72e91e8ba9a05ac0753e5"
+      },
+      {
+        "path": "data/reference_results/phase6_rl5x3/official/runs/ppo_s71.json",
+        "sha256": "48d5e84f4d1c0293fa7f51e664b3782394f4839e725cf98914d34b65df611661"
+      },
+      {
+        "path": "data/reference_results/phase6_rl5x3/official/runs/ppo_s72.json",
+        "sha256": "afeace7bae29ce333d091a72be5f84ebe4098637e5e083b15eb4a00f45250d8b"
+      },
+      {
+        "path": "data/reference_results/phase6_rl5x3/official/runs/ppo_s73.json",
+        "sha256": "0e8650c8775c69be78ba09e6741452fca599df7a7ec19e67573fb9b60cadf489"
+      },
+      {
+        "path": "data/reference_results/phase6_rl5x3/official/runs/ppo_s74.json",
+        "sha256": "e425ae496e2fa4a3a1bbfe203b17187712fab94c92c3022a0bc8d88914aea46f"
+      }
+    ],
+    "script": "experiments/replot_legacy.py",
+    "git_commit": "5521efddb3011e69402bbf0426d1c00ba11f18fc"
+  },
+  "rl_time": {
+    "files": [
+      "rl_time.svg",
+      "rl_time.png"
+    ],
+    "inputs": [
+      {
+        "path": "data/reference_results/phase6_rl5x3/evaluation/results.json",
+        "sha256": "0fc1d7b620f58ff3b26ba9b91379e92773cdb676845eec1ef371c3cb3700d448"
+      },
+      {
+        "path": "data/reference_results/phase6_rl5x3/official/training.json",
+        "sha256": "a2e5e06c0237507eeee07460ef40110cc7cb7f4107bcb9a5bec89aaa8645ace8"
+      }
+    ],
+    "script": "experiments/replot_legacy.py",
+    "git_commit": "5521efddb3011e69402bbf0426d1c00ba11f18fc"
+  },
+  "qaoa_variants": {
+    "files": [
+      "qaoa_variants.svg",
+      "qaoa_variants.png"
+    ],
+    "inputs": [
+      {
+        "path": "data/reference_results/phase5_classical_validation/N29_ACTIVE.json",
+        "sha256": "fa53299ef1800314b2671fb82ab68752e4649006de50409b6b0ba324a447dfd2"
+      },
+      {
+        "path": "data/reference_results/phase5_classical_validation/t5_20261027T070824197389Z/quantum_comparison.csv",
+        "sha256": "98a219c9a51b179757cd420f3729cf0cceeb21172ac378390daf9b2741d12430"
+      }
+    ],
+    "script": "experiments/replot_legacy.py",
+    "git_commit": "5521efddb3011e69402bbf0426d1c00ba11f18fc"
+  },
+  "classical": {
+    "files": [
+      "classical.svg",
+      "classical.png"
+    ],
+    "inputs": [
+      {
+        "path": "data/reference_results/phase5_classical_validation/N29_ACTIVE.json",
+        "sha256": "fa53299ef1800314b2671fb82ab68752e4649006de50409b6b0ba324a447dfd2"
+      },
+      {
+        "path": "data/reference_results/phase5_classical_validation/t5_20261027T070824197389Z/classical_comparison.csv",
+        "sha256": "3420553663d3327dff80abd192e1dbedcb5e81ff284fd964f6653ee368786472"
+      }
+    ],
+    "script": "experiments/replot_legacy.py",
+    "git_commit": "5521efddb3011e69402bbf0426d1c00ba11f18fc"
+  },
+  "tuning": {
+    "files": [
+      "tuning.svg",
+      "tuning.png"
+    ],
+    "inputs": [
+      {
+        "path": "data/reference_results/phase6_rl5x3/tuning/tuning.json",
+        "sha256": "c0ec1b75392fc8e9b8295e070bdc282a175ea03a8f2a5ab9322b95c7749697a7"
+      }
+    ],
+    "script": "experiments/replot_legacy.py",
+    "git_commit": "5521efddb3011e69402bbf0426d1c00ba11f18fc"
+  },
+  "pilot": {
+    "files": [
+      "pilot.svg",
+      "pilot.png"
+    ],
+    "inputs": [
+      {
+        "path": "data/reference_results/phase6_rl5x3/pilot/pilot.json",
+        "sha256": "c7ed443f068c60f49527a40c9b0818815f7b4bd8cff1302ba892dc85a475a458"
+      }
+    ],
+    "script": "experiments/replot_legacy.py",
+    "git_commit": "5521efddb3011e69402bbf0426d1c00ba11f18fc"
+  },
+  "NOT_AVAILABLE": [
+    "N27–N30 hardware timing or quantum advantage: no calibrated hardware log",
+    "N30 pilot training-only time: pilot.json includes evaluation time"
+  ],
+  "inputs": [
+    {
+      "path": "data/reference_results/phase5_classical_validation/N29_ACTIVE.json",
+      "sha256": "fa53299ef1800314b2671fb82ab68752e4649006de50409b6b0ba324a447dfd2"
+    },
+    {
+      "path": "data/reference_results/phase5_classical_validation/t5_20261027T070824197389Z/classical_comparison.csv",
+      "sha256": "3420553663d3327dff80abd192e1dbedcb5e81ff284fd964f6653ee368786472"
+    },
+    {
+      "path": "data/reference_results/phase5_classical_validation/t5_20261027T070824197389Z/quantum_comparison.csv",
+      "sha256": "98a219c9a51b179757cd420f3729cf0cceeb21172ac378390daf9b2741d12430"
+    },
+    {
+      "path": "data/reference_results/phase6_rl5x3/evaluation/frozen_comparison.csv",
+      "sha256": "e00fa83e2add073d67a96909df453619f4996913d072e8426ae7f3eedb7c1552"
+    },
+    {
+      "path": "data/reference_results/phase6_rl5x3/evaluation/heldout_comparison.csv",
+      "sha256": "396538604e587702bb4ac87e5f7fd15b7b669868bb62f767a9039964561dba87"
+    },
+    {
+      "path": "data/reference_results/phase6_rl5x3/evaluation/results.json",
+      "sha256": "0fc1d7b620f58ff3b26ba9b91379e92773cdb676845eec1ef371c3cb3700d448"
+    },
+    {
+      "path": "data/reference_results/phase6_rl5x3/official/runs/dqn_s70.json",
+      "sha256": "d449aad8317bcc0ec5fea57860bb4d08a67af9ea87165d3f43a3c97eec04a24e"
+    },
+    {
+      "path": "data/reference_results/phase6_rl5x3/official/runs/dqn_s71.json",
+      "sha256": "84fcc3b2bc503ba7c6db57f204a34661547d45a5742c8608cddcfd46feea9b85"
+    },
+    {
+      "path": "data/reference_results/phase6_rl5x3/official/runs/dqn_s72.json",
+      "sha256": "1780c4222f9124e427b503f2e4fca81ecb5307b6dd3ddb38d3db529826e9e688"
+    },
+    {
+      "path": "data/reference_results/phase6_rl5x3/official/runs/dqn_s73.json",
+      "sha256": "517f355ad101f70ba9844b7ed199141da0e112a0da6015fc906d8ad9cfdb41a0"
+    },
+    {
+      "path": "data/reference_results/phase6_rl5x3/official/runs/dqn_s74.json",
+      "sha256": "748a7dcb3c378cff725af58d399edda342f58ce147b7b283c3843bf655a4ebe7"
+    },
+    {
+      "path": "data/reference_results/phase6_rl5x3/official/runs/linear_q_s70.json",
+      "sha256": "d5ef3737ea3a936cbb9a8bfacd2dc5649fb3f7e79bcf4e7700bbca661081bd8b"
+    },
+    {
+      "path": "data/reference_results/phase6_rl5x3/official/runs/linear_q_s71.json",
+      "sha256": "c3593565d100d5c126f90ebfa721199349dfc5c997fa50871d7562d881b063d1"
+    },
+    {
+      "path": "data/reference_results/phase6_rl5x3/official/runs/linear_q_s72.json",
+      "sha256": "115447347952337d7d57ce4a9674757b4a436e6f1dd896ba4ead26a4620937df"
+    },
+    {
+      "path": "data/reference_results/phase6_rl5x3/official/runs/linear_q_s73.json",
+      "sha256": "76abe3b1364d45398ebafd2ac479d869babc34e242099c06034e5a5c45b18ccd"
+    },
+    {
+      "path": "data/reference_results/phase6_rl5x3/official/runs/linear_q_s74.json",
+      "sha256": "55162d3172cbb6fba1426dbe5ea755b1d296edf462a82ed28a4840482af48410"
+    },
+    {
+      "path": "data/reference_results/phase6_rl5x3/official/runs/ppo_s70.json",
+      "sha256": "1aff8a6cf1f10abbb2c95bd28846876ec71954494cc72e91e8ba9a05ac0753e5"
+    },
+    {
+      "path": "data/reference_results/phase6_rl5x3/official/runs/ppo_s71.json",
+      "sha256": "48d5e84f4d1c0293fa7f51e664b3782394f4839e725cf98914d34b65df611661"
+    },
+    {
+      "path": "data/reference_results/phase6_rl5x3/official/runs/ppo_s72.json",
+      "sha256": "afeace7bae29ce333d091a72be5f84ebe4098637e5e083b15eb4a00f45250d8b"
+    },
+    {
+      "path": "data/reference_results/phase6_rl5x3/official/runs/ppo_s73.json",
+      "sha256": "0e8650c8775c69be78ba09e6741452fca599df7a7ec19e67573fb9b60cadf489"
+    },
+    {
+      "path": "data/reference_results/phase6_rl5x3/official/runs/ppo_s74.json",
+      "sha256": "e425ae496e2fa4a3a1bbfe203b17187712fab94c92c3022a0bc8d88914aea46f"
+    },
+    {
+      "path": "data/reference_results/phase6_rl5x3/official/training.json",
+      "sha256": "a2e5e06c0237507eeee07460ef40110cc7cb7f4107bcb9a5bec89aaa8645ace8"
+    },
+    {
+      "path": "data/reference_results/phase6_rl5x3/pilot/pilot.json",
+      "sha256": "c7ed443f068c60f49527a40c9b0818815f7b4bd8cff1302ba892dc85a475a458"
+    },
+    {
+      "path": "data/reference_results/phase6_rl5x3/tuning/tuning.json",
+      "sha256": "c0ec1b75392fc8e9b8295e070bdc282a175ea03a8f2a5ab9322b95c7749697a7"
+    }
+  ],
+  "script": "experiments/replot_legacy.py",
+  "git_commit": "5521efddb3011e69402bbf0426d1c00ba11f18fc"
+}
