@@ -1,0 +1,3752 @@
+{
+  "pools": {
+    "L0_0.6_pos": {
+      "test": {
+        "accepted": 4,
+        "draws": 4,
+        "rejected": [],
+        "rejection_reasons": {}
+      },
+      "validation": {
+        "accepted": 7,
+        "draws": 8,
+        "rejected": [
+          {
+            "seed": 2000000,
+            "reason": "diversity"
+          }
+        ],
+        "rejection_reasons": {
+          "diversity": 1
+        }
+      }
+    },
+    "L0_0.6_anti": {
+      "test": {
+        "accepted": 4,
+        "draws": 7,
+        "rejected": [
+          {
+            "seed": 1010002,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1010004,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1010005,
+            "reason": "diversity"
+          }
+        ],
+        "rejection_reasons": {
+          "diversity": 3
+        }
+      },
+      "validation": {
+        "accepted": 7,
+        "draws": 9,
+        "rejected": [
+          {
+            "seed": 2010001,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2010006,
+            "reason": "diversity"
+          }
+        ],
+        "rejection_reasons": {
+          "diversity": 2
+        }
+      }
+    },
+    "L0_0.75_pos": {
+      "test": {
+        "accepted": 4,
+        "draws": 4,
+        "rejected": [],
+        "rejection_reasons": {}
+      },
+      "validation": {
+        "accepted": 7,
+        "draws": 7,
+        "rejected": [],
+        "rejection_reasons": {}
+      }
+    },
+    "L0_0.75_anti": {
+      "test": {
+        "accepted": 4,
+        "draws": 4,
+        "rejected": [],
+        "rejection_reasons": {}
+      },
+      "validation": {
+        "accepted": 7,
+        "draws": 7,
+        "rejected": [],
+        "rejection_reasons": {}
+      }
+    },
+    "L0_0.9_pos": {
+      "test": {
+        "accepted": 4,
+        "draws": 6,
+        "rejected": [
+          {
+            "seed": 1040001,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1040003,
+            "reason": "infeasible"
+          }
+        ],
+        "rejection_reasons": {
+          "infeasible": 2
+        }
+      },
+      "validation": {
+        "accepted": 6,
+        "draws": 11,
+        "rejected": [
+          {
+            "seed": 2040001,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2040002,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2040003,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2040005,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2040008,
+            "reason": "infeasible"
+          }
+        ],
+        "rejection_reasons": {
+          "infeasible": 2,
+          "diversity": 3
+        }
+      }
+    },
+    "L0_0.9_anti": {
+      "test": {
+        "accepted": 4,
+        "draws": 58,
+        "rejected": [
+          {
+            "seed": 1050000,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050001,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050002,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1050003,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050004,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050005,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050006,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050007,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050008,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050009,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050010,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050011,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1050012,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050013,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050014,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050015,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050016,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050017,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1050018,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050019,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050021,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050022,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050023,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1050024,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050025,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050026,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050027,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050028,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050029,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1050030,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050031,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050032,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1050033,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050034,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1050035,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050036,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050037,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050038,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050039,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050040,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050041,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050042,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050043,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050044,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050047,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1050048,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050049,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1050050,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050051,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050052,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050053,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050054,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050055,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1050056,
+            "reason": "infeasible"
+          }
+        ],
+        "rejection_reasons": {
+          "infeasible": 45,
+          "diversity": 9
+        }
+      },
+      "validation": {
+        "accepted": 6,
+        "draws": 66,
+        "rejected": [
+          {
+            "seed": 2050000,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050001,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050002,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050003,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050004,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2050005,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2050006,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050007,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050008,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050009,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050010,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050011,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050012,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050013,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050014,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050017,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050018,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050019,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050020,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2050021,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050022,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050024,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050025,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050026,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050027,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050028,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050029,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050030,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050031,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050032,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050033,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050034,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050035,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2050036,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050037,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2050038,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050039,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050040,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050041,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050042,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050044,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050045,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050046,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050047,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050048,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050049,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050050,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050051,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050052,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050053,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050054,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050055,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050056,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050057,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050059,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050060,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050061,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050062,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050063,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2050064,
+            "reason": "infeasible"
+          }
+        ],
+        "rejection_reasons": {
+          "infeasible": 55,
+          "diversity": 5
+        }
+      }
+    },
+    "L1_0.6_pos": {
+      "test": {
+        "accepted": 4,
+        "draws": 4,
+        "rejected": [],
+        "rejection_reasons": {}
+      },
+      "validation": {
+        "accepted": 7,
+        "draws": 14,
+        "rejected": [
+          {
+            "seed": 2060000,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2060003,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2060004,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2060005,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2060006,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2060008,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2060010,
+            "reason": "diversity"
+          }
+        ],
+        "rejection_reasons": {
+          "diversity": 7
+        }
+      }
+    },
+    "L1_0.6_anti": {
+      "test": {
+        "accepted": 4,
+        "draws": 4,
+        "rejected": [],
+        "rejection_reasons": {}
+      },
+      "validation": {
+        "accepted": 7,
+        "draws": 7,
+        "rejected": [],
+        "rejection_reasons": {}
+      }
+    },
+    "L1_0.75_pos": {
+      "test": {
+        "accepted": 4,
+        "draws": 6,
+        "rejected": [
+          {
+            "seed": 1080000,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1080004,
+            "reason": "diversity"
+          }
+        ],
+        "rejection_reasons": {
+          "diversity": 2
+        }
+      },
+      "validation": {
+        "accepted": 7,
+        "draws": 7,
+        "rejected": [],
+        "rejection_reasons": {}
+      }
+    },
+    "L1_0.75_anti": {
+      "test": {
+        "accepted": 4,
+        "draws": 4,
+        "rejected": [],
+        "rejection_reasons": {}
+      },
+      "validation": {
+        "accepted": 7,
+        "draws": 7,
+        "rejected": [],
+        "rejection_reasons": {}
+      }
+    },
+    "L1_0.9_pos": {
+      "test": {
+        "accepted": 4,
+        "draws": 6,
+        "rejected": [
+          {
+            "seed": 1100001,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1100003,
+            "reason": "infeasible"
+          }
+        ],
+        "rejection_reasons": {
+          "infeasible": 2
+        }
+      },
+      "validation": {
+        "accepted": 6,
+        "draws": 6,
+        "rejected": [],
+        "rejection_reasons": {}
+      }
+    },
+    "L1_0.9_anti": {
+      "test": {
+        "accepted": 4,
+        "draws": 4,
+        "rejected": [],
+        "rejection_reasons": {}
+      },
+      "validation": {
+        "accepted": 6,
+        "draws": 7,
+        "rejected": [
+          {
+            "seed": 2110003,
+            "reason": "diversity"
+          }
+        ],
+        "rejection_reasons": {
+          "diversity": 1
+        }
+      }
+    },
+    "L2_0.6_pos": {
+      "test": {
+        "accepted": 4,
+        "draws": 11,
+        "rejected": [
+          {
+            "seed": 1120000,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1120001,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1120002,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1120003,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1120005,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1120006,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1120007,
+            "reason": "diversity"
+          }
+        ],
+        "rejection_reasons": {
+          "diversity": 7
+        }
+      },
+      "validation": {
+        "accepted": 7,
+        "draws": 17,
+        "rejected": [
+          {
+            "seed": 2120000,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2120001,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2120002,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2120003,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2120006,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2120009,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2120011,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2120012,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2120014,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2120015,
+            "reason": "diversity"
+          }
+        ],
+        "rejection_reasons": {
+          "diversity": 10
+        }
+      }
+    },
+    "L2_0.6_anti": {
+      "test": {
+        "accepted": 4,
+        "draws": 8,
+        "rejected": [
+          {
+            "seed": 1130000,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1130001,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1130002,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1130005,
+            "reason": "diversity"
+          }
+        ],
+        "rejection_reasons": {
+          "diversity": 4
+        }
+      },
+      "validation": {
+        "accepted": 7,
+        "draws": 9,
+        "rejected": [
+          {
+            "seed": 2130005,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2130007,
+            "reason": "diversity"
+          }
+        ],
+        "rejection_reasons": {
+          "diversity": 2
+        }
+      }
+    },
+    "L2_0.75_pos": {
+      "test": {
+        "accepted": 4,
+        "draws": 4,
+        "rejected": [],
+        "rejection_reasons": {}
+      },
+      "validation": {
+        "accepted": 7,
+        "draws": 12,
+        "rejected": [
+          {
+            "seed": 2140001,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2140002,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2140007,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2140008,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2140009,
+            "reason": "diversity"
+          }
+        ],
+        "rejection_reasons": {
+          "diversity": 5
+        }
+      }
+    },
+    "L2_0.75_anti": {
+      "test": {
+        "accepted": 4,
+        "draws": 4,
+        "rejected": [],
+        "rejection_reasons": {}
+      },
+      "validation": {
+        "accepted": 7,
+        "draws": 8,
+        "rejected": [
+          {
+            "seed": 2150006,
+            "reason": "diversity"
+          }
+        ],
+        "rejection_reasons": {
+          "diversity": 1
+        }
+      }
+    },
+    "L2_0.9_pos": {
+      "test": {
+        "accepted": 4,
+        "draws": 7,
+        "rejected": [
+          {
+            "seed": 1160002,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1160003,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1160005,
+            "reason": "diversity"
+          }
+        ],
+        "rejection_reasons": {
+          "diversity": 3
+        }
+      },
+      "validation": {
+        "accepted": 6,
+        "draws": 8,
+        "rejected": [
+          {
+            "seed": 2160001,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2160006,
+            "reason": "infeasible"
+          }
+        ],
+        "rejection_reasons": {
+          "infeasible": 2
+        }
+      }
+    },
+    "L2_0.9_anti": {
+      "test": {
+        "accepted": 4,
+        "draws": 4,
+        "rejected": [],
+        "rejection_reasons": {}
+      },
+      "validation": {
+        "accepted": 6,
+        "draws": 7,
+        "rejected": [
+          {
+            "seed": 2170003,
+            "reason": "diversity"
+          }
+        ],
+        "rejection_reasons": {
+          "diversity": 1
+        }
+      }
+    },
+    "L3_0.6_pos": {
+      "test": {
+        "accepted": 4,
+        "draws": 6,
+        "rejected": [
+          {
+            "seed": 1180001,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1180004,
+            "reason": "diversity"
+          }
+        ],
+        "rejection_reasons": {
+          "diversity": 2
+        }
+      },
+      "validation": {
+        "accepted": 7,
+        "draws": 8,
+        "rejected": [
+          {
+            "seed": 2180005,
+            "reason": "diversity"
+          }
+        ],
+        "rejection_reasons": {
+          "diversity": 1
+        }
+      }
+    },
+    "L3_0.6_anti": {
+      "test": {
+        "accepted": 4,
+        "draws": 4,
+        "rejected": [],
+        "rejection_reasons": {}
+      },
+      "validation": {
+        "accepted": 7,
+        "draws": 8,
+        "rejected": [
+          {
+            "seed": 2190005,
+            "reason": "diversity"
+          }
+        ],
+        "rejection_reasons": {
+          "diversity": 1
+        }
+      }
+    },
+    "L3_0.75_pos": {
+      "test": {
+        "accepted": 4,
+        "draws": 4,
+        "rejected": [],
+        "rejection_reasons": {}
+      },
+      "validation": {
+        "accepted": 7,
+        "draws": 10,
+        "rejected": [
+          {
+            "seed": 2200000,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2200001,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2200007,
+            "reason": "diversity"
+          }
+        ],
+        "rejection_reasons": {
+          "diversity": 3
+        }
+      }
+    },
+    "L3_0.75_anti": {
+      "test": {
+        "accepted": 4,
+        "draws": 4,
+        "rejected": [],
+        "rejection_reasons": {}
+      },
+      "validation": {
+        "accepted": 7,
+        "draws": 7,
+        "rejected": [],
+        "rejection_reasons": {}
+      }
+    },
+    "L3_0.9_pos": {
+      "test": {
+        "accepted": 4,
+        "draws": 4,
+        "rejected": [],
+        "rejection_reasons": {}
+      },
+      "validation": {
+        "accepted": 6,
+        "draws": 7,
+        "rejected": [
+          {
+            "seed": 2220000,
+            "reason": "diversity"
+          }
+        ],
+        "rejection_reasons": {
+          "diversity": 1
+        }
+      }
+    },
+    "L3_0.9_anti": {
+      "test": {
+        "accepted": 4,
+        "draws": 7,
+        "rejected": [
+          {
+            "seed": 1230000,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1230001,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1230004,
+            "reason": "infeasible"
+          }
+        ],
+        "rejection_reasons": {
+          "diversity": 1,
+          "infeasible": 2
+        }
+      },
+      "validation": {
+        "accepted": 6,
+        "draws": 8,
+        "rejected": [
+          {
+            "seed": 2230003,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2230004,
+            "reason": "infeasible"
+          }
+        ],
+        "rejection_reasons": {
+          "diversity": 1,
+          "infeasible": 1
+        }
+      }
+    },
+    "L4_0.6_pos": {
+      "test": {
+        "accepted": 4,
+        "draws": 108,
+        "rejected": [
+          {
+            "seed": 1240000,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240001,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240002,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240003,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240004,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240005,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240006,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240007,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240008,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240009,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240010,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240011,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240012,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240013,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240014,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240015,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240016,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240017,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240018,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240019,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240020,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240021,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240022,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240023,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240024,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240025,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240026,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240027,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240028,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240029,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240030,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240031,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240032,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240034,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240035,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240036,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240037,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240038,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240039,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240041,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240042,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240043,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240044,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240045,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240046,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240047,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240048,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240049,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240050,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240051,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240052,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240053,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240054,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240056,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240057,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240058,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240059,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240060,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240061,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240062,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240063,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240064,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240065,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240066,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240067,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240068,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240069,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240070,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240071,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240072,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240073,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240074,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240075,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240076,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240077,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240078,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240079,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240080,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240081,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240082,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240083,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240084,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240085,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240086,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240087,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240088,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240089,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240090,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240091,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240092,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240093,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240094,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240095,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240096,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240097,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240098,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240099,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240100,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240101,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240102,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240103,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240104,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240105,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1240106,
+            "reason": "diversity"
+          }
+        ],
+        "rejection_reasons": {
+          "diversity": 104
+        }
+      },
+      "validation": {
+        "accepted": 7,
+        "draws": 126,
+        "rejected": [
+          {
+            "seed": 2240000,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240001,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240002,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240003,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240004,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240005,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240006,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240007,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240008,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240009,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240010,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240011,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240012,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240013,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240014,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240015,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240017,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240019,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240020,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240021,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240022,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240023,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240024,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240025,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240026,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240027,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240028,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240029,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240030,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240031,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240032,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240033,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240034,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240035,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240036,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240037,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240038,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240039,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240040,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240041,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240042,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240043,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240044,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240045,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240046,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240047,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240048,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240049,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240050,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240051,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240052,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240053,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240055,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240056,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240057,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240058,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240059,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240060,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240061,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240062,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240063,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240064,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240065,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240066,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240068,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240069,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240070,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240071,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240072,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240073,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240074,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240075,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240076,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240077,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240078,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240079,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240080,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240081,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240082,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240083,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240084,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240085,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240086,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240087,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240088,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240089,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240090,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240091,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240092,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240093,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240094,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240095,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240096,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240097,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240098,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240099,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240100,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240101,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240102,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240103,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240104,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240105,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240106,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240107,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240108,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240109,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240110,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240111,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240112,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240113,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240114,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240115,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240117,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240119,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240120,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240121,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240122,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240123,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2240124,
+            "reason": "diversity"
+          }
+        ],
+        "rejection_reasons": {
+          "diversity": 119
+        }
+      }
+    },
+    "L4_0.6_anti": {
+      "test": {
+        "accepted": 4,
+        "draws": 18,
+        "rejected": [
+          {
+            "seed": 1250000,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1250001,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1250002,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1250003,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1250004,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1250005,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1250006,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1250007,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1250009,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1250010,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1250011,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1250012,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1250013,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1250014,
+            "reason": "diversity"
+          }
+        ],
+        "rejection_reasons": {
+          "diversity": 14
+        }
+      },
+      "validation": {
+        "accepted": 7,
+        "draws": 95,
+        "rejected": [
+          {
+            "seed": 2250000,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250001,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250002,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250003,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250004,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250005,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250006,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250007,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250008,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250009,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250010,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250011,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250013,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250014,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250015,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250016,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250017,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250018,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250019,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250020,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250021,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250022,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250023,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250024,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250025,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250026,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250028,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250030,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250031,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250032,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250033,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250034,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250035,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250036,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250037,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250038,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250039,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250040,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250041,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250042,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250044,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250045,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250046,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250047,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250048,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250049,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250050,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250051,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250052,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250053,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250054,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250055,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250056,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250057,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250059,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250060,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250061,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250062,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250063,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250064,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250065,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250066,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250068,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250069,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250070,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250071,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250072,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250073,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250074,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250075,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250076,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250077,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250078,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250079,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250080,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250081,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250082,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250083,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250084,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250085,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250086,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250087,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250088,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250089,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250090,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250091,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250092,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2250093,
+            "reason": "diversity"
+          }
+        ],
+        "rejection_reasons": {
+          "diversity": 88
+        }
+      }
+    },
+    "L4_0.75_pos": {
+      "test": {
+        "accepted": 4,
+        "draws": 7,
+        "rejected": [
+          {
+            "seed": 1260000,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1260001,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1260004,
+            "reason": "diversity"
+          }
+        ],
+        "rejection_reasons": {
+          "diversity": 3
+        }
+      },
+      "validation": {
+        "accepted": 7,
+        "draws": 45,
+        "rejected": [
+          {
+            "seed": 2260000,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2260001,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2260003,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2260004,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2260005,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2260007,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2260008,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2260009,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2260010,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2260011,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2260012,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2260013,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2260014,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2260015,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2260016,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2260017,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2260018,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2260019,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2260020,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2260021,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2260022,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2260023,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2260024,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2260025,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2260026,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2260027,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2260028,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2260029,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2260030,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2260031,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2260033,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2260034,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2260035,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2260037,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2260038,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2260039,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2260040,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2260042,
+            "reason": "diversity"
+          }
+        ],
+        "rejection_reasons": {
+          "diversity": 38
+        }
+      }
+    },
+    "L4_0.75_anti": {
+      "test": {
+        "accepted": 4,
+        "draws": 15,
+        "rejected": [
+          {
+            "seed": 1270000,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1270001,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1270002,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1270003,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1270005,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1270006,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1270007,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1270010,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1270011,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1270012,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1270013,
+            "reason": "diversity"
+          }
+        ],
+        "rejection_reasons": {
+          "diversity": 11
+        }
+      },
+      "validation": {
+        "accepted": 7,
+        "draws": 20,
+        "rejected": [
+          {
+            "seed": 2270000,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2270001,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2270002,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2270003,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2270004,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2270006,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2270007,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2270008,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2270010,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2270012,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2270014,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2270015,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2270018,
+            "reason": "diversity"
+          }
+        ],
+        "rejection_reasons": {
+          "diversity": 13
+        }
+      }
+    },
+    "L4_0.9_pos": {
+      "test": {
+        "accepted": 4,
+        "draws": 22,
+        "rejected": [
+          {
+            "seed": 1280001,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1280002,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1280003,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1280004,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1280005,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1280006,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1280007,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1280008,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1280009,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1280012,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1280013,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1280014,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1280015,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1280016,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1280017,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1280018,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1280019,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1280020,
+            "reason": "diversity"
+          }
+        ],
+        "rejection_reasons": {
+          "diversity": 18
+        }
+      },
+      "validation": {
+        "accepted": 6,
+        "draws": 17,
+        "rejected": [
+          {
+            "seed": 2280000,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2280003,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2280004,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2280007,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 2280008,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2280010,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2280011,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2280012,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2280013,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2280014,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2280015,
+            "reason": "diversity"
+          }
+        ],
+        "rejection_reasons": {
+          "diversity": 10,
+          "infeasible": 1
+        }
+      }
+    },
+    "L4_0.9_anti": {
+      "test": {
+        "accepted": 4,
+        "draws": 18,
+        "rejected": [
+          {
+            "seed": 1290000,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1290001,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1290002,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1290003,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1290004,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1290005,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1290006,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1290008,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1290009,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1290010,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1290011,
+            "reason": "infeasible"
+          },
+          {
+            "seed": 1290012,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1290014,
+            "reason": "diversity"
+          },
+          {
+            "seed": 1290015,
+            "reason": "diversity"
+          }
+        ],
+        "rejection_reasons": {
+          "diversity": 11,
+          "infeasible": 3
+        }
+      },
+      "validation": {
+        "accepted": 6,
+        "draws": 14,
+        "rejected": [
+          {
+            "seed": 2290000,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2290002,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2290004,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2290005,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2290006,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2290008,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2290009,
+            "reason": "diversity"
+          },
+          {
+            "seed": 2290011,
+            "reason": "diversity"
+          }
+        ],
+        "rejection_reasons": {
+          "diversity": 8
+        }
+      }
+    }
+  },
+  "trap_rates": {
+    "L0_0.6_pos": {
+      "test": {
+        "count": 3,
+        "total": 4
+      },
+      "validation": {
+        "count": 3,
+        "total": 7
+      }
+    },
+    "L0_0.6_anti": {
+      "test": {
+        "count": 2,
+        "total": 4
+      },
+      "validation": {
+        "count": 4,
+        "total": 7
+      }
+    },
+    "L0_0.75_pos": {
+      "test": {
+        "count": 0,
+        "total": 4
+      },
+      "validation": {
+        "count": 0,
+        "total": 7
+      }
+    },
+    "L0_0.75_anti": {
+      "test": {
+        "count": 4,
+        "total": 4
+      },
+      "validation": {
+        "count": 3,
+        "total": 7
+      }
+    },
+    "L0_0.9_pos": {
+      "test": {
+        "count": 1,
+        "total": 4
+      },
+      "validation": {
+        "count": 2,
+        "total": 6
+      }
+    },
+    "L0_0.9_anti": {
+      "test": {
+        "count": 3,
+        "total": 4
+      },
+      "validation": {
+        "count": 6,
+        "total": 6
+      }
+    },
+    "L1_0.6_pos": {
+      "test": {
+        "count": 2,
+        "total": 4
+      },
+      "validation": {
+        "count": 5,
+        "total": 7
+      }
+    },
+    "L1_0.6_anti": {
+      "test": {
+        "count": 3,
+        "total": 4
+      },
+      "validation": {
+        "count": 5,
+        "total": 7
+      }
+    },
+    "L1_0.75_pos": {
+      "test": {
+        "count": 0,
+        "total": 4
+      },
+      "validation": {
+        "count": 0,
+        "total": 7
+      }
+    },
+    "L1_0.75_anti": {
+      "test": {
+        "count": 1,
+        "total": 4
+      },
+      "validation": {
+        "count": 2,
+        "total": 7
+      }
+    },
+    "L1_0.9_pos": {
+      "test": {
+        "count": 1,
+        "total": 4
+      },
+      "validation": {
+        "count": 4,
+        "total": 6
+      }
+    },
+    "L1_0.9_anti": {
+      "test": {
+        "count": 2,
+        "total": 4
+      },
+      "validation": {
+        "count": 3,
+        "total": 6
+      }
+    },
+    "L2_0.6_pos": {
+      "test": {
+        "count": 0,
+        "total": 4
+      },
+      "validation": {
+        "count": 4,
+        "total": 7
+      }
+    },
+    "L2_0.6_anti": {
+      "test": {
+        "count": 3,
+        "total": 4
+      },
+      "validation": {
+        "count": 7,
+        "total": 7
+      }
+    },
+    "L2_0.75_pos": {
+      "test": {
+        "count": 0,
+        "total": 4
+      },
+      "validation": {
+        "count": 0,
+        "total": 7
+      }
+    },
+    "L2_0.75_anti": {
+      "test": {
+        "count": 1,
+        "total": 4
+      },
+      "validation": {
+        "count": 0,
+        "total": 7
+      }
+    },
+    "L2_0.9_pos": {
+      "test": {
+        "count": 1,
+        "total": 4
+      },
+      "validation": {
+        "count": 1,
+        "total": 6
+      }
+    },
+    "L2_0.9_anti": {
+      "test": {
+        "count": 4,
+        "total": 4
+      },
+      "validation": {
+        "count": 4,
+        "total": 6
+      }
+    },
+    "L3_0.6_pos": {
+      "test": {
+        "count": 0,
+        "total": 4
+      },
+      "validation": {
+        "count": 1,
+        "total": 7
+      }
+    },
+    "L3_0.6_anti": {
+      "test": {
+        "count": 3,
+        "total": 4
+      },
+      "validation": {
+        "count": 4,
+        "total": 7
+      }
+    },
+    "L3_0.75_pos": {
+      "test": {
+        "count": 3,
+        "total": 4
+      },
+      "validation": {
+        "count": 3,
+        "total": 7
+      }
+    },
+    "L3_0.75_anti": {
+      "test": {
+        "count": 2,
+        "total": 4
+      },
+      "validation": {
+        "count": 2,
+        "total": 7
+      }
+    },
+    "L3_0.9_pos": {
+      "test": {
+        "count": 3,
+        "total": 4
+      },
+      "validation": {
+        "count": 6,
+        "total": 6
+      }
+    },
+    "L3_0.9_anti": {
+      "test": {
+        "count": 4,
+        "total": 4
+      },
+      "validation": {
+        "count": 6,
+        "total": 6
+      }
+    },
+    "L4_0.6_pos": {
+      "test": {
+        "count": 0,
+        "total": 4
+      },
+      "validation": {
+        "count": 0,
+        "total": 7
+      }
+    },
+    "L4_0.6_anti": {
+      "test": {
+        "count": 0,
+        "total": 4
+      },
+      "validation": {
+        "count": 3,
+        "total": 7
+      }
+    },
+    "L4_0.75_pos": {
+      "test": {
+        "count": 2,
+        "total": 4
+      },
+      "validation": {
+        "count": 7,
+        "total": 7
+      }
+    },
+    "L4_0.75_anti": {
+      "test": {
+        "count": 2,
+        "total": 4
+      },
+      "validation": {
+        "count": 2,
+        "total": 7
+      }
+    },
+    "L4_0.9_pos": {
+      "test": {
+        "count": 3,
+        "total": 4
+      },
+      "validation": {
+        "count": 3,
+        "total": 6
+      }
+    },
+    "L4_0.9_anti": {
+      "test": {
+        "count": 3,
+        "total": 4
+      },
+      "validation": {
+        "count": 6,
+        "total": 6
+      }
+    }
+  },
+  "qubits": {
+    "L0": {
+      "Q-std": {
+        "min": 42,
+        "median": 42.0,
+        "max": 42
+      },
+      "Q-DW": {
+        "min": 37,
+        "median": 37.0,
+        "max": 37
+      },
+      "Q-DW-UP": {
+        "min": 13,
+        "median": 13.0,
+        "max": 13
+      }
+    },
+    "L1": {
+      "Q-std": {
+        "min": 45,
+        "median": 45.0,
+        "max": 45
+      },
+      "Q-DW": {
+        "min": 39,
+        "median": 39.0,
+        "max": 39
+      },
+      "Q-DW-UP": {
+        "min": 15,
+        "median": 15.0,
+        "max": 15
+      }
+    },
+    "L2": {
+      "Q-std": {
+        "min": 51,
+        "median": 51.0,
+        "max": 51
+      },
+      "Q-DW": {
+        "min": 43,
+        "median": 43.0,
+        "max": 43
+      },
+      "Q-DW-UP": {
+        "min": 19,
+        "median": 19.0,
+        "max": 19
+      }
+    },
+    "L3": {
+      "Q-std": {
+        "min": 68,
+        "median": 68.0,
+        "max": 68
+      },
+      "Q-DW": {
+        "min": 60,
+        "median": 60.0,
+        "max": 60
+      },
+      "Q-DW-UP": {
+        "min": 28,
+        "median": 28.0,
+        "max": 28
+      }
+    },
+    "L4": {
+      "Q-std": {
+        "min": 76,
+        "median": 76.0,
+        "max": 76
+      },
+      "Q-DW": {
+        "min": 66,
+        "median": 66.0,
+        "max": 66
+      },
+      "Q-DW-UP": {
+        "min": 34,
+        "median": 34.0,
+        "max": 34
+      }
+    }
+  },
+  "diversity": {
+    "L0_0.6_pos": {
+      "test": {
+        "pearson_r": 0.9694981486281222,
+        "duplicate_pair_rate": 0.09999999999999998
+      },
+      "validation": {
+        "pearson_r": 0.9364835292375057,
+        "duplicate_pair_rate": 0.14285714285714282
+      }
+    },
+    "L0_0.6_anti": {
+      "test": {
+        "pearson_r": -0.9553878242193775,
+        "duplicate_pair_rate": 0.14999999999999997
+      },
+      "validation": {
+        "pearson_r": -0.9112582601286245,
+        "duplicate_pair_rate": 0.14285714285714282
+      }
+    },
+    "L0_0.75_pos": {
+      "test": {
+        "pearson_r": 0.979702409042451,
+        "duplicate_pair_rate": 0.09999999999999998
+      },
+      "validation": {
+        "pearson_r": 0.9587668413257656,
+        "duplicate_pair_rate": 0.0857142857142857
+      }
+    },
+    "L0_0.75_anti": {
+      "test": {
+        "pearson_r": -0.9684386039310737,
+        "duplicate_pair_rate": 0.19999999999999996
+      },
+      "validation": {
+        "pearson_r": -0.94049689791693,
+        "duplicate_pair_rate": 0.0857142857142857
+      }
+    },
+    "L0_0.9_pos": {
+      "test": {
+        "pearson_r": 0.9301146908509992,
+        "duplicate_pair_rate": 0.04999999999999999
+      },
+      "validation": {
+        "pearson_r": 0.9705017147000505,
+        "duplicate_pair_rate": 0.09999999999999998
+      }
+    },
+    "L0_0.9_anti": {
+      "test": {
+        "pearson_r": -0.8525734595117712,
+        "duplicate_pair_rate": 0.04999999999999999
+      },
+      "validation": {
+        "pearson_r": -0.8412899911809099,
+        "duplicate_pair_rate": 0.06666666666666665
+      }
+    },
+    "L1_0.6_pos": {
+      "test": {
+        "pearson_r": 0.9413244006679004,
+        "duplicate_pair_rate": 0.2916666666666667
+      },
+      "validation": {
+        "pearson_r": 0.9463035299787452,
+        "duplicate_pair_rate": 0.2380952380952381
+      }
+    },
+    "L1_0.6_anti": {
+      "test": {
+        "pearson_r": -0.8674127181755033,
+        "duplicate_pair_rate": 0.25
+      },
+      "validation": {
+        "pearson_r": -0.8164799884790422,
+        "duplicate_pair_rate": 0.16666666666666666
+      }
+    },
+    "L1_0.75_pos": {
+      "test": {
+        "pearson_r": 0.9909347123262133,
+        "duplicate_pair_rate": 0.25
+      },
+      "validation": {
+        "pearson_r": 0.9838744788499828,
+        "duplicate_pair_rate": 0.19047619047619047
+      }
+    },
+    "L1_0.75_anti": {
+      "test": {
+        "pearson_r": -0.9849407653819275,
+        "duplicate_pair_rate": 0.12499999999999997
+      },
+      "validation": {
+        "pearson_r": -0.9448507058304587,
+        "duplicate_pair_rate": 0.19047619047619047
+      }
+    },
+    "L1_0.9_pos": {
+      "test": {
+        "pearson_r": 0.969169302522696,
+        "duplicate_pair_rate": 0.16666666666666663
+      },
+      "validation": {
+        "pearson_r": 0.9261948128394077,
+        "duplicate_pair_rate": 0.2222222222222222
+      }
+    },
+    "L1_0.9_anti": {
+      "test": {
+        "pearson_r": -0.9722611070674303,
+        "duplicate_pair_rate": 0.12499999999999997
+      },
+      "validation": {
+        "pearson_r": -0.9704507132407475,
+        "duplicate_pair_rate": 0.1111111111111111
+      }
+    },
+    "L2_0.6_pos": {
+      "test": {
+        "pearson_r": 0.9370122869169472,
+        "duplicate_pair_rate": 0.3125
+      },
+      "validation": {
+        "pearson_r": 0.9300539213870538,
+        "duplicate_pair_rate": 0.35714285714285715
+      }
+    },
+    "L2_0.6_anti": {
+      "test": {
+        "pearson_r": -0.9164033828951205,
+        "duplicate_pair_rate": 0.34375
+      },
+      "validation": {
+        "pearson_r": -0.819228511158279,
+        "duplicate_pair_rate": 0.32142857142857145
+      }
+    },
+    "L2_0.75_pos": {
+      "test": {
+        "pearson_r": 0.964676804104471,
+        "duplicate_pair_rate": 0.3125
+      },
+      "validation": {
+        "pearson_r": 0.9042348011203516,
+        "duplicate_pair_rate": 0.32142857142857145
+      }
+    },
+    "L2_0.75_anti": {
+      "test": {
+        "pearson_r": -0.9104738318392451,
+        "duplicate_pair_rate": 0.3125
+      },
+      "validation": {
+        "pearson_r": -0.9259863471088918,
+        "duplicate_pair_rate": 0.26785714285714285
+      }
+    },
+    "L2_0.9_pos": {
+      "test": {
+        "pearson_r": 0.933807909666788,
+        "duplicate_pair_rate": 0.3125
+      },
+      "validation": {
+        "pearson_r": 0.9701382456334555,
+        "duplicate_pair_rate": 0.2916666666666667
+      }
+    },
+    "L2_0.9_anti": {
+      "test": {
+        "pearson_r": -0.9595305800737407,
+        "duplicate_pair_rate": 0.25
+      },
+      "validation": {
+        "pearson_r": -0.9281247067609026,
+        "duplicate_pair_rate": 0.3125
+      }
+    },
+    "L3_0.6_pos": {
+      "test": {
+        "pearson_r": 0.9075890081893753,
+        "duplicate_pair_rate": 0.28125
+      },
+      "validation": {
+        "pearson_r": 0.9441068994313748,
+        "duplicate_pair_rate": 0.32142857142857145
+      }
+    },
+    "L3_0.6_anti": {
+      "test": {
+        "pearson_r": -0.9473926606786981,
+        "duplicate_pair_rate": 0.3125
+      },
+      "validation": {
+        "pearson_r": -0.9435462850638577,
+        "duplicate_pair_rate": 0.3392857142857143
+      }
+    },
+    "L3_0.75_pos": {
+      "test": {
+        "pearson_r": 0.9710687728559776,
+        "duplicate_pair_rate": 0.28125
+      },
+      "validation": {
+        "pearson_r": 0.9745372743644026,
+        "duplicate_pair_rate": 0.23214285714285715
+      }
+    },
+    "L3_0.75_anti": {
+      "test": {
+        "pearson_r": -0.9263119306312357,
+        "duplicate_pair_rate": 0.25
+      },
+      "validation": {
+        "pearson_r": -0.974800660133693,
+        "duplicate_pair_rate": 0.25
+      }
+    },
+    "L3_0.9_pos": {
+      "test": {
+        "pearson_r": 0.9941330876121484,
+        "duplicate_pair_rate": 0.21875
+      },
+      "validation": {
+        "pearson_r": 0.976154200246095,
+        "duplicate_pair_rate": 0.16666666666666666
+      }
+    },
+    "L3_0.9_anti": {
+      "test": {
+        "pearson_r": -0.9078678601418954,
+        "duplicate_pair_rate": 0.21875
+      },
+      "validation": {
+        "pearson_r": -0.9703159967510493,
+        "duplicate_pair_rate": 0.16666666666666666
+      }
+    },
+    "L4_0.6_pos": {
+      "test": {
+        "pearson_r": 0.9136450601447903,
+        "duplicate_pair_rate": 0.30000000000000004
+      },
+      "validation": {
+        "pearson_r": 0.9222000288828459,
+        "duplicate_pair_rate": 0.30000000000000004
+      }
+    },
+    "L4_0.6_anti": {
+      "test": {
+        "pearson_r": -0.841280461301217,
+        "duplicate_pair_rate": 0.275
+      },
+      "validation": {
+        "pearson_r": -0.8731185725771018,
+        "duplicate_pair_rate": 0.30000000000000004
+      }
+    },
+    "L4_0.75_pos": {
+      "test": {
+        "pearson_r": 0.9575518683933525,
+        "duplicate_pair_rate": 0.275
+      },
+      "validation": {
+        "pearson_r": 0.9487283946183557,
+        "duplicate_pair_rate": 0.27142857142857146
+      }
+    },
+    "L4_0.75_anti": {
+      "test": {
+        "pearson_r": -0.9210283490117374,
+        "duplicate_pair_rate": 0.25
+      },
+      "validation": {
+        "pearson_r": -0.9415911111113862,
+        "duplicate_pair_rate": 0.28571428571428575
+      }
+    },
+    "L4_0.9_pos": {
+      "test": {
+        "pearson_r": 0.9445931460247826,
+        "duplicate_pair_rate": 0.275
+      },
+      "validation": {
+        "pearson_r": 0.963615991635316,
+        "duplicate_pair_rate": 0.26666666666666666
+      }
+    },
+    "L4_0.9_anti": {
+      "test": {
+        "pearson_r": -0.9709825302463063,
+        "duplicate_pair_rate": 0.275
+      },
+      "validation": {
+        "pearson_r": -0.9576273908758525,
+        "duplicate_pair_rate": 0.2333333333333333
+      }
+    }
+  },
+  "runtime_seconds": 5.282
+}

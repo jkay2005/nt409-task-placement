@@ -1,0 +1,5254 @@
+{
+  "test": {
+    "L0_0.6_pos_1000000": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 2,
+      "BFD_hosts": 2,
+      "trap": false
+    },
+    "L0_0.6_pos_1000001": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        2,
+        0,
+        0,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L0_0.6_pos_1000002": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        2,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L0_0.6_pos_1000003": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        2,
+        0,
+        0,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 2,
+      "trap": true
+    },
+    "L0_0.6_anti_1010000": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 2,
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L0_0.6_anti_1010001": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        2,
+        0,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L0_0.6_anti_1010003": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        1,
+        0,
+        1,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L0_0.6_anti_1010006": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        1,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L0_0.75_pos_1020000": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        2,
+        0,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L0_0.75_pos_1020001": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        2,
+        0,
+        0,
+        2,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L0_0.75_pos_1020002": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        1,
+        1,
+        1,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L0_0.75_pos_1020003": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        2,
+        2,
+        1,
+        0
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L0_0.75_anti_1030000": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        1,
+        1,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L0_0.75_anti_1030001": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        2,
+        2,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L0_0.75_anti_1030002": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        0,
+        2,
+        0,
+        2
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L0_0.75_anti_1030003": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        2,
+        2,
+        0,
+        0
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L0_0.9_pos_1040000": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        2,
+        1,
+        2,
+        0
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L0_0.9_pos_1040002": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        2,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L0_0.9_pos_1040004": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        2,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L0_0.9_pos_1040005": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L0_0.9_anti_1050020": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        2,
+        0,
+        1,
+        2
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L0_0.9_anti_1050045": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        2,
+        0,
+        1,
+        1
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L0_0.9_anti_1050046": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        2,
+        1,
+        0,
+        2,
+        1
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L0_0.9_anti_1050057": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        2,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L1_0.6_pos_1060000": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 2,
+      "BFD_hosts": 2,
+      "trap": false
+    },
+    "L1_0.6_pos_1060001": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 2,
+      "BFD_hosts": 2,
+      "trap": false
+    },
+    "L1_0.6_pos_1060002": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 2,
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L1_0.6_pos_1060003": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        2,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 2,
+      "trap": true
+    },
+    "L1_0.6_anti_1070000": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        1,
+        2,
+        1,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L1_0.6_anti_1070001": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "FirstFit_hosts": 2,
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L1_0.6_anti_1070002": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 2,
+      "BFD_hosts": 2,
+      "trap": false
+    },
+    "L1_0.6_anti_1070003": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        1,
+        2,
+        2,
+        1,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 2,
+      "trap": true
+    },
+    "L1_0.75_pos_1080001": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L1_0.75_pos_1080002": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L1_0.75_pos_1080003": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L1_0.75_pos_1080005": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        2,
+        2,
+        1,
+        0
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L1_0.75_anti_1090000": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        1,
+        2,
+        2,
+        1,
+        0
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L1_0.75_anti_1090001": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L1_0.75_anti_1090002": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        2,
+        0,
+        1,
+        1,
+        2,
+        0
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L1_0.75_anti_1090003": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        2,
+        2,
+        1,
+        1,
+        0,
+        0
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L1_0.9_pos_1100000": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        0,
+        0,
+        1,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L1_0.9_pos_1100002": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        2,
+        1,
+        0,
+        2,
+        1,
+        0
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L1_0.9_pos_1100004": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        2,
+        2,
+        1,
+        0,
+        0
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L1_0.9_pos_1100005": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        1,
+        2,
+        1,
+        2,
+        0
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L1_0.9_anti_1110000": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        2,
+        1,
+        2,
+        1
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L1_0.9_anti_1110001": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L1_0.9_anti_1110002": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        1,
+        1,
+        0,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L1_0.9_anti_1110003": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        2,
+        2,
+        1,
+        0,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L2_0.6_pos_1120004": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 2,
+      "BFD_hosts": 2,
+      "trap": false
+    },
+    "L2_0.6_pos_1120008": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 2,
+      "BFD_hosts": 2,
+      "trap": false
+    },
+    "L2_0.6_pos_1120009": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "FirstFit_hosts": 2,
+      "BFD_hosts": 2,
+      "trap": false
+    },
+    "L2_0.6_pos_1120010": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 2,
+      "BFD_hosts": 2,
+      "trap": false
+    },
+    "L2_0.6_anti_1130003": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L2_0.6_anti_1130004": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 2,
+      "BFD_hosts": 2,
+      "trap": false
+    },
+    "L2_0.6_anti_1130006": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 2,
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L2_0.6_anti_1130007": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 2,
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L2_0.75_pos_1140000": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        2,
+        2,
+        2,
+        0,
+        2,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L2_0.75_pos_1140001": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        2,
+        0
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L2_0.75_pos_1140002": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L2_0.75_pos_1140003": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L2_0.75_anti_1150000": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L2_0.75_anti_1150001": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L2_0.75_anti_1150002": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L2_0.75_anti_1150003": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L2_0.9_pos_1160000": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        1,
+        0,
+        2,
+        0,
+        1,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L2_0.9_pos_1160001": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L2_0.9_pos_1160004": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L2_0.9_pos_1160006": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        2,
+        1,
+        1,
+        2,
+        1,
+        1,
+        0
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L2_0.9_anti_1170000": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        2,
+        2,
+        1,
+        2
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L2_0.9_anti_1170001": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        2,
+        1,
+        2,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L2_0.9_anti_1170002": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        2,
+        0,
+        1,
+        1,
+        2,
+        2
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L2_0.9_anti_1170003": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        2,
+        0,
+        1,
+        1,
+        2,
+        2,
+        1,
+        0
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L3_0.6_pos_1180000": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L3_0.6_pos_1180002": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        1,
+        0,
+        2,
+        0,
+        1,
+        1,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L3_0.6_pos_1180003": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        2,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L3_0.6_pos_1180005": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L3_0.6_anti_1190000": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        2,
+        1,
+        2,
+        3,
+        1,
+        1,
+        3,
+        3
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L3_0.6_anti_1190001": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L3_0.6_anti_1190002": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        0,
+        1,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L3_0.6_anti_1190003": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L3_0.75_pos_1200000": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L3_0.75_pos_1200001": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        2,
+        3
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": false
+    },
+    "L3_0.75_pos_1200002": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        0,
+        3,
+        1,
+        3,
+        1,
+        0,
+        0
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L3_0.75_pos_1200003": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        3,
+        2,
+        3,
+        2,
+        1,
+        3,
+        2
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L3_0.75_anti_1210000": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        3,
+        2,
+        2,
+        3,
+        1,
+        3
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L3_0.75_anti_1210001": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        2,
+        3,
+        3,
+        2,
+        1,
+        0,
+        1,
+        0
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L3_0.75_anti_1210002": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        3,
+        3,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": false
+    },
+    "L3_0.75_anti_1210003": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        2,
+        3,
+        3,
+        2,
+        0,
+        1,
+        0,
+        1
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": false
+    },
+    "L3_0.9_pos_1220000": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        0,
+        1,
+        3,
+        2,
+        3,
+        3,
+        0
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L3_0.9_pos_1220001": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        2,
+        0,
+        3,
+        1,
+        3,
+        0,
+        1
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L3_0.9_pos_1220002": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        0,
+        2,
+        3,
+        3,
+        0,
+        2,
+        3
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L3_0.9_pos_1220003": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        0,
+        2,
+        0,
+        1,
+        2,
+        3,
+        3
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": false
+    },
+    "L3_0.9_anti_1230002": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        2,
+        3,
+        3,
+        2,
+        1,
+        0,
+        0
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L3_0.9_anti_1230003": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        3,
+        3,
+        1,
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L3_0.9_anti_1230005": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        2,
+        1,
+        0,
+        2,
+        3,
+        1,
+        0,
+        3
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L3_0.9_anti_1230006": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        0,
+        2,
+        3,
+        1,
+        3,
+        0,
+        2
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L4_0.6_pos_1240033": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        2,
+        1,
+        2,
+        0
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L4_0.6_pos_1240040": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L4_0.6_pos_1240055": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L4_0.6_pos_1240107": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L4_0.6_anti_1250008": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L4_0.6_anti_1250015": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L4_0.6_anti_1250016": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L4_0.6_anti_1250017": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L4_0.75_pos_1260002": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        2,
+        0,
+        1,
+        1,
+        2,
+        0,
+        0,
+        1
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L4_0.75_pos_1260003": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        3,
+        3
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": false
+    },
+    "L4_0.75_pos_1260005": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        3,
+        2,
+        1,
+        3,
+        3
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": false
+    },
+    "L4_0.75_pos_1260006": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        3,
+        0
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L4_0.75_anti_1270004": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        2,
+        2,
+        3,
+        1,
+        1,
+        1,
+        3,
+        1,
+        2,
+        3
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L4_0.75_anti_1270008": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        2,
+        2,
+        2,
+        3
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": false
+    },
+    "L4_0.75_anti_1270009": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        2,
+        3,
+        1,
+        2,
+        3,
+        1,
+        2,
+        3,
+        3,
+        1
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L4_0.75_anti_1270014": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        3,
+        2,
+        2,
+        3,
+        3,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": false
+    },
+    "L4_0.9_pos_1280000": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        1,
+        0,
+        1,
+        2,
+        0,
+        3,
+        1,
+        3,
+        1
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L4_0.9_pos_1280010": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        1,
+        2,
+        3
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": false
+    },
+    "L4_0.9_pos_1280011": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        2,
+        0,
+        1,
+        3,
+        3,
+        2,
+        3,
+        0,
+        2
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L4_0.9_pos_1280021": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        3,
+        1,
+        0,
+        1,
+        2,
+        3,
+        2,
+        2
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L4_0.9_anti_1290007": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        3,
+        0,
+        2,
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L4_0.9_anti_1290013": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        1,
+        2,
+        3,
+        2,
+        0,
+        2,
+        0,
+        3,
+        3
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L4_0.9_anti_1290016": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        3,
+        2,
+        3,
+        2,
+        0,
+        1,
+        2,
+        1,
+        0
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L4_0.9_anti_1290017": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        2,
+        3,
+        1,
+        0,
+        1,
+        3,
+        2,
+        1,
+        3
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": false
+    }
+  },
+  "validation": {
+    "L0_0.6_pos_2000001": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 2,
+      "trap": true
+    },
+    "L0_0.6_pos_2000002": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 2,
+      "BFD_hosts": 2,
+      "trap": false
+    },
+    "L0_0.6_pos_2000003": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L0_0.6_pos_2000004": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 2,
+      "BFD_hosts": 2,
+      "trap": false
+    },
+    "L0_0.6_pos_2000005": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L0_0.6_pos_2000006": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "FirstFit_hosts": 2,
+      "BFD_hosts": 2,
+      "trap": false
+    },
+    "L0_0.6_pos_2000007": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 2,
+      "BFD_hosts": 2,
+      "trap": false
+    },
+    "L0_0.6_anti_2010000": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        1,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L0_0.6_anti_2010002": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L0_0.6_anti_2010003": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L0_0.6_anti_2010004": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        1,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L0_0.6_anti_2010005": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        2,
+        1,
+        1,
+        2,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L0_0.6_anti_2010007": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 2,
+      "BFD_hosts": 2,
+      "trap": false
+    },
+    "L0_0.6_anti_2010008": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        2,
+        2,
+        0,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L0_0.75_pos_2020000": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        2,
+        1,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L0_0.75_pos_2020001": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        2,
+        1,
+        2,
+        0,
+        0
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L0_0.75_pos_2020002": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        2,
+        2,
+        1,
+        0,
+        0
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L0_0.75_pos_2020003": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        0,
+        1,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L0_0.75_pos_2020004": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        1,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L0_0.75_pos_2020005": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        1,
+        1,
+        0,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L0_0.75_pos_2020006": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        2,
+        1,
+        2,
+        1,
+        0
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L0_0.75_anti_2030000": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        0,
+        0,
+        2,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L0_0.75_anti_2030001": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        1,
+        2,
+        0,
+        0
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L0_0.75_anti_2030002": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        1,
+        1,
+        0,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L0_0.75_anti_2030003": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L0_0.75_anti_2030004": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        1,
+        0,
+        2,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L0_0.75_anti_2030005": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        2,
+        1,
+        1,
+        2,
+        0
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L0_0.75_anti_2030006": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        2,
+        0,
+        2,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L0_0.9_pos_2040000": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        2,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L0_0.9_pos_2040004": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        2,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L0_0.9_pos_2040006": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        1,
+        0,
+        2,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L0_0.9_pos_2040007": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        2,
+        1,
+        1,
+        0,
+        0
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L0_0.9_pos_2040009": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        2,
+        0,
+        1,
+        0,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L0_0.9_pos_2040010": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        0,
+        2,
+        1,
+        2
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L0_0.9_anti_2050015": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        2,
+        0,
+        0,
+        2
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L0_0.9_anti_2050016": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        0,
+        2,
+        0,
+        2
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L0_0.9_anti_2050023": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        1,
+        2,
+        0,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L0_0.9_anti_2050043": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        2,
+        2,
+        0,
+        1,
+        0
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L0_0.9_anti_2050058": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        0,
+        0,
+        2,
+        2
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L0_0.9_anti_2050065": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        1,
+        2,
+        1,
+        0
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L1_0.6_pos_2060001": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 2,
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L1_0.6_pos_2060002": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 2,
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L1_0.6_pos_2060007": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        2,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 2,
+      "trap": true
+    },
+    "L1_0.6_pos_2060009": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "FirstFit_hosts": 2,
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L1_0.6_pos_2060011": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L1_0.6_pos_2060012": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "FirstFit_hosts": 2,
+      "BFD_hosts": 2,
+      "trap": false
+    },
+    "L1_0.6_pos_2060013": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 2,
+      "BFD_hosts": 2,
+      "trap": false
+    },
+    "L1_0.6_anti_2070000": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 2,
+      "BFD_hosts": 2,
+      "trap": false
+    },
+    "L1_0.6_anti_2070001": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 2,
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L1_0.6_anti_2070002": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 2,
+      "trap": true
+    },
+    "L1_0.6_anti_2070003": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 2,
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L1_0.6_anti_2070004": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "FirstFit_hosts": 2,
+      "BFD_hosts": 2,
+      "trap": false
+    },
+    "L1_0.6_anti_2070005": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 2,
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L1_0.6_anti_2070006": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        2,
+        2,
+        1,
+        1,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L1_0.75_pos_2080000": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        2,
+        1,
+        0,
+        0,
+        2,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L1_0.75_pos_2080001": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L1_0.75_pos_2080002": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        1,
+        0,
+        1,
+        2,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L1_0.75_pos_2080003": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        2,
+        0,
+        1,
+        0,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L1_0.75_pos_2080004": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        1,
+        2,
+        2,
+        0,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L1_0.75_pos_2080005": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        0
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L1_0.75_pos_2080006": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        2,
+        0,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L1_0.75_anti_2090000": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L1_0.75_anti_2090001": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        2,
+        1,
+        2
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L1_0.75_anti_2090002": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        1,
+        2,
+        1,
+        0,
+        2
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L1_0.75_anti_2090003": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        2,
+        0,
+        2,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L1_0.75_anti_2090004": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        2,
+        0,
+        1,
+        2,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L1_0.75_anti_2090005": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L1_0.75_anti_2090006": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        0,
+        2,
+        0,
+        1,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L1_0.9_pos_2100000": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        1,
+        2,
+        1,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L1_0.9_pos_2100001": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        2,
+        1,
+        2,
+        0,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L1_0.9_pos_2100002": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        2,
+        2,
+        0,
+        1,
+        0,
+        1
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L1_0.9_pos_2100003": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        2,
+        0,
+        2,
+        1,
+        1,
+        0
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L1_0.9_pos_2100004": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        1,
+        0,
+        1,
+        2,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L1_0.9_pos_2100005": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        2,
+        2,
+        1,
+        0,
+        0,
+        1
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L1_0.9_anti_2110000": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        2,
+        1,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L1_0.9_anti_2110001": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L1_0.9_anti_2110002": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        2,
+        1,
+        2,
+        0,
+        1,
+        0
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L1_0.9_anti_2110004": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        2,
+        1,
+        1,
+        0,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L1_0.9_anti_2110005": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        1,
+        2,
+        2,
+        0,
+        1
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L1_0.9_anti_2110006": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        2,
+        2,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L2_0.6_pos_2120004": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 2,
+      "BFD_hosts": 2,
+      "trap": false
+    },
+    "L2_0.6_pos_2120005": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 2,
+      "trap": true
+    },
+    "L2_0.6_pos_2120007": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 2,
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L2_0.6_pos_2120008": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 2,
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L2_0.6_pos_2120010": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 2,
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L2_0.6_pos_2120013": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 2,
+      "BFD_hosts": 2,
+      "trap": false
+    },
+    "L2_0.6_pos_2120016": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "FirstFit_hosts": 2,
+      "BFD_hosts": 2,
+      "trap": false
+    },
+    "L2_0.6_anti_2130000": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 2,
+      "trap": true
+    },
+    "L2_0.6_anti_2130001": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L2_0.6_anti_2130002": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "FirstFit_hosts": 2,
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L2_0.6_anti_2130003": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 2,
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L2_0.6_anti_2130004": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 2,
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L2_0.6_anti_2130006": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 2,
+      "trap": true
+    },
+    "L2_0.6_anti_2130008": {
+      "milp_hosts": 2,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        0,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L2_0.75_pos_2140000": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        2,
+        1,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L2_0.75_pos_2140003": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L2_0.75_pos_2140004": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L2_0.75_pos_2140005": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L2_0.75_pos_2140006": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L2_0.75_pos_2140010": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L2_0.75_pos_2140011": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L2_0.75_anti_2150000": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        1,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L2_0.75_anti_2150001": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L2_0.75_anti_2150002": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L2_0.75_anti_2150003": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L2_0.75_anti_2150004": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L2_0.75_anti_2150005": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L2_0.75_anti_2150007": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L2_0.9_pos_2160000": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        2,
+        0,
+        2
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L2_0.9_pos_2160002": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        2,
+        2,
+        1,
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L2_0.9_pos_2160003": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        0,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L2_0.9_pos_2160004": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        2,
+        0,
+        2,
+        0,
+        1,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L2_0.9_pos_2160005": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        2,
+        1,
+        0,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L2_0.9_pos_2160007": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        2,
+        1,
+        2,
+        0,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L2_0.9_anti_2170000": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        1,
+        0,
+        2,
+        0,
+        2,
+        1,
+        1
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L2_0.9_anti_2170001": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L2_0.9_anti_2170002": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        1,
+        2,
+        0,
+        0,
+        1,
+        2,
+        0
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L2_0.9_anti_2170004": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        1,
+        1,
+        2,
+        0,
+        0,
+        2,
+        0
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L2_0.9_anti_2170005": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        2,
+        2,
+        1,
+        0,
+        2,
+        0,
+        1,
+        0
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L2_0.9_anti_2170006": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        1,
+        2,
+        2
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L3_0.6_pos_2180000": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L3_0.6_pos_2180001": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L3_0.6_pos_2180002": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        3
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 3,
+      "trap": true
+    },
+    "L3_0.6_pos_2180003": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L3_0.6_pos_2180004": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L3_0.6_pos_2180006": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        2,
+        0,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L3_0.6_pos_2180007": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L3_0.6_anti_2190000": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L3_0.6_anti_2190001": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L3_0.6_anti_2190002": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        1,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L3_0.6_anti_2190003": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L3_0.6_anti_2190004": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        2,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L3_0.6_anti_2190006": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        1,
+        0,
+        0,
+        2,
+        2,
+        1,
+        2
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L3_0.6_anti_2190007": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L3_0.75_pos_2200002": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        2,
+        2,
+        3
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": false
+    },
+    "L3_0.75_pos_2200003": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        3,
+        3,
+        2,
+        1,
+        2,
+        1,
+        0,
+        1
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": false
+    },
+    "L3_0.75_pos_2200004": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        3,
+        1,
+        1,
+        0,
+        3,
+        3,
+        0
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L3_0.75_pos_2200005": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        2,
+        1,
+        1,
+        0,
+        0,
+        2,
+        0,
+        2
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L3_0.75_pos_2200006": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        3,
+        3,
+        2,
+        1,
+        0,
+        3,
+        1,
+        1
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": false
+    },
+    "L3_0.75_pos_2200008": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        2,
+        0,
+        3,
+        2,
+        2,
+        3,
+        2
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L3_0.75_pos_2200009": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        3,
+        2,
+        3,
+        0,
+        2,
+        1
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": false
+    },
+    "L3_0.75_anti_2210000": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        1,
+        0,
+        0,
+        2,
+        2,
+        3,
+        3
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": false
+    },
+    "L3_0.75_anti_2210001": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": false
+    },
+    "L3_0.75_anti_2210002": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        3,
+        3,
+        2,
+        2,
+        1,
+        2,
+        1,
+        0
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": false
+    },
+    "L3_0.75_anti_2210003": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        3,
+        3,
+        2,
+        1,
+        1,
+        0,
+        2,
+        0
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L3_0.75_anti_2210004": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        3,
+        3,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": false
+    },
+    "L3_0.75_anti_2210005": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        3,
+        1,
+        3,
+        2,
+        2,
+        3,
+        1,
+        2
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L3_0.75_anti_2210006": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        2,
+        2,
+        1,
+        1,
+        3,
+        0,
+        3,
+        1
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": false
+    },
+    "L3_0.9_pos_2220001": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        1,
+        3,
+        1,
+        0,
+        3,
+        0,
+        2
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L3_0.9_pos_2220002": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        1,
+        0,
+        3,
+        0,
+        2,
+        2,
+        2
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L3_0.9_pos_2220003": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        1,
+        3,
+        0,
+        0,
+        3,
+        2,
+        2
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L3_0.9_pos_2220004": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        0,
+        3,
+        3,
+        1,
+        2,
+        2,
+        0
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L3_0.9_pos_2220005": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        2,
+        0,
+        0,
+        3,
+        0,
+        2,
+        1,
+        1
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L3_0.9_pos_2220006": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        3,
+        3,
+        2,
+        3,
+        1,
+        0,
+        0,
+        2
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L3_0.9_anti_2230000": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        3,
+        2,
+        0,
+        2,
+        3,
+        0,
+        1,
+        1
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L3_0.9_anti_2230001": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        1,
+        2,
+        1,
+        3,
+        0,
+        2,
+        3
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L3_0.9_anti_2230002": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        3,
+        3,
+        2,
+        1,
+        0,
+        1,
+        0,
+        2
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L3_0.9_anti_2230005": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        0,
+        0,
+        3
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L3_0.9_anti_2230006": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        1,
+        3,
+        2,
+        0,
+        0,
+        2,
+        3
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L3_0.9_anti_2230007": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        2,
+        1,
+        3,
+        2,
+        0,
+        1,
+        3,
+        0
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L4_0.6_pos_2240016": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L4_0.6_pos_2240018": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L4_0.6_pos_2240054": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        2,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L4_0.6_pos_2240067": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L4_0.6_pos_2240116": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L4_0.6_pos_2240118": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L4_0.6_pos_2240125": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        2,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L4_0.6_anti_2250012": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L4_0.6_anti_2250027": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L4_0.6_anti_2250029": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L4_0.6_anti_2250043": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        2,
+        2,
+        1
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L4_0.6_anti_2250058": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        1,
+        0,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L4_0.6_anti_2250067": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        0,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 3,
+      "trap": false
+    },
+    "L4_0.6_anti_2250094": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L4_0.75_pos_2260002": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        3,
+        1,
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L4_0.75_pos_2260006": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L4_0.75_pos_2260032": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        3,
+        1,
+        0,
+        0,
+        3,
+        3,
+        0,
+        1,
+        3,
+        1
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L4_0.75_pos_2260036": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        3,
+        2,
+        1,
+        2,
+        1,
+        3,
+        2,
+        3,
+        3,
+        1
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L4_0.75_pos_2260041": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        3,
+        3,
+        0,
+        2,
+        0,
+        0,
+        3,
+        3,
+        2
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L4_0.75_pos_2260043": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        2,
+        2,
+        1,
+        1,
+        1,
+        3,
+        2,
+        3,
+        3
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L4_0.75_pos_2260044": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        2,
+        2,
+        0,
+        1,
+        2
+      ],
+      "FirstFit_hosts": 3,
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L4_0.75_anti_2270005": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        2,
+        2,
+        1,
+        2,
+        3
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": false
+    },
+    "L4_0.75_anti_2270009": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        0,
+        2,
+        1,
+        3,
+        3
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": false
+    },
+    "L4_0.75_anti_2270011": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        3,
+        3,
+        2,
+        3,
+        2,
+        1,
+        1,
+        2,
+        0,
+        0
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": false
+    },
+    "L4_0.75_anti_2270013": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        2,
+        1,
+        1,
+        3,
+        2,
+        3,
+        2,
+        3,
+        3,
+        1
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L4_0.75_anti_2270016": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        3,
+        1,
+        0,
+        2,
+        1,
+        1,
+        3,
+        3
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": false
+    },
+    "L4_0.75_anti_2270017": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        3,
+        2,
+        2,
+        3,
+        3,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": false
+    },
+    "L4_0.75_anti_2270019": {
+      "milp_hosts": 3,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        3,
+        3,
+        3,
+        2,
+        0,
+        2,
+        2
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L4_0.9_pos_2280001": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        3,
+        3,
+        1,
+        1,
+        2,
+        3,
+        2
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L4_0.9_pos_2280002": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        3,
+        1,
+        1,
+        3,
+        2,
+        2,
+        2,
+        0,
+        0
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": false
+    },
+    "L4_0.9_pos_2280005": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        1,
+        1,
+        3,
+        2,
+        3,
+        0,
+        3,
+        3,
+        0
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": false
+    },
+    "L4_0.9_pos_2280006": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        0,
+        3,
+        0,
+        3,
+        1,
+        1,
+        2,
+        2
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L4_0.9_pos_2280009": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        1,
+        1,
+        0,
+        2,
+        0,
+        1,
+        2,
+        3,
+        2
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": 4,
+      "trap": false
+    },
+    "L4_0.9_pos_2280016": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        1,
+        0,
+        2,
+        2,
+        1,
+        0,
+        2,
+        3,
+        3,
+        1
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": 4,
+      "trap": true
+    },
+    "L4_0.9_anti_2290001": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        3,
+        2,
+        3,
+        1,
+        0,
+        2,
+        1,
+        2,
+        1,
+        0
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L4_0.9_anti_2290003": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        0,
+        1,
+        2,
+        3,
+        0,
+        2,
+        3,
+        1,
+        2
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L4_0.9_anti_2290007": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        3,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L4_0.9_anti_2290010": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        3,
+        3,
+        2,
+        1,
+        0,
+        1,
+        2,
+        1,
+        0,
+        0
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L4_0.9_anti_2290012": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        0,
+        1,
+        1,
+        2,
+        0,
+        3,
+        3,
+        2,
+        3,
+        2
+      ],
+      "FirstFit_hosts": 4,
+      "BFD_hosts": "no_placement",
+      "trap": true
+    },
+    "L4_0.9_anti_2290013": {
+      "milp_hosts": 4,
+      "milp_status": "optimal",
+      "milp_placement": [
+        2,
+        3,
+        2,
+        1,
+        0,
+        2,
+        1,
+        0,
+        3,
+        0
+      ],
+      "FirstFit_hosts": "no_placement",
+      "BFD_hosts": "no_placement",
+      "trap": true
+    }
+  }
+}

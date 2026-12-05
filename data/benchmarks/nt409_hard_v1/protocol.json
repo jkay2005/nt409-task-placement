@@ -1,0 +1,79 @@
+{
+  "generator_version": "n31_v2",
+  "levels": {
+    "L0": [
+      5,
+      3
+    ],
+    "L1": [
+      6,
+      3
+    ],
+    "L2": [
+      8,
+      3
+    ],
+    "L3": [
+      8,
+      4
+    ],
+    "L4": [
+      10,
+      4
+    ]
+  },
+  "rho_targets": [
+    0.6,
+    0.75,
+    0.9
+  ],
+  "correlations": [
+    "pos",
+    "anti"
+  ],
+  "host_capacity_range": [
+    8,
+    12
+  ],
+  "task_weight_range": [
+    1,
+    8
+  ],
+  "demand_rounding": "Python round, then bounded weighted apportionment (1..8)",
+  "seeds": {
+    "test": [
+      1000000,
+      2000000
+    ],
+    "validation": [
+      2000000,
+      3000000
+    ],
+    "train": [
+      3000000,
+      4000000
+    ]
+  },
+  "cell_seed_stride": 10000,
+  "train": {
+    "materialized": false,
+    "regeneration": "generate_instance(level, rho, correlation, seed); accept only MILP optimal"
+  },
+  "qaoa_candidate_rule": "L0-L2; each rho 0.75/0.9; first trap and first non-trap by case id",
+  "qaoa_candidates": [
+    "L0_0.75_anti_1030000",
+    "L0_0.75_pos_1020000",
+    "L0_0.9_anti_1050020",
+    "L0_0.9_anti_1050057",
+    "L1_0.75_anti_1090000",
+    "L1_0.75_anti_1090001",
+    "L1_0.9_anti_1110000",
+    "L1_0.9_anti_1110001",
+    "L2_0.75_anti_1150002",
+    "L2_0.75_anti_1150000",
+    "L2_0.9_anti_1170000",
+    "L2_0.9_pos_1160000"
+  ],
+  "qaoa_missing_cells": [],
+  "labels_file": "labels.json"
+}

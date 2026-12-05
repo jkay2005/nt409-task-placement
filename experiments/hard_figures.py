@@ -21,6 +21,9 @@ POLICIES = (
 )
 
 
+ENCODING_COLORS = {"Q-std": "#6A3FA0", "Q-DW": "#2F6DB5", "Q-DW-UP": "#2E7D32"}
+
+
 def apply_style():
     plt.rcParams.update({
         "font.family": "DejaVu Sans", "font.size": 10,
