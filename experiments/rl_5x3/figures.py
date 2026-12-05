@@ -393,34 +393,43 @@ def plot_b6(root):
 
     cases = list(result['frozen'])
     optimum = {c: result['frozen'][c]['MILP']['objective'] for c in cases}
-    cols = ['FirstFit', 'BFD', 'MILP', 'linear_q', 'dqn', 'ppo']
-    fig, ax = plt.subplots(figsize=(13, 4.5)); fig.patch.set_facecolor(SURFACE)
+    cols = ['FirstFit', 'BFD', 'MILP', 'valid_dw', 'linear_q', 'dqn', 'ppo']
+    xs = [0, 1, 2, 3, 4.2, 5.2, 6.2]
+    qrows = {r['instance_id']: r for r in result['quantum_p2'] if r['variant'] == 'valid_dw'}
+    fig, ax = plt.subplots(figsize=(15.5, 4.5)); fig.patch.set_facecolor(SURFACE)
     ax.set_facecolor(SURFACE)
     status_color = {'optimal': '#d7eee2', 'suboptimal': '#f6e6c9', 'none': '#f4d5d0'}
     for i, case in enumerate(cases):
         rows = result['frozen'][case]
         for j, method in enumerate(cols):
-            if method in ('linear_q', 'dqn', 'ppo'):
+            if method == 'valid_dw':
+                q = qrows[case]
+                label = f"tối ưu: {float(q['p_opt'])*100:.2f}%\nhợp lệ: {float(q['p_valid'])*100:.2f}%"
+                color = '#e6e3f1'
+            elif method in ('linear_q', 'dqn', 'ppo'):
                 seeds = [rows[f'{method}_s{s}'] for s in range(70, 75)]
                 k = sum(r['optimal'] for r in seeds)
                 state = 'optimal' if k == 5 else 'suboptimal' if any(r['valid'] for r in seeds) else 'none'
                 label = f'{k}/5 seed tối ưu'
+                color = status_color[state]
             else:
                 r = rows[method]
                 state = 'optimal' if r['optimal'] else 'suboptimal' if r['valid'] else 'none'
                 label = str(r['objective']) if r['valid'] else 'kẹt'
-            ax.add_patch(Rectangle((j-.48, i-.45), .96, .9, facecolor=status_color[state], edgecolor=SURFACE, lw=2))
-            ax.text(j, i, label, ha='center', va='center', fontsize=9, color=TEXT)
-    ax.set_xlim(-.5, 5.5); ax.set_ylim(3.5, -.5)
-    ax.set_xticks(range(6), ['FirstFit', 'BFD', 'MILP', 'Linear Q', 'Double DQN', 'PPO greedy'])
+                color = status_color[state]
+            ax.add_patch(Rectangle((xs[j]-.48, i-.45), .96, .9, facecolor=color, edgecolor=SURFACE, lw=2))
+            ax.text(xs[j], i, label, ha='center', va='center', fontsize=9, color=TEXT)
+    ax.set_xlim(-.5, 6.7); ax.set_ylim(3.5, -.5)
+    ax.set_xticks(xs, ['FirstFit', 'BFD', 'MILP', 'QAOA valid_dw\np=2', 'Linear Q', 'Double DQN', 'PPO greedy'])
     ax.set_yticks(range(4), [f'{c}  ·  tối ưu {optimum[c]} host' for c in cases])
     ax.tick_params(length=0, labelsize=9, colors=TEXT)
     ax.spines[:].set_visible(False)
     fig.suptitle('B6 · Bốn ca cố định', fontsize=15, color=TEXT)
     fig.legend(handles=[Patch(color=status_color[k], label=v) for k,v in
-                        [('optimal','Tối ưu'), ('suboptimal','Có lời giải, chưa tối ưu'), ('none','Không có lời giải')]],
-               loc='lower center', ncol=3, frameon=False, fontsize=9)
-    fig.subplots_adjust(left=.22, right=.99, top=.84, bottom=.20)
+                        [('optimal','Tối ưu'), ('suboptimal','Có lời giải, chưa tối ưu'), ('none','Không có lời giải')]] +
+               [Patch(color='#e6e3f1', label='QAOA: xác suất mỗi shot (từ N27/N28)')],
+               loc='lower center', ncol=4, frameon=False, fontsize=9)
+    fig.subplots_adjust(left=.19, right=.99, top=.84, bottom=.23)
     fig.savefig(out/'b6_frozen.png', dpi=160, facecolor=SURFACE); plt.close(fig)
 
     qmap = {(r['instance_id'], r['variant']): float(r['p_opt']) for r in result['quantum_p2']}

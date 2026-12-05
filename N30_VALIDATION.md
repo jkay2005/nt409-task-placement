@@ -171,6 +171,8 @@ Cả ba khoảng tin cậy đều không chứa 0. Thứ hạng giữa ba thuậ
 | v5x3_2 | 3 | kẹt / kẹt | 5/5 | kẹt cả 5 | kẹt cả 5 |
 | v5x3_3 | 3 | 3 / 3 | 5/5 | 5/5 | 5/5 |
 
+`b6_frozen.png` có thêm cột QAOA valid_dw p=2, lấy từ N27/N28 và không chạy lại. Ô QAOA ghi xác suất ra nghiệm tối ưu và nghiệm hợp lệ trong mỗi shot, không ghi "giải được hay không". Lý do: N27/N28 tính xác suất chính xác từ statevector, không lưu kết quả từng shot. QAOA không được chạy trên 80 bài held-out, vì mỗi bài mất khoảng 17 phút và cần hơn 4 GiB RAM trống.
+
 **Vì sao Linear Q giải được `v5x3_2`.** Linear Q đặt trước các task có ít chỗ đặt (T3, T4 vào H0, lấp vừa khít 2/2), để lại chỗ cho các task còn lại. FirstFit và BFD đặt theo thứ tự cố định nên làm dư CPU ở host này và dư RAM ở host kia, tới T4 thì hết chỗ. Đặc trưng "nước đi này làm task khác hết chỗ" là lời giải thích hợp lý nhất cho khác biệt này. Hai mạng nơ-ron không có đặc trưng đó và đều kẹt.
 
 **Xác suất ra tối ưu trong một lần lấy mẫu (1 mẫu = 1 shot QAOA = 1 lượt PPO lấy mẫu).**
