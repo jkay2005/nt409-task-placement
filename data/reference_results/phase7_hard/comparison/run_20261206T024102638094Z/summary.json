@@ -1,0 +1,5064 @@
+{
+  "counts": {
+    "qaoa_done": 1260,
+    "qaoa_blocked": 1440,
+    "rl_rows": 13440
+  },
+  "rates": [
+    {
+      "level": "L0",
+      "trap": "all",
+      "policy": "random",
+      "p": "",
+      "optimal": {
+        "rate": 0.36041666666666666,
+        "cases": 24,
+        "runs": 2400,
+        "successes": 865,
+        "wilson95": [
+          0.34144494096578176,
+          0.3798345310260501
+        ]
+      },
+      "feasible": {
+        "rate": 0.5933333333333334,
+        "cases": 24,
+        "runs": 2400,
+        "successes": 1424,
+        "wilson95": [
+          0.5735467606391591,
+          0.612821592417049
+        ]
+      }
+    },
+    {
+      "level": "L0",
+      "trap": "all",
+      "policy": "FirstFit",
+      "p": "",
+      "optimal": {
+        "rate": 0.625,
+        "cases": 24,
+        "runs": 24,
+        "successes": 15,
+        "wilson95": [
+          0.42709619037907065,
+          0.7884086656636855
+        ]
+      },
+      "feasible": {
+        "rate": 0.7916666666666666,
+        "cases": 24,
+        "runs": 24,
+        "successes": 19,
+        "wilson95": [
+          0.5952915551476452,
+          0.9075531089521192
+        ]
+      }
+    },
+    {
+      "level": "L0",
+      "trap": "all",
+      "policy": "BFD",
+      "p": "",
+      "optimal": {
+        "rate": 0.5416666666666666,
+        "cases": 24,
+        "runs": 24,
+        "successes": 13,
+        "wilson95": [
+          0.35074553553106635,
+          0.7210894164831857
+        ]
+      },
+      "feasible": {
+        "rate": 0.7083333333333334,
+        "cases": 24,
+        "runs": 24,
+        "successes": 17,
+        "wilson95": [
+          0.508319363412903,
+          0.8508553966583573
+        ]
+      }
+    },
+    {
+      "level": "L0",
+      "trap": "all",
+      "policy": "linear_q",
+      "p": "",
+      "optimal": {
+        "rate": 0.4444444444444444,
+        "cases": 24,
+        "runs": 72,
+        "successes": 32,
+        "wilson95": [
+          0.33538885104705246,
+          0.5591281422653248
+        ]
+      },
+      "feasible": {
+        "rate": 0.6388888888888888,
+        "cases": 24,
+        "runs": 72,
+        "successes": 46,
+        "wilson95": [
+          0.5235226614759323,
+          0.740184855243124
+        ]
+      }
+    },
+    {
+      "level": "L0",
+      "trap": "all",
+      "policy": "dqn",
+      "p": "",
+      "optimal": {
+        "rate": 0.5833333333333333,
+        "cases": 24,
+        "runs": 72,
+        "successes": 42,
+        "wilson95": [
+          0.4680748922563983,
+          0.6901496177750356
+        ]
+      },
+      "feasible": {
+        "rate": 0.6805555555555557,
+        "cases": 24,
+        "runs": 72,
+        "successes": 49,
+        "wilson95": [
+          0.5660743422203383,
+          0.7767454295144354
+        ]
+      }
+    },
+    {
+      "level": "L0",
+      "trap": "all",
+      "policy": "ppo",
+      "p": "",
+      "optimal": {
+        "rate": 0.5555555555555555,
+        "cases": 24,
+        "runs": 72,
+        "successes": 40,
+        "wilson95": [
+          0.44087185773467513,
+          0.6646111489529475
+        ]
+      },
+      "feasible": {
+        "rate": 0.6805555555555557,
+        "cases": 24,
+        "runs": 72,
+        "successes": 49,
+        "wilson95": [
+          0.5660743422203383,
+          0.7767454295144354
+        ]
+      }
+    },
+    {
+      "level": "L0",
+      "trap": "all",
+      "policy": "MILP",
+      "p": "",
+      "optimal": {
+        "rate": 1.0,
+        "cases": 24,
+        "runs": 24,
+        "successes": 24,
+        "wilson95": [
+          0.8620194241710247,
+          1.0
+        ]
+      },
+      "feasible": {
+        "rate": 1.0,
+        "cases": 24,
+        "runs": 24,
+        "successes": 24,
+        "wilson95": [
+          0.8620194241710247,
+          1.0
+        ]
+      }
+    },
+    {
+      "level": "L0",
+      "trap": "all",
+      "policy": "qaoa_valid_dw",
+      "p": "2",
+      "optimal": {
+        "rate": 0.7083333333333334,
+        "cases": 24,
+        "runs": 120,
+        "successes": 85,
+        "wilson95": [
+          0.6215559807865156,
+          0.7821855729401805
+        ]
+      },
+      "feasible": {
+        "rate": 0.75,
+        "cases": 24,
+        "runs": 120,
+        "successes": 90,
+        "wilson95": [
+          0.6655869783172575,
+          0.8189028861547777
+        ]
+      }
+    },
+    {
+      "level": "L0",
+      "trap": "all",
+      "policy": "qaoa_standard_x",
+      "p": "2",
+      "optimal": {
+        "rate": 0.4666666666666666,
+        "cases": 24,
+        "runs": 120,
+        "successes": 56,
+        "wilson95": [
+          0.3798276424616983,
+          0.5555737089420304
+        ]
+      },
+      "feasible": {
+        "rate": 0.5083333333333333,
+        "cases": 24,
+        "runs": 120,
+        "successes": 61,
+        "wilson95": [
+          0.4200238208480169,
+          0.5961258413010508
+        ]
+      }
+    },
+    {
+      "level": "L0",
+      "trap": "all",
+      "policy": "qaoa_valid_dw",
+      "p": "1",
+      "optimal": {
+        "rate": 0.7000000000000001,
+        "cases": 24,
+        "runs": 120,
+        "successes": 84,
+        "wilson95": [
+          0.6128469049643513,
+          0.7747449866132768
+        ]
+      },
+      "feasible": {
+        "rate": 0.7416666666666666,
+        "cases": 24,
+        "runs": 120,
+        "successes": 89,
+        "wilson95": [
+          0.6567130404034741,
+          0.8116271619194934
+        ]
+      }
+    },
+    {
+      "level": "L0",
+      "trap": "True",
+      "policy": "random",
+      "p": "",
+      "optimal": {
+        "rate": 0.23230769230769227,
+        "cases": 13,
+        "runs": 1300,
+        "successes": 302,
+        "wilson95": [
+          0.2101599751682187,
+          0.2560328507087898
+        ]
+      },
+      "feasible": {
+        "rate": 0.5892307692307692,
+        "cases": 13,
+        "runs": 1300,
+        "successes": 766,
+        "wilson95": [
+          0.5622620150483438,
+          0.61567370965932
+        ]
+      }
+    },
+    {
+      "level": "L0",
+      "trap": "True",
+      "policy": "FirstFit",
+      "p": "",
+      "optimal": {
+        "rate": 0.3076923076923077,
+        "cases": 13,
+        "runs": 13,
+        "successes": 4,
+        "wilson95": [
+          0.12680497161618087,
+          0.5763111218666236
+        ]
+      },
+      "feasible": {
+        "rate": 0.6153846153846154,
+        "cases": 13,
+        "runs": 13,
+        "successes": 8,
+        "wilson95": [
+          0.35522480972268555,
+          0.8229055341876319
+        ]
+      }
+    },
+    {
+      "level": "L0",
+      "trap": "True",
+      "policy": "BFD",
+      "p": "",
+      "optimal": {
+        "rate": 0.15384615384615385,
+        "cases": 13,
+        "runs": 13,
+        "successes": 2,
+        "wilson95": [
+          0.04325726318273798,
+          0.4223517050863101
+        ]
+      },
+      "feasible": {
+        "rate": 0.46153846153846156,
+        "cases": 13,
+        "runs": 13,
+        "successes": 6,
+        "wilson95": [
+          0.2320575430148814,
+          0.7085656756816796
+        ]
+      }
+    },
+    {
+      "level": "L0",
+      "trap": "True",
+      "policy": "linear_q",
+      "p": "",
+      "optimal": {
+        "rate": 0.28205128205128205,
+        "cases": 13,
+        "runs": 39,
+        "successes": 11,
+        "wilson95": [
+          0.16543325013943294,
+          0.43775617322477384
+        ]
+      },
+      "feasible": {
+        "rate": 0.5641025641025641,
+        "cases": 13,
+        "runs": 39,
+        "successes": 22,
+        "wilson95": [
+          0.40975423474522105,
+          0.7069547583829534
+        ]
+      }
+    },
+    {
+      "level": "L0",
+      "trap": "True",
+      "policy": "dqn",
+      "p": "",
+      "optimal": {
+        "rate": 0.46153846153846145,
+        "cases": 13,
+        "runs": 39,
+        "successes": 18,
+        "wilson95": [
+          0.3156664723404835,
+          0.6143081317826119
+        ]
+      },
+      "feasible": {
+        "rate": 0.6153846153846153,
+        "cases": 13,
+        "runs": 39,
+        "successes": 24,
+        "wilson95": [
+          0.45898781310078474,
+          0.7510883745299295
+        ]
+      }
+    },
+    {
+      "level": "L0",
+      "trap": "True",
+      "policy": "ppo",
+      "p": "",
+      "optimal": {
+        "rate": 0.48717948717948717,
+        "cases": 13,
+        "runs": 39,
+        "successes": 19,
+        "wilson95": [
+          0.3386492878313309,
+          0.6380089135430342
+        ]
+      },
+      "feasible": {
+        "rate": 0.6923076923076923,
+        "cases": 13,
+        "runs": 39,
+        "successes": 27,
+        "wilson95": [
+          0.535784513844354,
+          0.8143424655401694
+        ]
+      }
+    },
+    {
+      "level": "L0",
+      "trap": "True",
+      "policy": "MILP",
+      "p": "",
+      "optimal": {
+        "rate": 1.0,
+        "cases": 13,
+        "runs": 13,
+        "successes": 13,
+        "wilson95": [
+          0.7718981569447083,
+          1.0
+        ]
+      },
+      "feasible": {
+        "rate": 1.0,
+        "cases": 13,
+        "runs": 13,
+        "successes": 13,
+        "wilson95": [
+          0.7718981569447083,
+          1.0
+        ]
+      }
+    },
+    {
+      "level": "L0",
+      "trap": "True",
+      "policy": "qaoa_valid_dw",
+      "p": "2",
+      "optimal": {
+        "rate": 0.8,
+        "cases": 13,
+        "runs": 65,
+        "successes": 52,
+        "wilson95": [
+          0.6872963771070257,
+          0.8792215422905478
+        ]
+      },
+      "feasible": {
+        "rate": 0.8,
+        "cases": 13,
+        "runs": 65,
+        "successes": 52,
+        "wilson95": [
+          0.6872963771070257,
+          0.8792215422905478
+        ]
+      }
+    },
+    {
+      "level": "L0",
+      "trap": "True",
+      "policy": "qaoa_standard_x",
+      "p": "2",
+      "optimal": {
+        "rate": 0.5230769230769231,
+        "cases": 13,
+        "runs": 65,
+        "successes": 34,
+        "wilson95": [
+          0.40379420402276267,
+          0.6397840974693585
+        ]
+      },
+      "feasible": {
+        "rate": 0.5538461538461539,
+        "cases": 13,
+        "runs": 65,
+        "successes": 36,
+        "wilson95": [
+          0.4333760431730088,
+          0.6683066603086071
+        ]
+      }
+    },
+    {
+      "level": "L0",
+      "trap": "True",
+      "policy": "qaoa_valid_dw",
+      "p": "1",
+      "optimal": {
+        "rate": 0.8307692307692308,
+        "cases": 13,
+        "runs": 65,
+        "successes": 54,
+        "wilson95": [
+          0.721833508048396,
+          0.9027888133386723
+        ]
+      },
+      "feasible": {
+        "rate": 0.8307692307692308,
+        "cases": 13,
+        "runs": 65,
+        "successes": 54,
+        "wilson95": [
+          0.721833508048396,
+          0.9027888133386723
+        ]
+      }
+    },
+    {
+      "level": "L0",
+      "trap": "False",
+      "policy": "random",
+      "p": "",
+      "optimal": {
+        "rate": 0.5118181818181818,
+        "cases": 11,
+        "runs": 1100,
+        "successes": 563,
+        "wilson95": [
+          0.48228861395170114,
+          0.5412654901878784
+        ]
+      },
+      "feasible": {
+        "rate": 0.5981818181818181,
+        "cases": 11,
+        "runs": 1100,
+        "successes": 658,
+        "wilson95": [
+          0.5689157224694237,
+          0.626764527305544
+        ]
+      }
+    },
+    {
+      "level": "L0",
+      "trap": "False",
+      "policy": "FirstFit",
+      "p": "",
+      "optimal": {
+        "rate": 1.0,
+        "cases": 11,
+        "runs": 11,
+        "successes": 11,
+        "wilson95": [
+          0.7411599827511859,
+          1.0
+        ]
+      },
+      "feasible": {
+        "rate": 1.0,
+        "cases": 11,
+        "runs": 11,
+        "successes": 11,
+        "wilson95": [
+          0.7411599827511859,
+          1.0
+        ]
+      }
+    },
+    {
+      "level": "L0",
+      "trap": "False",
+      "policy": "BFD",
+      "p": "",
+      "optimal": {
+        "rate": 1.0,
+        "cases": 11,
+        "runs": 11,
+        "successes": 11,
+        "wilson95": [
+          0.7411599827511859,
+          1.0
+        ]
+      },
+      "feasible": {
+        "rate": 1.0,
+        "cases": 11,
+        "runs": 11,
+        "successes": 11,
+        "wilson95": [
+          0.7411599827511859,
+          1.0
+        ]
+      }
+    },
+    {
+      "level": "L0",
+      "trap": "False",
+      "policy": "linear_q",
+      "p": "",
+      "optimal": {
+        "rate": 0.6363636363636364,
+        "cases": 11,
+        "runs": 33,
+        "successes": 21,
+        "wilson95": [
+          0.46615872621534094,
+          0.7781303383204013
+        ]
+      },
+      "feasible": {
+        "rate": 0.7272727272727273,
+        "cases": 11,
+        "runs": 33,
+        "successes": 24,
+        "wilson95": [
+          0.5578211674561319,
+          0.849327273436772
+        ]
+      }
+    },
+    {
+      "level": "L0",
+      "trap": "False",
+      "policy": "dqn",
+      "p": "",
+      "optimal": {
+        "rate": 0.7272727272727272,
+        "cases": 11,
+        "runs": 33,
+        "successes": 24,
+        "wilson95": [
+          0.5578211674561319,
+          0.849327273436772
+        ]
+      },
+      "feasible": {
+        "rate": 0.7575757575757575,
+        "cases": 11,
+        "runs": 33,
+        "successes": 25,
+        "wilson95": [
+          0.5897505131450971,
+          0.8716843865335271
+        ]
+      }
+    },
+    {
+      "level": "L0",
+      "trap": "False",
+      "policy": "ppo",
+      "p": "",
+      "optimal": {
+        "rate": 0.6363636363636362,
+        "cases": 11,
+        "runs": 33,
+        "successes": 21,
+        "wilson95": [
+          0.46615872621534094,
+          0.7781303383204013
+        ]
+      },
+      "feasible": {
+        "rate": 0.6666666666666666,
+        "cases": 11,
+        "runs": 33,
+        "successes": 22,
+        "wilson95": [
+          0.4960758179994997,
+          0.8024997053219629
+        ]
+      }
+    },
+    {
+      "level": "L0",
+      "trap": "False",
+      "policy": "MILP",
+      "p": "",
+      "optimal": {
+        "rate": 1.0,
+        "cases": 11,
+        "runs": 11,
+        "successes": 11,
+        "wilson95": [
+          0.7411599827511859,
+          1.0
+        ]
+      },
+      "feasible": {
+        "rate": 1.0,
+        "cases": 11,
+        "runs": 11,
+        "successes": 11,
+        "wilson95": [
+          0.7411599827511859,
+          1.0
+        ]
+      }
+    },
+    {
+      "level": "L0",
+      "trap": "False",
+      "policy": "qaoa_valid_dw",
+      "p": "2",
+      "optimal": {
+        "rate": 0.6,
+        "cases": 11,
+        "runs": 55,
+        "successes": 33,
+        "wilson95": [
+          0.4681256091064502,
+          0.7188169621356643
+        ]
+      },
+      "feasible": {
+        "rate": 0.6909090909090909,
+        "cases": 11,
+        "runs": 55,
+        "successes": 38,
+        "wilson95": [
+          0.5597116084861727,
+          0.7971787547942276
+        ]
+      }
+    },
+    {
+      "level": "L0",
+      "trap": "False",
+      "policy": "qaoa_standard_x",
+      "p": "2",
+      "optimal": {
+        "rate": 0.4,
+        "cases": 11,
+        "runs": 55,
+        "successes": 22,
+        "wilson95": [
+          0.28118303786433585,
+          0.5318743908935498
+        ]
+      },
+      "feasible": {
+        "rate": 0.45454545454545464,
+        "cases": 11,
+        "runs": 55,
+        "successes": 25,
+        "wilson95": [
+          0.33025071746446194,
+          0.5847753865163952
+        ]
+      }
+    },
+    {
+      "level": "L0",
+      "trap": "False",
+      "policy": "qaoa_valid_dw",
+      "p": "1",
+      "optimal": {
+        "rate": 0.5454545454545454,
+        "cases": 11,
+        "runs": 55,
+        "successes": 30,
+        "wilson95": [
+          0.41522461348360484,
+          0.669749282535538
+        ]
+      },
+      "feasible": {
+        "rate": 0.6363636363636364,
+        "cases": 11,
+        "runs": 55,
+        "successes": 35,
+        "wilson95": [
+          0.5042251814868371,
+          0.7506965065705916
+        ]
+      }
+    },
+    {
+      "level": "L1",
+      "trap": "all",
+      "policy": "random",
+      "p": "",
+      "optimal": {
+        "rate": 0.40750000000000003,
+        "cases": 24,
+        "runs": 2400,
+        "successes": 978,
+        "wilson95": [
+          0.3880041188762046,
+          0.427291531219875
+        ]
+      },
+      "feasible": {
+        "rate": 0.7166666666666667,
+        "cases": 24,
+        "runs": 2400,
+        "successes": 1720,
+        "wilson95": [
+          0.6983030645710218,
+          0.7343377550237469
+        ]
+      }
+    },
+    {
+      "level": "L1",
+      "trap": "all",
+      "policy": "FirstFit",
+      "p": "",
+      "optimal": {
+        "rate": 0.7916666666666666,
+        "cases": 24,
+        "runs": 24,
+        "successes": 19,
+        "wilson95": [
+          0.5952915551476452,
+          0.9075531089521192
+        ]
+      },
+      "feasible": {
+        "rate": 0.9166666666666666,
+        "cases": 24,
+        "runs": 24,
+        "successes": 22,
+        "wilson95": [
+          0.741507847985494,
+          0.9768416721570266
+        ]
+      }
+    },
+    {
+      "level": "L1",
+      "trap": "all",
+      "policy": "BFD",
+      "p": "",
+      "optimal": {
+        "rate": 0.75,
+        "cases": 24,
+        "runs": 24,
+        "successes": 18,
+        "wilson95": [
+          0.5510017468789357,
+          0.8800079652065766
+        ]
+      },
+      "feasible": {
+        "rate": 0.875,
+        "cases": 24,
+        "runs": 24,
+        "successes": 21,
+        "wilson95": [
+          0.6899571185214243,
+          0.9565574496068442
+        ]
+      }
+    },
+    {
+      "level": "L1",
+      "trap": "all",
+      "policy": "linear_q",
+      "p": "",
+      "optimal": {
+        "rate": 0.4444444444444444,
+        "cases": 24,
+        "runs": 72,
+        "successes": 32,
+        "wilson95": [
+          0.33538885104705246,
+          0.5591281422653248
+        ]
+      },
+      "feasible": {
+        "rate": 0.7777777777777777,
+        "cases": 24,
+        "runs": 72,
+        "successes": 56,
+        "wilson95": [
+          0.6690882726433144,
+          0.8583267607947987
+        ]
+      }
+    },
+    {
+      "level": "L1",
+      "trap": "all",
+      "policy": "dqn",
+      "p": "",
+      "optimal": {
+        "rate": 0.7222222222222222,
+        "cases": 24,
+        "runs": 72,
+        "successes": 52,
+        "wilson95": [
+          0.6095334868037199,
+          0.8123985399467706
+        ]
+      },
+      "feasible": {
+        "rate": 0.8333333333333334,
+        "cases": 24,
+        "runs": 72,
+        "successes": 60,
+        "wilson95": [
+          0.730890790978952,
+          0.9020072491467838
+        ]
+      }
+    },
+    {
+      "level": "L1",
+      "trap": "all",
+      "policy": "ppo",
+      "p": "",
+      "optimal": {
+        "rate": 0.6666666666666666,
+        "cases": 24,
+        "runs": 72,
+        "successes": 48,
+        "wilson95": [
+          0.5517938807199863,
+          0.7646551393428815
+        ]
+      },
+      "feasible": {
+        "rate": 0.8194444444444443,
+        "cases": 24,
+        "runs": 72,
+        "successes": 59,
+        "wilson95": [
+          0.7151944298987886,
+          0.8913328585550414
+        ]
+      }
+    },
+    {
+      "level": "L1",
+      "trap": "all",
+      "policy": "MILP",
+      "p": "",
+      "optimal": {
+        "rate": 1.0,
+        "cases": 24,
+        "runs": 24,
+        "successes": 24,
+        "wilson95": [
+          0.8620194241710247,
+          1.0
+        ]
+      },
+      "feasible": {
+        "rate": 1.0,
+        "cases": 24,
+        "runs": 24,
+        "successes": 24,
+        "wilson95": [
+          0.8620194241710247,
+          1.0
+        ]
+      }
+    },
+    {
+      "level": "L1",
+      "trap": "all",
+      "policy": "qaoa_valid_dw",
+      "p": "2",
+      "optimal": {
+        "rate": 0.9666666666666667,
+        "cases": 24,
+        "runs": 120,
+        "successes": 116,
+        "wilson95": [
+          0.9174184205147198,
+          0.9869626598330794
+        ]
+      },
+      "feasible": {
+        "rate": 0.9666666666666667,
+        "cases": 24,
+        "runs": 120,
+        "successes": 116,
+        "wilson95": [
+          0.9174184205147198,
+          0.9869626598330794
+        ]
+      }
+    },
+    {
+      "level": "L1",
+      "trap": "all",
+      "policy": "qaoa_standard_x",
+      "p": "2",
+      "optimal": {
+        "rate": 0.8166666666666668,
+        "cases": 24,
+        "runs": 120,
+        "successes": 98,
+        "wilson95": [
+          0.7379892641067634,
+          0.8756978975578147
+        ]
+      },
+      "feasible": {
+        "rate": 0.8249999999999998,
+        "cases": 24,
+        "runs": 120,
+        "successes": 99,
+        "wilson95": [
+          0.7472413105195714,
+          0.8825955132940744
+        ]
+      }
+    },
+    {
+      "level": "L1",
+      "trap": "all",
+      "policy": "qaoa_valid_dw",
+      "p": "1",
+      "optimal": {
+        "rate": 0.9166666666666666,
+        "cases": 24,
+        "runs": 120,
+        "successes": 110,
+        "wilson95": [
+          0.8533762622701224,
+          0.9541068451832697
+        ]
+      },
+      "feasible": {
+        "rate": 0.9166666666666666,
+        "cases": 24,
+        "runs": 120,
+        "successes": 110,
+        "wilson95": [
+          0.8533762622701224,
+          0.9541068451832697
+        ]
+      }
+    },
+    {
+      "level": "L1",
+      "trap": "True",
+      "policy": "random",
+      "p": "",
+      "optimal": {
+        "rate": 0.18333333333333332,
+        "cases": 9,
+        "runs": 900,
+        "successes": 165,
+        "wilson95": [
+          0.15941711233114775,
+          0.20994141243690895
+        ]
+      },
+      "feasible": {
+        "rate": 0.7033333333333334,
+        "cases": 9,
+        "runs": 900,
+        "successes": 633,
+        "wilson95": [
+          0.6726765546151305,
+          0.7322616557969595
+        ]
+      }
+    },
+    {
+      "level": "L1",
+      "trap": "True",
+      "policy": "FirstFit",
+      "p": "",
+      "optimal": {
+        "rate": 0.4444444444444444,
+        "cases": 9,
+        "runs": 9,
+        "successes": 4,
+        "wilson95": [
+          0.188775429471914,
+          0.7333526542559703
+        ]
+      },
+      "feasible": {
+        "rate": 0.7777777777777778,
+        "cases": 9,
+        "runs": 9,
+        "successes": 7,
+        "wilson95": [
+          0.4525833436728054,
+          0.9367762376877727
+        ]
+      }
+    },
+    {
+      "level": "L1",
+      "trap": "True",
+      "policy": "BFD",
+      "p": "",
+      "optimal": {
+        "rate": 0.3333333333333333,
+        "cases": 9,
+        "runs": 9,
+        "successes": 3,
+        "wilson95": [
+          0.12058159868274293,
+          0.6458026525009102
+        ]
+      },
+      "feasible": {
+        "rate": 0.6666666666666666,
+        "cases": 9,
+        "runs": 9,
+        "successes": 6,
+        "wilson95": [
+          0.35419734749908977,
+          0.879418401317257
+        ]
+      }
+    },
+    {
+      "level": "L1",
+      "trap": "True",
+      "policy": "linear_q",
+      "p": "",
+      "optimal": {
+        "rate": 0.18518518518518517,
+        "cases": 9,
+        "runs": 27,
+        "successes": 5,
+        "wilson95": [
+          0.0818058657428532,
+          0.36699056505191746
+        ]
+      },
+      "feasible": {
+        "rate": 0.7407407407407407,
+        "cases": 9,
+        "runs": 27,
+        "successes": 20,
+        "wilson95": [
+          0.553210695973843,
+          0.8682979157713322
+        ]
+      }
+    },
+    {
+      "level": "L1",
+      "trap": "True",
+      "policy": "dqn",
+      "p": "",
+      "optimal": {
+        "rate": 0.5925925925925926,
+        "cases": 9,
+        "runs": 27,
+        "successes": 16,
+        "wilson95": [
+          0.4072638305536409,
+          0.7548548662714265
+        ]
+      },
+      "feasible": {
+        "rate": 0.7777777777777778,
+        "cases": 9,
+        "runs": 27,
+        "successes": 21,
+        "wilson95": [
+          0.5924270453692919,
+          0.8939290451059105
+        ]
+      }
+    },
+    {
+      "level": "L1",
+      "trap": "True",
+      "policy": "ppo",
+      "p": "",
+      "optimal": {
+        "rate": 0.48148148148148145,
+        "cases": 9,
+        "runs": 27,
+        "successes": 13,
+        "wilson95": [
+          0.3074295064970908,
+          0.6601467541378958
+        ]
+      },
+      "feasible": {
+        "rate": 0.7777777777777778,
+        "cases": 9,
+        "runs": 27,
+        "successes": 21,
+        "wilson95": [
+          0.5924270453692919,
+          0.8939290451059105
+        ]
+      }
+    },
+    {
+      "level": "L1",
+      "trap": "True",
+      "policy": "MILP",
+      "p": "",
+      "optimal": {
+        "rate": 1.0,
+        "cases": 9,
+        "runs": 9,
+        "successes": 9,
+        "wilson95": [
+          0.7008472464490407,
+          1.0
+        ]
+      },
+      "feasible": {
+        "rate": 1.0,
+        "cases": 9,
+        "runs": 9,
+        "successes": 9,
+        "wilson95": [
+          0.7008472464490407,
+          1.0
+        ]
+      }
+    },
+    {
+      "level": "L1",
+      "trap": "True",
+      "policy": "qaoa_valid_dw",
+      "p": "2",
+      "optimal": {
+        "rate": 0.9333333333333333,
+        "cases": 9,
+        "runs": 45,
+        "successes": 42,
+        "wilson95": [
+          0.8214312561135918,
+          0.977068383537853
+        ]
+      },
+      "feasible": {
+        "rate": 0.9333333333333333,
+        "cases": 9,
+        "runs": 45,
+        "successes": 42,
+        "wilson95": [
+          0.8214312561135918,
+          0.977068383537853
+        ]
+      }
+    },
+    {
+      "level": "L1",
+      "trap": "True",
+      "policy": "qaoa_standard_x",
+      "p": "2",
+      "optimal": {
+        "rate": 0.7111111111111111,
+        "cases": 9,
+        "runs": 45,
+        "successes": 32,
+        "wilson95": [
+          0.5663118252773978,
+          0.8227008196809984
+        ]
+      },
+      "feasible": {
+        "rate": 0.7333333333333334,
+        "cases": 9,
+        "runs": 45,
+        "successes": 33,
+        "wilson95": [
+          0.5896088330282471,
+          0.8403525113994538
+        ]
+      }
+    },
+    {
+      "level": "L1",
+      "trap": "True",
+      "policy": "qaoa_valid_dw",
+      "p": "1",
+      "optimal": {
+        "rate": 0.8666666666666667,
+        "cases": 9,
+        "runs": 45,
+        "successes": 39,
+        "wilson95": [
+          0.738224177587027,
+          0.9374293636565033
+        ]
+      },
+      "feasible": {
+        "rate": 0.8666666666666667,
+        "cases": 9,
+        "runs": 45,
+        "successes": 39,
+        "wilson95": [
+          0.738224177587027,
+          0.9374293636565033
+        ]
+      }
+    },
+    {
+      "level": "L1",
+      "trap": "False",
+      "policy": "random",
+      "p": "",
+      "optimal": {
+        "rate": 0.5419999999999999,
+        "cases": 15,
+        "runs": 1500,
+        "successes": 813,
+        "wilson95": [
+          0.5167106445324424,
+          0.5670747754213613
+        ]
+      },
+      "feasible": {
+        "rate": 0.7246666666666666,
+        "cases": 15,
+        "runs": 1500,
+        "successes": 1087,
+        "wilson95": [
+          0.7015091152095392,
+          0.7466763851782676
+        ]
+      }
+    },
+    {
+      "level": "L1",
+      "trap": "False",
+      "policy": "FirstFit",
+      "p": "",
+      "optimal": {
+        "rate": 1.0,
+        "cases": 15,
+        "runs": 15,
+        "successes": 15,
+        "wilson95": [
+          0.7961107336956521,
+          1.0
+        ]
+      },
+      "feasible": {
+        "rate": 1.0,
+        "cases": 15,
+        "runs": 15,
+        "successes": 15,
+        "wilson95": [
+          0.7961107336956521,
+          1.0
+        ]
+      }
+    },
+    {
+      "level": "L1",
+      "trap": "False",
+      "policy": "BFD",
+      "p": "",
+      "optimal": {
+        "rate": 1.0,
+        "cases": 15,
+        "runs": 15,
+        "successes": 15,
+        "wilson95": [
+          0.7961107336956521,
+          1.0
+        ]
+      },
+      "feasible": {
+        "rate": 1.0,
+        "cases": 15,
+        "runs": 15,
+        "successes": 15,
+        "wilson95": [
+          0.7961107336956521,
+          1.0
+        ]
+      }
+    },
+    {
+      "level": "L1",
+      "trap": "False",
+      "policy": "linear_q",
+      "p": "",
+      "optimal": {
+        "rate": 0.6,
+        "cases": 15,
+        "runs": 45,
+        "successes": 27,
+        "wilson95": [
+          0.4545159420914473,
+          0.7297532055204246
+        ]
+      },
+      "feasible": {
+        "rate": 0.7999999999999999,
+        "cases": 15,
+        "runs": 45,
+        "successes": 36,
+        "wilson95": [
+          0.6617674868607056,
+          0.8910399559749099
+        ]
+      }
+    },
+    {
+      "level": "L1",
+      "trap": "False",
+      "policy": "dqn",
+      "p": "",
+      "optimal": {
+        "rate": 0.8,
+        "cases": 15,
+        "runs": 45,
+        "successes": 36,
+        "wilson95": [
+          0.6617674868607056,
+          0.8910399559749099
+        ]
+      },
+      "feasible": {
+        "rate": 0.8666666666666667,
+        "cases": 15,
+        "runs": 45,
+        "successes": 39,
+        "wilson95": [
+          0.738224177587027,
+          0.9374293636565033
+        ]
+      }
+    },
+    {
+      "level": "L1",
+      "trap": "False",
+      "policy": "ppo",
+      "p": "",
+      "optimal": {
+        "rate": 0.7777777777777776,
+        "cases": 15,
+        "runs": 45,
+        "successes": 35,
+        "wilson95": [
+          0.637304262026367,
+          0.8745544813399436
+        ]
+      },
+      "feasible": {
+        "rate": 0.8444444444444443,
+        "cases": 15,
+        "runs": 45,
+        "successes": 38,
+        "wilson95": [
+          0.712158094887512,
+          0.9225467468867133
+        ]
+      }
+    },
+    {
+      "level": "L1",
+      "trap": "False",
+      "policy": "MILP",
+      "p": "",
+      "optimal": {
+        "rate": 1.0,
+        "cases": 15,
+        "runs": 15,
+        "successes": 15,
+        "wilson95": [
+          0.7961107336956521,
+          1.0
+        ]
+      },
+      "feasible": {
+        "rate": 1.0,
+        "cases": 15,
+        "runs": 15,
+        "successes": 15,
+        "wilson95": [
+          0.7961107336956521,
+          1.0
+        ]
+      }
+    },
+    {
+      "level": "L1",
+      "trap": "False",
+      "policy": "qaoa_valid_dw",
+      "p": "2",
+      "optimal": {
+        "rate": 0.9866666666666667,
+        "cases": 15,
+        "runs": 75,
+        "successes": 74,
+        "wilson95": [
+          0.9282646257525621,
+          0.997642509566863
+        ]
+      },
+      "feasible": {
+        "rate": 0.9866666666666667,
+        "cases": 15,
+        "runs": 75,
+        "successes": 74,
+        "wilson95": [
+          0.9282646257525621,
+          0.997642509566863
+        ]
+      }
+    },
+    {
+      "level": "L1",
+      "trap": "False",
+      "policy": "qaoa_standard_x",
+      "p": "2",
+      "optimal": {
+        "rate": 0.8800000000000001,
+        "cases": 15,
+        "runs": 75,
+        "successes": 66,
+        "wilson95": [
+          0.7874015748031495,
+          0.9355670103092784
+        ]
+      },
+      "feasible": {
+        "rate": 0.8800000000000001,
+        "cases": 15,
+        "runs": 75,
+        "successes": 66,
+        "wilson95": [
+          0.7874015748031495,
+          0.9355670103092784
+        ]
+      }
+    },
+    {
+      "level": "L1",
+      "trap": "False",
+      "policy": "qaoa_valid_dw",
+      "p": "1",
+      "optimal": {
+        "rate": 0.9466666666666668,
+        "cases": 15,
+        "runs": 75,
+        "successes": 71,
+        "wilson95": [
+          0.8707382679518444,
+          0.9790669110399569
+        ]
+      },
+      "feasible": {
+        "rate": 0.9466666666666668,
+        "cases": 15,
+        "runs": 75,
+        "successes": 71,
+        "wilson95": [
+          0.8707382679518444,
+          0.9790669110399569
+        ]
+      }
+    },
+    {
+      "level": "L2",
+      "trap": "all",
+      "policy": "random",
+      "p": "",
+      "optimal": {
+        "rate": 0.3954166666666667,
+        "cases": 24,
+        "runs": 2400,
+        "successes": 949,
+        "wilson95": [
+          0.37603705053066055,
+          0.41513055385724934
+        ]
+      },
+      "feasible": {
+        "rate": 0.7166666666666667,
+        "cases": 24,
+        "runs": 2400,
+        "successes": 1720,
+        "wilson95": [
+          0.6983030645710218,
+          0.7343377550237469
+        ]
+      }
+    },
+    {
+      "level": "L2",
+      "trap": "all",
+      "policy": "FirstFit",
+      "p": "",
+      "optimal": {
+        "rate": 0.75,
+        "cases": 24,
+        "runs": 24,
+        "successes": 18,
+        "wilson95": [
+          0.5510017468789357,
+          0.8800079652065766
+        ]
+      },
+      "feasible": {
+        "rate": 0.7916666666666666,
+        "cases": 24,
+        "runs": 24,
+        "successes": 19,
+        "wilson95": [
+          0.5952915551476452,
+          0.9075531089521192
+        ]
+      }
+    },
+    {
+      "level": "L2",
+      "trap": "all",
+      "policy": "BFD",
+      "p": "",
+      "optimal": {
+        "rate": 0.7083333333333334,
+        "cases": 24,
+        "runs": 24,
+        "successes": 17,
+        "wilson95": [
+          0.508319363412903,
+          0.8508553966583573
+        ]
+      },
+      "feasible": {
+        "rate": 0.8333333333333334,
+        "cases": 24,
+        "runs": 24,
+        "successes": 20,
+        "wilson95": [
+          0.6414652961213058,
+          0.9332143199927109
+        ]
+      }
+    },
+    {
+      "level": "L2",
+      "trap": "all",
+      "policy": "linear_q",
+      "p": "",
+      "optimal": {
+        "rate": 0.34722222222222215,
+        "cases": 24,
+        "runs": 72,
+        "successes": 25,
+        "wilson95": [
+          0.2475326163175922,
+          0.4623891152914456
+        ]
+      },
+      "feasible": {
+        "rate": 0.6805555555555557,
+        "cases": 24,
+        "runs": 72,
+        "successes": 49,
+        "wilson95": [
+          0.5660743422203383,
+          0.7767454295144354
+        ]
+      }
+    },
+    {
+      "level": "L2",
+      "trap": "all",
+      "policy": "dqn",
+      "p": "",
+      "optimal": {
+        "rate": 0.6944444444444445,
+        "cases": 24,
+        "runs": 72,
+        "successes": 50,
+        "wilson95": [
+          0.5804553438658896,
+          0.7887351795407894
+        ]
+      },
+      "feasible": {
+        "rate": 0.75,
+        "cases": 24,
+        "runs": 72,
+        "successes": 54,
+        "wilson95": [
+          0.6390627413475594,
+          0.8356107887467423
+        ]
+      }
+    },
+    {
+      "level": "L2",
+      "trap": "all",
+      "policy": "ppo",
+      "p": "",
+      "optimal": {
+        "rate": 0.7777777777777777,
+        "cases": 24,
+        "runs": 72,
+        "successes": 56,
+        "wilson95": [
+          0.6690882726433144,
+          0.8583267607947987
+        ]
+      },
+      "feasible": {
+        "rate": 0.8055555555555557,
+        "cases": 24,
+        "runs": 72,
+        "successes": 58,
+        "wilson95": [
+          0.6996702472161007,
+          0.8804862895658236
+        ]
+      }
+    },
+    {
+      "level": "L2",
+      "trap": "all",
+      "policy": "MILP",
+      "p": "",
+      "optimal": {
+        "rate": 1.0,
+        "cases": 24,
+        "runs": 24,
+        "successes": 24,
+        "wilson95": [
+          0.8620194241710247,
+          1.0
+        ]
+      },
+      "feasible": {
+        "rate": 1.0,
+        "cases": 24,
+        "runs": 24,
+        "successes": 24,
+        "wilson95": [
+          0.8620194241710247,
+          1.0
+        ]
+      }
+    },
+    {
+      "level": "L2",
+      "trap": "all",
+      "policy": "qaoa_valid_dw",
+      "p": "2",
+      "optimal": {
+        "rate": 0.8583333333333334,
+        "cases": 24,
+        "runs": 120,
+        "successes": 103,
+        "wilson95": [
+          0.7848035127258367,
+          0.9096319596840804
+        ]
+      },
+      "feasible": {
+        "rate": 0.8916666666666666,
+        "cases": 24,
+        "runs": 120,
+        "successes": 107,
+        "wilson95": [
+          0.8234449199472613,
+          0.9355892010589275
+        ]
+      }
+    },
+    {
+      "level": "L2",
+      "trap": "all",
+      "policy": "qaoa_standard_x",
+      "p": "2",
+      "optimal": {
+        "rate": 0.775,
+        "cases": 24,
+        "runs": 120,
+        "successes": 93,
+        "wilson95": [
+          0.6924293655773726,
+          0.8405094853418662
+        ]
+      },
+      "feasible": {
+        "rate": 0.7833333333333333,
+        "cases": 24,
+        "runs": 120,
+        "successes": 94,
+        "wilson95": [
+          0.7014547414958805,
+          0.8476337715724263
+        ]
+      }
+    },
+    {
+      "level": "L2",
+      "trap": "all",
+      "policy": "qaoa_valid_dw",
+      "p": "1",
+      "optimal": {
+        "rate": 0.8416666666666667,
+        "cases": 24,
+        "runs": 120,
+        "successes": 101,
+        "wilson95": [
+          0.7659051081885379,
+          0.8962310399232437
+        ]
+      },
+      "feasible": {
+        "rate": 0.85,
+        "cases": 24,
+        "runs": 120,
+        "successes": 102,
+        "wilson95": [
+          0.7753231505975375,
+          0.9029626596633118
+        ]
+      }
+    },
+    {
+      "level": "L2",
+      "trap": "True",
+      "policy": "random",
+      "p": "",
+      "optimal": {
+        "rate": 0.1622222222222222,
+        "cases": 9,
+        "runs": 900,
+        "successes": 146,
+        "wilson95": [
+          0.13958084876374338,
+          0.18773491098885042
+        ]
+      },
+      "feasible": {
+        "rate": 0.4799999999999999,
+        "cases": 9,
+        "runs": 900,
+        "successes": 432,
+        "wilson95": [
+          0.44751381215469604,
+          0.5126561999359179
+        ]
+      }
+    },
+    {
+      "level": "L2",
+      "trap": "True",
+      "policy": "FirstFit",
+      "p": "",
+      "optimal": {
+        "rate": 0.3333333333333333,
+        "cases": 9,
+        "runs": 9,
+        "successes": 3,
+        "wilson95": [
+          0.12058159868274293,
+          0.6458026525009102
+        ]
+      },
+      "feasible": {
+        "rate": 0.4444444444444444,
+        "cases": 9,
+        "runs": 9,
+        "successes": 4,
+        "wilson95": [
+          0.188775429471914,
+          0.7333526542559703
+        ]
+      }
+    },
+    {
+      "level": "L2",
+      "trap": "True",
+      "policy": "BFD",
+      "p": "",
+      "optimal": {
+        "rate": 0.2222222222222222,
+        "cases": 9,
+        "runs": 9,
+        "successes": 2,
+        "wilson95": [
+          0.06322376231222723,
+          0.5474166563271946
+        ]
+      },
+      "feasible": {
+        "rate": 0.5555555555555556,
+        "cases": 9,
+        "runs": 9,
+        "successes": 5,
+        "wilson95": [
+          0.2666473457440297,
+          0.811224570528086
+        ]
+      }
+    },
+    {
+      "level": "L2",
+      "trap": "True",
+      "policy": "linear_q",
+      "p": "",
+      "optimal": {
+        "rate": 0.14814814814814814,
+        "cases": 9,
+        "runs": 27,
+        "successes": 4,
+        "wilson95": [
+          0.059158318596448906,
+          0.32479063346829484
+        ]
+      },
+      "feasible": {
+        "rate": 0.48148148148148145,
+        "cases": 9,
+        "runs": 27,
+        "successes": 13,
+        "wilson95": [
+          0.3074295064970908,
+          0.6601467541378958
+        ]
+      }
+    },
+    {
+      "level": "L2",
+      "trap": "True",
+      "policy": "dqn",
+      "p": "",
+      "optimal": {
+        "rate": 0.4444444444444444,
+        "cases": 9,
+        "runs": 27,
+        "successes": 12,
+        "wilson95": [
+          0.2758559767007283,
+          0.6268728052042312
+        ]
+      },
+      "feasible": {
+        "rate": 0.48148148148148145,
+        "cases": 9,
+        "runs": 27,
+        "successes": 13,
+        "wilson95": [
+          0.3074295064970908,
+          0.6601467541378958
+        ]
+      }
+    },
+    {
+      "level": "L2",
+      "trap": "True",
+      "policy": "ppo",
+      "p": "",
+      "optimal": {
+        "rate": 0.5185185185185185,
+        "cases": 9,
+        "runs": 27,
+        "successes": 14,
+        "wilson95": [
+          0.3398532458621043,
+          0.6925704935029092
+        ]
+      },
+      "feasible": {
+        "rate": 0.5925925925925926,
+        "cases": 9,
+        "runs": 27,
+        "successes": 16,
+        "wilson95": [
+          0.4072638305536409,
+          0.7548548662714265
+        ]
+      }
+    },
+    {
+      "level": "L2",
+      "trap": "True",
+      "policy": "MILP",
+      "p": "",
+      "optimal": {
+        "rate": 1.0,
+        "cases": 9,
+        "runs": 9,
+        "successes": 9,
+        "wilson95": [
+          0.7008472464490407,
+          1.0
+        ]
+      },
+      "feasible": {
+        "rate": 1.0,
+        "cases": 9,
+        "runs": 9,
+        "successes": 9,
+        "wilson95": [
+          0.7008472464490407,
+          1.0
+        ]
+      }
+    },
+    {
+      "level": "L2",
+      "trap": "True",
+      "policy": "qaoa_valid_dw",
+      "p": "2",
+      "optimal": {
+        "rate": 0.6888888888888889,
+        "cases": 9,
+        "runs": 45,
+        "successes": 31,
+        "wilson95": [
+          0.5433492001245104,
+          0.8047147453645809
+        ]
+      },
+      "feasible": {
+        "rate": 0.7333333333333334,
+        "cases": 9,
+        "runs": 45,
+        "successes": 33,
+        "wilson95": [
+          0.5896088330282471,
+          0.8403525113994538
+        ]
+      }
+    },
+    {
+      "level": "L2",
+      "trap": "True",
+      "policy": "qaoa_standard_x",
+      "p": "2",
+      "optimal": {
+        "rate": 0.5333333333333334,
+        "cases": 9,
+        "runs": 45,
+        "successes": 24,
+        "wilson95": [
+          0.3907720886241046,
+          0.6706509605798527
+        ]
+      },
+      "feasible": {
+        "rate": 0.5333333333333334,
+        "cases": 9,
+        "runs": 45,
+        "successes": 24,
+        "wilson95": [
+          0.3907720886241046,
+          0.6706509605798527
+        ]
+      }
+    },
+    {
+      "level": "L2",
+      "trap": "True",
+      "policy": "qaoa_valid_dw",
+      "p": "1",
+      "optimal": {
+        "rate": 0.6888888888888889,
+        "cases": 9,
+        "runs": 45,
+        "successes": 31,
+        "wilson95": [
+          0.5433492001245104,
+          0.8047147453645809
+        ]
+      },
+      "feasible": {
+        "rate": 0.6888888888888889,
+        "cases": 9,
+        "runs": 45,
+        "successes": 31,
+        "wilson95": [
+          0.5433492001245104,
+          0.8047147453645809
+        ]
+      }
+    },
+    {
+      "level": "L2",
+      "trap": "False",
+      "policy": "random",
+      "p": "",
+      "optimal": {
+        "rate": 0.5353333333333333,
+        "cases": 15,
+        "runs": 1500,
+        "successes": 803,
+        "wilson95": [
+          0.5100349387743291,
+          0.5604512081709342
+        ]
+      },
+      "feasible": {
+        "rate": 0.8586666666666668,
+        "cases": 15,
+        "runs": 1500,
+        "successes": 1288,
+        "wilson95": [
+          0.8401194485240965,
+          0.8753814393353697
+        ]
+      }
+    },
+    {
+      "level": "L2",
+      "trap": "False",
+      "policy": "FirstFit",
+      "p": "",
+      "optimal": {
+        "rate": 1.0,
+        "cases": 15,
+        "runs": 15,
+        "successes": 15,
+        "wilson95": [
+          0.7961107336956521,
+          1.0
+        ]
+      },
+      "feasible": {
+        "rate": 1.0,
+        "cases": 15,
+        "runs": 15,
+        "successes": 15,
+        "wilson95": [
+          0.7961107336956521,
+          1.0
+        ]
+      }
+    },
+    {
+      "level": "L2",
+      "trap": "False",
+      "policy": "BFD",
+      "p": "",
+      "optimal": {
+        "rate": 1.0,
+        "cases": 15,
+        "runs": 15,
+        "successes": 15,
+        "wilson95": [
+          0.7961107336956521,
+          1.0
+        ]
+      },
+      "feasible": {
+        "rate": 1.0,
+        "cases": 15,
+        "runs": 15,
+        "successes": 15,
+        "wilson95": [
+          0.7961107336956521,
+          1.0
+        ]
+      }
+    },
+    {
+      "level": "L2",
+      "trap": "False",
+      "policy": "linear_q",
+      "p": "",
+      "optimal": {
+        "rate": 0.4666666666666667,
+        "cases": 15,
+        "runs": 45,
+        "successes": 21,
+        "wilson95": [
+          0.3293490394201473,
+          0.6092279113758954
+        ]
+      },
+      "feasible": {
+        "rate": 0.8,
+        "cases": 15,
+        "runs": 45,
+        "successes": 36,
+        "wilson95": [
+          0.6617674868607056,
+          0.8910399559749099
+        ]
+      }
+    },
+    {
+      "level": "L2",
+      "trap": "False",
+      "policy": "dqn",
+      "p": "",
+      "optimal": {
+        "rate": 0.8444444444444446,
+        "cases": 15,
+        "runs": 45,
+        "successes": 38,
+        "wilson95": [
+          0.712158094887512,
+          0.9225467468867133
+        ]
+      },
+      "feasible": {
+        "rate": 0.9111111111111112,
+        "cases": 15,
+        "runs": 45,
+        "successes": 41,
+        "wilson95": [
+          0.792661488316343,
+          0.9648894518657969
+        ]
+      }
+    },
+    {
+      "level": "L2",
+      "trap": "False",
+      "policy": "ppo",
+      "p": "",
+      "optimal": {
+        "rate": 0.9333333333333333,
+        "cases": 15,
+        "runs": 45,
+        "successes": 42,
+        "wilson95": [
+          0.8214312561135918,
+          0.977068383537853
+        ]
+      },
+      "feasible": {
+        "rate": 0.9333333333333333,
+        "cases": 15,
+        "runs": 45,
+        "successes": 42,
+        "wilson95": [
+          0.8214312561135918,
+          0.977068383537853
+        ]
+      }
+    },
+    {
+      "level": "L2",
+      "trap": "False",
+      "policy": "MILP",
+      "p": "",
+      "optimal": {
+        "rate": 1.0,
+        "cases": 15,
+        "runs": 15,
+        "successes": 15,
+        "wilson95": [
+          0.7961107336956521,
+          1.0
+        ]
+      },
+      "feasible": {
+        "rate": 1.0,
+        "cases": 15,
+        "runs": 15,
+        "successes": 15,
+        "wilson95": [
+          0.7961107336956521,
+          1.0
+        ]
+      }
+    },
+    {
+      "level": "L2",
+      "trap": "False",
+      "policy": "qaoa_valid_dw",
+      "p": "2",
+      "optimal": {
+        "rate": 0.9600000000000001,
+        "cases": 15,
+        "runs": 75,
+        "successes": 72,
+        "wilson95": [
+          0.8888683137691623,
+          0.9863041839985135
+        ]
+      },
+      "feasible": {
+        "rate": 0.9866666666666667,
+        "cases": 15,
+        "runs": 75,
+        "successes": 74,
+        "wilson95": [
+          0.9282646257525621,
+          0.997642509566863
+        ]
+      }
+    },
+    {
+      "level": "L2",
+      "trap": "False",
+      "policy": "qaoa_standard_x",
+      "p": "2",
+      "optimal": {
+        "rate": 0.92,
+        "cases": 15,
+        "runs": 75,
+        "successes": 69,
+        "wilson95": [
+          0.8362501593344202,
+          0.9628203821056319
+        ]
+      },
+      "feasible": {
+        "rate": 0.9333333333333333,
+        "cases": 15,
+        "runs": 75,
+        "successes": 70,
+        "wilson95": [
+          0.8532474983062438,
+          0.9711903619096828
+        ]
+      }
+    },
+    {
+      "level": "L2",
+      "trap": "False",
+      "policy": "qaoa_valid_dw",
+      "p": "1",
+      "optimal": {
+        "rate": 0.9333333333333333,
+        "cases": 15,
+        "runs": 75,
+        "successes": 70,
+        "wilson95": [
+          0.8532474983062438,
+          0.9711903619096828
+        ]
+      },
+      "feasible": {
+        "rate": 0.9466666666666667,
+        "cases": 15,
+        "runs": 75,
+        "successes": 71,
+        "wilson95": [
+          0.8707382679518444,
+          0.9790669110399569
+        ]
+      }
+    },
+    {
+      "level": "L3",
+      "trap": "all",
+      "policy": "random",
+      "p": "",
+      "optimal": {
+        "rate": 0.24833333333333332,
+        "cases": 24,
+        "runs": 2400,
+        "successes": 596,
+        "wilson95": [
+          0.2314592128067532,
+          0.2660118352024001
+        ]
+      },
+      "feasible": {
+        "rate": 0.6491666666666667,
+        "cases": 24,
+        "runs": 2400,
+        "successes": 1558,
+        "wilson95": [
+          0.629848844053811,
+          0.6680077202056642
+        ]
+      }
+    },
+    {
+      "level": "L3",
+      "trap": "all",
+      "policy": "FirstFit",
+      "p": "",
+      "optimal": {
+        "rate": 0.5833333333333334,
+        "cases": 24,
+        "runs": 24,
+        "successes": 14,
+        "wilson95": [
+          0.3883433764938864,
+          0.7553265275346177
+        ]
+      },
+      "feasible": {
+        "rate": 0.75,
+        "cases": 24,
+        "runs": 24,
+        "successes": 18,
+        "wilson95": [
+          0.5510017468789357,
+          0.8800079652065766
+        ]
+      }
+    },
+    {
+      "level": "L3",
+      "trap": "all",
+      "policy": "BFD",
+      "p": "",
+      "optimal": {
+        "rate": 0.5416666666666666,
+        "cases": 24,
+        "runs": 24,
+        "successes": 13,
+        "wilson95": [
+          0.35074553553106635,
+          0.7210894164831857
+        ]
+      },
+      "feasible": {
+        "rate": 0.7916666666666666,
+        "cases": 24,
+        "runs": 24,
+        "successes": 19,
+        "wilson95": [
+          0.5952915551476452,
+          0.9075531089521192
+        ]
+      }
+    },
+    {
+      "level": "L3",
+      "trap": "all",
+      "policy": "linear_q",
+      "p": "",
+      "optimal": {
+        "rate": 0.5555555555555555,
+        "cases": 24,
+        "runs": 72,
+        "successes": 40,
+        "wilson95": [
+          0.44087185773467513,
+          0.6646111489529475
+        ]
+      },
+      "feasible": {
+        "rate": 0.75,
+        "cases": 24,
+        "runs": 72,
+        "successes": 54,
+        "wilson95": [
+          0.6390627413475594,
+          0.8356107887467423
+        ]
+      }
+    },
+    {
+      "level": "L3",
+      "trap": "all",
+      "policy": "dqn",
+      "p": "",
+      "optimal": {
+        "rate": 0.5833333333333334,
+        "cases": 24,
+        "runs": 72,
+        "successes": 42,
+        "wilson95": [
+          0.4680748922563983,
+          0.6901496177750356
+        ]
+      },
+      "feasible": {
+        "rate": 0.7361111111111112,
+        "cases": 24,
+        "runs": 72,
+        "successes": 53,
+        "wilson95": [
+          0.6242391943879235,
+          0.8240635840344728
+        ]
+      }
+    },
+    {
+      "level": "L3",
+      "trap": "all",
+      "policy": "ppo",
+      "p": "",
+      "optimal": {
+        "rate": 0.5138888888888888,
+        "cases": 24,
+        "runs": 72,
+        "successes": 37,
+        "wilson95": [
+          0.40069555910198956,
+          0.625675192569916
+        ]
+      },
+      "feasible": {
+        "rate": 0.6944444444444443,
+        "cases": 24,
+        "runs": 72,
+        "successes": 50,
+        "wilson95": [
+          0.5804553438658896,
+          0.7887351795407894
+        ]
+      }
+    },
+    {
+      "level": "L3",
+      "trap": "all",
+      "policy": "MILP",
+      "p": "",
+      "optimal": {
+        "rate": 1.0,
+        "cases": 24,
+        "runs": 24,
+        "successes": 24,
+        "wilson95": [
+          0.8620194241710247,
+          1.0
+        ]
+      },
+      "feasible": {
+        "rate": 1.0,
+        "cases": 24,
+        "runs": 24,
+        "successes": 24,
+        "wilson95": [
+          0.8620194241710247,
+          1.0
+        ]
+      }
+    },
+    {
+      "level": "L3",
+      "trap": "all",
+      "policy": "qaoa_valid_dw",
+      "p": "2",
+      "optimal": null,
+      "feasible": null,
+      "status": "BLOCKED"
+    },
+    {
+      "level": "L3",
+      "trap": "all",
+      "policy": "qaoa_standard_x",
+      "p": "2",
+      "optimal": null,
+      "feasible": null,
+      "status": "BLOCKED"
+    },
+    {
+      "level": "L3",
+      "trap": "all",
+      "policy": "qaoa_valid_dw",
+      "p": "1",
+      "optimal": null,
+      "feasible": null,
+      "status": "BLOCKED"
+    },
+    {
+      "level": "L3",
+      "trap": "True",
+      "policy": "random",
+      "p": "",
+      "optimal": {
+        "rate": 0.16466666666666668,
+        "cases": 15,
+        "runs": 1500,
+        "successes": 247,
+        "wilson95": [
+          0.14675862044029545,
+          0.1842879472301294
+        ]
+      },
+      "feasible": {
+        "rate": 0.522,
+        "cases": 15,
+        "runs": 1500,
+        "successes": 783,
+        "wilson95": [
+          0.49669706090295307,
+          0.5471905400252299
+        ]
+      }
+    },
+    {
+      "level": "L3",
+      "trap": "True",
+      "policy": "FirstFit",
+      "p": "",
+      "optimal": {
+        "rate": 0.3333333333333333,
+        "cases": 15,
+        "runs": 15,
+        "successes": 5,
+        "wilson95": [
+          0.15176100694691236,
+          0.5828687484878701
+        ]
+      },
+      "feasible": {
+        "rate": 0.6,
+        "cases": 15,
+        "runs": 15,
+        "successes": 9,
+        "wilson95": [
+          0.357464427565077,
+          0.8017577191740534
+        ]
+      }
+    },
+    {
+      "level": "L3",
+      "trap": "True",
+      "policy": "BFD",
+      "p": "",
+      "optimal": {
+        "rate": 0.26666666666666666,
+        "cases": 15,
+        "runs": 15,
+        "successes": 4,
+        "wilson95": [
+          0.1089727610318281,
+          0.5195088965768675
+        ]
+      },
+      "feasible": {
+        "rate": 0.6666666666666666,
+        "cases": 15,
+        "runs": 15,
+        "successes": 10,
+        "wilson95": [
+          0.41713125151212976,
+          0.8482389930530876
+        ]
+      }
+    },
+    {
+      "level": "L3",
+      "trap": "True",
+      "policy": "linear_q",
+      "p": "",
+      "optimal": {
+        "rate": 0.4666666666666666,
+        "cases": 15,
+        "runs": 45,
+        "successes": 21,
+        "wilson95": [
+          0.3293490394201473,
+          0.6092279113758954
+        ]
+      },
+      "feasible": {
+        "rate": 0.6666666666666666,
+        "cases": 15,
+        "runs": 45,
+        "successes": 30,
+        "wilson95": [
+          0.520702168092554,
+          0.7864130779272324
+        ]
+      }
+    },
+    {
+      "level": "L3",
+      "trap": "True",
+      "policy": "dqn",
+      "p": "",
+      "optimal": {
+        "rate": 0.35555555555555546,
+        "cases": 15,
+        "runs": 45,
+        "successes": 16,
+        "wilson95": [
+          0.23218891356904048,
+          0.5016445398804781
+        ]
+      },
+      "feasible": {
+        "rate": 0.6,
+        "cases": 15,
+        "runs": 45,
+        "successes": 27,
+        "wilson95": [
+          0.4545159420914473,
+          0.7297532055204246
+        ]
+      }
+    },
+    {
+      "level": "L3",
+      "trap": "True",
+      "policy": "ppo",
+      "p": "",
+      "optimal": {
+        "rate": 0.3111111111111111,
+        "cases": 15,
+        "runs": 45,
+        "successes": 14,
+        "wilson95": [
+          0.19528525463541907,
+          0.4566507998754897
+        ]
+      },
+      "feasible": {
+        "rate": 0.5777777777777777,
+        "cases": 15,
+        "runs": 45,
+        "successes": 26,
+        "wilson95": [
+          0.433005327959445,
+          0.7103151201831219
+        ]
+      }
+    },
+    {
+      "level": "L3",
+      "trap": "True",
+      "policy": "MILP",
+      "p": "",
+      "optimal": {
+        "rate": 1.0,
+        "cases": 15,
+        "runs": 15,
+        "successes": 15,
+        "wilson95": [
+          0.7961107336956521,
+          1.0
+        ]
+      },
+      "feasible": {
+        "rate": 1.0,
+        "cases": 15,
+        "runs": 15,
+        "successes": 15,
+        "wilson95": [
+          0.7961107336956521,
+          1.0
+        ]
+      }
+    },
+    {
+      "level": "L3",
+      "trap": "True",
+      "policy": "qaoa_valid_dw",
+      "p": "2",
+      "optimal": null,
+      "feasible": null,
+      "status": "BLOCKED"
+    },
+    {
+      "level": "L3",
+      "trap": "True",
+      "policy": "qaoa_standard_x",
+      "p": "2",
+      "optimal": null,
+      "feasible": null,
+      "status": "BLOCKED"
+    },
+    {
+      "level": "L3",
+      "trap": "True",
+      "policy": "qaoa_valid_dw",
+      "p": "1",
+      "optimal": null,
+      "feasible": null,
+      "status": "BLOCKED"
+    },
+    {
+      "level": "L3",
+      "trap": "False",
+      "policy": "random",
+      "p": "",
+      "optimal": {
+        "rate": 0.3877777777777778,
+        "cases": 9,
+        "runs": 900,
+        "successes": 349,
+        "wilson95": [
+          0.35648565948315836,
+          0.4200238528030652
+        ]
+      },
+      "feasible": {
+        "rate": 0.8611111111111112,
+        "cases": 9,
+        "runs": 900,
+        "successes": 775,
+        "wilson95": [
+          0.8369779034463968,
+          0.8821746560286264
+        ]
+      }
+    },
+    {
+      "level": "L3",
+      "trap": "False",
+      "policy": "FirstFit",
+      "p": "",
+      "optimal": {
+        "rate": 1.0,
+        "cases": 9,
+        "runs": 9,
+        "successes": 9,
+        "wilson95": [
+          0.7008472464490407,
+          1.0
+        ]
+      },
+      "feasible": {
+        "rate": 1.0,
+        "cases": 9,
+        "runs": 9,
+        "successes": 9,
+        "wilson95": [
+          0.7008472464490407,
+          1.0
+        ]
+      }
+    },
+    {
+      "level": "L3",
+      "trap": "False",
+      "policy": "BFD",
+      "p": "",
+      "optimal": {
+        "rate": 1.0,
+        "cases": 9,
+        "runs": 9,
+        "successes": 9,
+        "wilson95": [
+          0.7008472464490407,
+          1.0
+        ]
+      },
+      "feasible": {
+        "rate": 1.0,
+        "cases": 9,
+        "runs": 9,
+        "successes": 9,
+        "wilson95": [
+          0.7008472464490407,
+          1.0
+        ]
+      }
+    },
+    {
+      "level": "L3",
+      "trap": "False",
+      "policy": "linear_q",
+      "p": "",
+      "optimal": {
+        "rate": 0.7037037037037037,
+        "cases": 9,
+        "runs": 27,
+        "successes": 19,
+        "wilson95": [
+          0.515189666191624,
+          0.8414714668235244
+        ]
+      },
+      "feasible": {
+        "rate": 0.8888888888888888,
+        "cases": 9,
+        "runs": 27,
+        "successes": 24,
+        "wilson95": [
+          0.7194181745602705,
+          0.9614803521050127
+        ]
+      }
+    },
+    {
+      "level": "L3",
+      "trap": "False",
+      "policy": "dqn",
+      "p": "",
+      "optimal": {
+        "rate": 0.9629629629629629,
+        "cases": 9,
+        "runs": 27,
+        "successes": 26,
+        "wilson95": [
+          0.8171614606584348,
+          0.9934320234669025
+        ]
+      },
+      "feasible": {
+        "rate": 0.9629629629629629,
+        "cases": 9,
+        "runs": 27,
+        "successes": 26,
+        "wilson95": [
+          0.8171614606584348,
+          0.9934320234669025
+        ]
+      }
+    },
+    {
+      "level": "L3",
+      "trap": "False",
+      "policy": "ppo",
+      "p": "",
+      "optimal": {
+        "rate": 0.8518518518518519,
+        "cases": 9,
+        "runs": 27,
+        "successes": 23,
+        "wilson95": [
+          0.6752093665317052,
+          0.9408416814035512
+        ]
+      },
+      "feasible": {
+        "rate": 0.8888888888888888,
+        "cases": 9,
+        "runs": 27,
+        "successes": 24,
+        "wilson95": [
+          0.7194181745602705,
+          0.9614803521050127
+        ]
+      }
+    },
+    {
+      "level": "L3",
+      "trap": "False",
+      "policy": "MILP",
+      "p": "",
+      "optimal": {
+        "rate": 1.0,
+        "cases": 9,
+        "runs": 9,
+        "successes": 9,
+        "wilson95": [
+          0.7008472464490407,
+          1.0
+        ]
+      },
+      "feasible": {
+        "rate": 1.0,
+        "cases": 9,
+        "runs": 9,
+        "successes": 9,
+        "wilson95": [
+          0.7008472464490407,
+          1.0
+        ]
+      }
+    },
+    {
+      "level": "L3",
+      "trap": "False",
+      "policy": "qaoa_valid_dw",
+      "p": "2",
+      "optimal": null,
+      "feasible": null,
+      "status": "BLOCKED"
+    },
+    {
+      "level": "L3",
+      "trap": "False",
+      "policy": "qaoa_standard_x",
+      "p": "2",
+      "optimal": null,
+      "feasible": null,
+      "status": "BLOCKED"
+    },
+    {
+      "level": "L3",
+      "trap": "False",
+      "policy": "qaoa_valid_dw",
+      "p": "1",
+      "optimal": null,
+      "feasible": null,
+      "status": "BLOCKED"
+    },
+    {
+      "level": "L4",
+      "trap": "all",
+      "policy": "random",
+      "p": "",
+      "optimal": {
+        "rate": 0.2133333333333333,
+        "cases": 24,
+        "runs": 2400,
+        "successes": 512,
+        "wilson95": [
+          0.19740829513123945,
+          0.23017462048183593
+        ]
+      },
+      "feasible": {
+        "rate": 0.6704166666666667,
+        "cases": 24,
+        "runs": 2400,
+        "successes": 1609,
+        "wilson95": [
+          0.6513509907167765,
+          0.6889376539260319
+        ]
+      }
+    },
+    {
+      "level": "L4",
+      "trap": "all",
+      "policy": "FirstFit",
+      "p": "",
+      "optimal": {
+        "rate": 0.625,
+        "cases": 24,
+        "runs": 24,
+        "successes": 15,
+        "wilson95": [
+          0.42709619037907065,
+          0.7884086656636855
+        ]
+      },
+      "feasible": {
+        "rate": 0.75,
+        "cases": 24,
+        "runs": 24,
+        "successes": 18,
+        "wilson95": [
+          0.5510017468789357,
+          0.8800079652065766
+        ]
+      }
+    },
+    {
+      "level": "L4",
+      "trap": "all",
+      "policy": "BFD",
+      "p": "",
+      "optimal": {
+        "rate": 0.7083333333333334,
+        "cases": 24,
+        "runs": 24,
+        "successes": 17,
+        "wilson95": [
+          0.508319363412903,
+          0.8508553966583573
+        ]
+      },
+      "feasible": {
+        "rate": 0.875,
+        "cases": 24,
+        "runs": 24,
+        "successes": 21,
+        "wilson95": [
+          0.6899571185214243,
+          0.9565574496068442
+        ]
+      }
+    },
+    {
+      "level": "L4",
+      "trap": "all",
+      "policy": "linear_q",
+      "p": "",
+      "optimal": {
+        "rate": 0.4861111111111111,
+        "cases": 24,
+        "runs": 72,
+        "successes": 35,
+        "wilson95": [
+          0.3743248074300839,
+          0.5993044408980104
+        ]
+      },
+      "feasible": {
+        "rate": 0.7916666666666666,
+        "cases": 24,
+        "runs": 72,
+        "successes": 57,
+        "wilson95": [
+          0.6843051941004199,
+          0.8694805910095988
+        ]
+      }
+    },
+    {
+      "level": "L4",
+      "trap": "all",
+      "policy": "dqn",
+      "p": "",
+      "optimal": {
+        "rate": 0.611111111111111,
+        "cases": 24,
+        "runs": 72,
+        "successes": 44,
+        "wilson95": [
+          0.4956214320752605,
+          0.7153445812999848
+        ]
+      },
+      "feasible": {
+        "rate": 0.7916666666666666,
+        "cases": 24,
+        "runs": 72,
+        "successes": 57,
+        "wilson95": [
+          0.6843051941004199,
+          0.8694805910095988
+        ]
+      }
+    },
+    {
+      "level": "L4",
+      "trap": "all",
+      "policy": "ppo",
+      "p": "",
+      "optimal": {
+        "rate": 0.5555555555555555,
+        "cases": 24,
+        "runs": 72,
+        "successes": 40,
+        "wilson95": [
+          0.44087185773467513,
+          0.6646111489529475
+        ]
+      },
+      "feasible": {
+        "rate": 0.7222222222222223,
+        "cases": 24,
+        "runs": 72,
+        "successes": 52,
+        "wilson95": [
+          0.6095334868037199,
+          0.8123985399467706
+        ]
+      }
+    },
+    {
+      "level": "L4",
+      "trap": "all",
+      "policy": "MILP",
+      "p": "",
+      "optimal": {
+        "rate": 1.0,
+        "cases": 24,
+        "runs": 24,
+        "successes": 24,
+        "wilson95": [
+          0.8620194241710247,
+          1.0
+        ]
+      },
+      "feasible": {
+        "rate": 1.0,
+        "cases": 24,
+        "runs": 24,
+        "successes": 24,
+        "wilson95": [
+          0.8620194241710247,
+          1.0
+        ]
+      }
+    },
+    {
+      "level": "L4",
+      "trap": "all",
+      "policy": "qaoa_valid_dw",
+      "p": "2",
+      "optimal": null,
+      "feasible": null,
+      "status": "BLOCKED"
+    },
+    {
+      "level": "L4",
+      "trap": "all",
+      "policy": "qaoa_standard_x",
+      "p": "2",
+      "optimal": null,
+      "feasible": null,
+      "status": "BLOCKED"
+    },
+    {
+      "level": "L4",
+      "trap": "all",
+      "policy": "qaoa_valid_dw",
+      "p": "1",
+      "optimal": null,
+      "feasible": null,
+      "status": "BLOCKED"
+    },
+    {
+      "level": "L4",
+      "trap": "True",
+      "policy": "random",
+      "p": "",
+      "optimal": {
+        "rate": 0.065,
+        "cases": 10,
+        "runs": 1000,
+        "successes": 65,
+        "wilson95": [
+          0.05132354738787931,
+          0.08200585438228047
+        ]
+      },
+      "feasible": {
+        "rate": 0.42800000000000005,
+        "cases": 10,
+        "runs": 1000,
+        "successes": 428,
+        "wilson95": [
+          0.3976657029058284,
+          0.4588853704906119
+        ]
+      }
+    },
+    {
+      "level": "L4",
+      "trap": "True",
+      "policy": "FirstFit",
+      "p": "",
+      "optimal": {
+        "rate": 0.1,
+        "cases": 10,
+        "runs": 10,
+        "successes": 1,
+        "wilson95": [
+          0.01787574951572113,
+          0.4041563854975721
+        ]
+      },
+      "feasible": {
+        "rate": 0.4,
+        "cases": 10,
+        "runs": 10,
+        "successes": 4,
+        "wilson95": [
+          0.16817758120350967,
+          0.6873304525498135
+        ]
+      }
+    },
+    {
+      "level": "L4",
+      "trap": "True",
+      "policy": "BFD",
+      "p": "",
+      "optimal": {
+        "rate": 0.3,
+        "cases": 10,
+        "runs": 10,
+        "successes": 3,
+        "wilson95": [
+          0.10778928748621183,
+          0.6032267800204347
+        ]
+      },
+      "feasible": {
+        "rate": 0.7,
+        "cases": 10,
+        "runs": 10,
+        "successes": 7,
+        "wilson95": [
+          0.39677321997956516,
+          0.892210712513788
+        ]
+      }
+    },
+    {
+      "level": "L4",
+      "trap": "True",
+      "policy": "linear_q",
+      "p": "",
+      "optimal": {
+        "rate": 0.26666666666666666,
+        "cases": 10,
+        "runs": 30,
+        "successes": 8,
+        "wilson95": [
+          0.14182495553910618,
+          0.4444830204431169
+        ]
+      },
+      "feasible": {
+        "rate": 0.6333333333333334,
+        "cases": 10,
+        "runs": 30,
+        "successes": 19,
+        "wilson95": [
+          0.45513246433604937,
+          0.7812629779598231
+        ]
+      }
+    },
+    {
+      "level": "L4",
+      "trap": "True",
+      "policy": "dqn",
+      "p": "",
+      "optimal": {
+        "rate": 0.3,
+        "cases": 10,
+        "runs": 30,
+        "successes": 9,
+        "wilson95": [
+          0.16664562643958933,
+          0.4787612101166018
+        ]
+      },
+      "feasible": {
+        "rate": 0.6333333333333333,
+        "cases": 10,
+        "runs": 30,
+        "successes": 19,
+        "wilson95": [
+          0.45513246433604937,
+          0.7812629779598231
+        ]
+      }
+    },
+    {
+      "level": "L4",
+      "trap": "True",
+      "policy": "ppo",
+      "p": "",
+      "optimal": {
+        "rate": 0.06666666666666667,
+        "cases": 10,
+        "runs": 30,
+        "successes": 2,
+        "wilson95": [
+          0.01847663532769335,
+          0.21323817721072091
+        ]
+      },
+      "feasible": {
+        "rate": 0.4333333333333333,
+        "cases": 10,
+        "runs": 30,
+        "successes": 13,
+        "wilson95": [
+          0.2737723743061511,
+          0.6080299045459127
+        ]
+      }
+    },
+    {
+      "level": "L4",
+      "trap": "True",
+      "policy": "MILP",
+      "p": "",
+      "optimal": {
+        "rate": 1.0,
+        "cases": 10,
+        "runs": 10,
+        "successes": 10,
+        "wilson95": [
+          0.7224598312333834,
+          1.0
+        ]
+      },
+      "feasible": {
+        "rate": 1.0,
+        "cases": 10,
+        "runs": 10,
+        "successes": 10,
+        "wilson95": [
+          0.7224598312333834,
+          1.0
+        ]
+      }
+    },
+    {
+      "level": "L4",
+      "trap": "True",
+      "policy": "qaoa_valid_dw",
+      "p": "2",
+      "optimal": null,
+      "feasible": null,
+      "status": "BLOCKED"
+    },
+    {
+      "level": "L4",
+      "trap": "True",
+      "policy": "qaoa_standard_x",
+      "p": "2",
+      "optimal": null,
+      "feasible": null,
+      "status": "BLOCKED"
+    },
+    {
+      "level": "L4",
+      "trap": "True",
+      "policy": "qaoa_valid_dw",
+      "p": "1",
+      "optimal": null,
+      "feasible": null,
+      "status": "BLOCKED"
+    },
+    {
+      "level": "L4",
+      "trap": "False",
+      "policy": "random",
+      "p": "",
+      "optimal": {
+        "rate": 0.3192857142857143,
+        "cases": 14,
+        "runs": 1400,
+        "successes": 447,
+        "wilson95": [
+          0.29538761662234353,
+          0.3441728580067029
+        ]
+      },
+      "feasible": {
+        "rate": 0.8435714285714287,
+        "cases": 14,
+        "runs": 1400,
+        "successes": 1181,
+        "wilson95": [
+          0.8236052748614999,
+          0.8616572219899965
+        ]
+      }
+    },
+    {
+      "level": "L4",
+      "trap": "False",
+      "policy": "FirstFit",
+      "p": "",
+      "optimal": {
+        "rate": 1.0,
+        "cases": 14,
+        "runs": 14,
+        "successes": 14,
+        "wilson95": [
+          0.7846829880728186,
+          1.0
+        ]
+      },
+      "feasible": {
+        "rate": 1.0,
+        "cases": 14,
+        "runs": 14,
+        "successes": 14,
+        "wilson95": [
+          0.7846829880728186,
+          1.0
+        ]
+      }
+    },
+    {
+      "level": "L4",
+      "trap": "False",
+      "policy": "BFD",
+      "p": "",
+      "optimal": {
+        "rate": 1.0,
+        "cases": 14,
+        "runs": 14,
+        "successes": 14,
+        "wilson95": [
+          0.7846829880728186,
+          1.0
+        ]
+      },
+      "feasible": {
+        "rate": 1.0,
+        "cases": 14,
+        "runs": 14,
+        "successes": 14,
+        "wilson95": [
+          0.7846829880728186,
+          1.0
+        ]
+      }
+    },
+    {
+      "level": "L4",
+      "trap": "False",
+      "policy": "linear_q",
+      "p": "",
+      "optimal": {
+        "rate": 0.6428571428571427,
+        "cases": 14,
+        "runs": 42,
+        "successes": 27,
+        "wilson95": [
+          0.4916608928707938,
+          0.7701100749837315
+        ]
+      },
+      "feasible": {
+        "rate": 0.9047619047619048,
+        "cases": 14,
+        "runs": 42,
+        "successes": 38,
+        "wilson95": [
+          0.7793460477494668,
+          0.9623383611716879
+        ]
+      }
+    },
+    {
+      "level": "L4",
+      "trap": "False",
+      "policy": "dqn",
+      "p": "",
+      "optimal": {
+        "rate": 0.8333333333333333,
+        "cases": 14,
+        "runs": 42,
+        "successes": 35,
+        "wilson95": [
+          0.693957037952257,
+          0.916841887041635
+        ]
+      },
+      "feasible": {
+        "rate": 0.9047619047619048,
+        "cases": 14,
+        "runs": 42,
+        "successes": 38,
+        "wilson95": [
+          0.7793460477494668,
+          0.9623383611716879
+        ]
+      }
+    },
+    {
+      "level": "L4",
+      "trap": "False",
+      "policy": "ppo",
+      "p": "",
+      "optimal": {
+        "rate": 0.9047619047619048,
+        "cases": 14,
+        "runs": 42,
+        "successes": 38,
+        "wilson95": [
+          0.7793460477494668,
+          0.9623383611716879
+        ]
+      },
+      "feasible": {
+        "rate": 0.9285714285714286,
+        "cases": 14,
+        "runs": 42,
+        "successes": 39,
+        "wilson95": [
+          0.8099028671147483,
+          0.9754100364488272
+        ]
+      }
+    },
+    {
+      "level": "L4",
+      "trap": "False",
+      "policy": "MILP",
+      "p": "",
+      "optimal": {
+        "rate": 1.0,
+        "cases": 14,
+        "runs": 14,
+        "successes": 14,
+        "wilson95": [
+          0.7846829880728186,
+          1.0
+        ]
+      },
+      "feasible": {
+        "rate": 1.0,
+        "cases": 14,
+        "runs": 14,
+        "successes": 14,
+        "wilson95": [
+          0.7846829880728186,
+          1.0
+        ]
+      }
+    },
+    {
+      "level": "L4",
+      "trap": "False",
+      "policy": "qaoa_valid_dw",
+      "p": "2",
+      "optimal": null,
+      "feasible": null,
+      "status": "BLOCKED"
+    },
+    {
+      "level": "L4",
+      "trap": "False",
+      "policy": "qaoa_standard_x",
+      "p": "2",
+      "optimal": null,
+      "feasible": null,
+      "status": "BLOCKED"
+    },
+    {
+      "level": "L4",
+      "trap": "False",
+      "policy": "qaoa_valid_dw",
+      "p": "1",
+      "optimal": null,
+      "feasible": null,
+      "status": "BLOCKED"
+    }
+  ],
+  "comparisons": [
+    {
+      "level": "L0",
+      "trap": "all",
+      "policy": "qaoa_valid_dw",
+      "p": "2",
+      "vs": "FirstFit",
+      "win": 37,
+      "tie": 48,
+      "loss": 35,
+      "runs": 120
+    },
+    {
+      "level": "L0",
+      "trap": "all",
+      "policy": "qaoa_valid_dw",
+      "p": "2",
+      "vs": "BFD",
+      "win": 44,
+      "tie": 41,
+      "loss": 35,
+      "runs": 120
+    },
+    {
+      "level": "L0",
+      "trap": "True",
+      "policy": "qaoa_valid_dw",
+      "p": "2",
+      "vs": "FirstFit",
+      "win": 37,
+      "tie": 15,
+      "loss": 13,
+      "runs": 65
+    },
+    {
+      "level": "L0",
+      "trap": "True",
+      "policy": "qaoa_valid_dw",
+      "p": "2",
+      "vs": "BFD",
+      "win": 44,
+      "tie": 8,
+      "loss": 13,
+      "runs": 65
+    },
+    {
+      "level": "L0",
+      "trap": "False",
+      "policy": "qaoa_valid_dw",
+      "p": "2",
+      "vs": "FirstFit",
+      "win": 0,
+      "tie": 33,
+      "loss": 22,
+      "runs": 55
+    },
+    {
+      "level": "L0",
+      "trap": "False",
+      "policy": "qaoa_valid_dw",
+      "p": "2",
+      "vs": "BFD",
+      "win": 0,
+      "tie": 33,
+      "loss": 22,
+      "runs": 55
+    },
+    {
+      "level": "L1",
+      "trap": "all",
+      "policy": "qaoa_valid_dw",
+      "p": "2",
+      "vs": "FirstFit",
+      "win": 22,
+      "tie": 94,
+      "loss": 4,
+      "runs": 120
+    },
+    {
+      "level": "L1",
+      "trap": "all",
+      "policy": "qaoa_valid_dw",
+      "p": "2",
+      "vs": "BFD",
+      "win": 27,
+      "tie": 89,
+      "loss": 4,
+      "runs": 120
+    },
+    {
+      "level": "L1",
+      "trap": "True",
+      "policy": "qaoa_valid_dw",
+      "p": "2",
+      "vs": "FirstFit",
+      "win": 22,
+      "tie": 20,
+      "loss": 3,
+      "runs": 45
+    },
+    {
+      "level": "L1",
+      "trap": "True",
+      "policy": "qaoa_valid_dw",
+      "p": "2",
+      "vs": "BFD",
+      "win": 27,
+      "tie": 15,
+      "loss": 3,
+      "runs": 45
+    },
+    {
+      "level": "L1",
+      "trap": "False",
+      "policy": "qaoa_valid_dw",
+      "p": "2",
+      "vs": "FirstFit",
+      "win": 0,
+      "tie": 74,
+      "loss": 1,
+      "runs": 75
+    },
+    {
+      "level": "L1",
+      "trap": "False",
+      "policy": "qaoa_valid_dw",
+      "p": "2",
+      "vs": "BFD",
+      "win": 0,
+      "tie": 74,
+      "loss": 1,
+      "runs": 75
+    },
+    {
+      "level": "L2",
+      "trap": "all",
+      "policy": "qaoa_valid_dw",
+      "p": "2",
+      "vs": "FirstFit",
+      "win": 19,
+      "tie": 84,
+      "loss": 17,
+      "runs": 120
+    },
+    {
+      "level": "L2",
+      "trap": "all",
+      "policy": "qaoa_valid_dw",
+      "p": "2",
+      "vs": "BFD",
+      "win": 22,
+      "tie": 83,
+      "loss": 15,
+      "runs": 120
+    },
+    {
+      "level": "L2",
+      "trap": "True",
+      "policy": "qaoa_valid_dw",
+      "p": "2",
+      "vs": "FirstFit",
+      "win": 19,
+      "tie": 12,
+      "loss": 14,
+      "runs": 45
+    },
+    {
+      "level": "L2",
+      "trap": "True",
+      "policy": "qaoa_valid_dw",
+      "p": "2",
+      "vs": "BFD",
+      "win": 22,
+      "tie": 11,
+      "loss": 12,
+      "runs": 45
+    },
+    {
+      "level": "L2",
+      "trap": "False",
+      "policy": "qaoa_valid_dw",
+      "p": "2",
+      "vs": "FirstFit",
+      "win": 0,
+      "tie": 72,
+      "loss": 3,
+      "runs": 75
+    },
+    {
+      "level": "L2",
+      "trap": "False",
+      "policy": "qaoa_valid_dw",
+      "p": "2",
+      "vs": "BFD",
+      "win": 0,
+      "tie": 72,
+      "loss": 3,
+      "runs": 75
+    },
+    {
+      "level": "L0",
+      "trap": "all",
+      "policy": "qaoa_standard_x",
+      "p": "2",
+      "vs": "FirstFit",
+      "win": 20,
+      "tie": 38,
+      "loss": 62,
+      "runs": 120
+    },
+    {
+      "level": "L0",
+      "trap": "all",
+      "policy": "qaoa_standard_x",
+      "p": "2",
+      "vs": "BFD",
+      "win": 29,
+      "tie": 29,
+      "loss": 62,
+      "runs": 120
+    },
+    {
+      "level": "L0",
+      "trap": "True",
+      "policy": "qaoa_standard_x",
+      "p": "2",
+      "vs": "FirstFit",
+      "win": 20,
+      "tie": 16,
+      "loss": 29,
+      "runs": 65
+    },
+    {
+      "level": "L0",
+      "trap": "True",
+      "policy": "qaoa_standard_x",
+      "p": "2",
+      "vs": "BFD",
+      "win": 29,
+      "tie": 7,
+      "loss": 29,
+      "runs": 65
+    },
+    {
+      "level": "L0",
+      "trap": "False",
+      "policy": "qaoa_standard_x",
+      "p": "2",
+      "vs": "FirstFit",
+      "win": 0,
+      "tie": 22,
+      "loss": 33,
+      "runs": 55
+    },
+    {
+      "level": "L0",
+      "trap": "False",
+      "policy": "qaoa_standard_x",
+      "p": "2",
+      "vs": "BFD",
+      "win": 0,
+      "tie": 22,
+      "loss": 33,
+      "runs": 55
+    },
+    {
+      "level": "L1",
+      "trap": "all",
+      "policy": "qaoa_standard_x",
+      "p": "2",
+      "vs": "FirstFit",
+      "win": 17,
+      "tie": 81,
+      "loss": 22,
+      "runs": 120
+    },
+    {
+      "level": "L1",
+      "trap": "all",
+      "policy": "qaoa_standard_x",
+      "p": "2",
+      "vs": "BFD",
+      "win": 21,
+      "tie": 78,
+      "loss": 21,
+      "runs": 120
+    },
+    {
+      "level": "L1",
+      "trap": "True",
+      "policy": "qaoa_standard_x",
+      "p": "2",
+      "vs": "FirstFit",
+      "win": 17,
+      "tie": 15,
+      "loss": 13,
+      "runs": 45
+    },
+    {
+      "level": "L1",
+      "trap": "True",
+      "policy": "qaoa_standard_x",
+      "p": "2",
+      "vs": "BFD",
+      "win": 21,
+      "tie": 12,
+      "loss": 12,
+      "runs": 45
+    },
+    {
+      "level": "L1",
+      "trap": "False",
+      "policy": "qaoa_standard_x",
+      "p": "2",
+      "vs": "FirstFit",
+      "win": 0,
+      "tie": 66,
+      "loss": 9,
+      "runs": 75
+    },
+    {
+      "level": "L1",
+      "trap": "False",
+      "policy": "qaoa_standard_x",
+      "p": "2",
+      "vs": "BFD",
+      "win": 0,
+      "tie": 66,
+      "loss": 9,
+      "runs": 75
+    },
+    {
+      "level": "L2",
+      "trap": "all",
+      "policy": "qaoa_standard_x",
+      "p": "2",
+      "vs": "FirstFit",
+      "win": 9,
+      "tie": 84,
+      "loss": 27,
+      "runs": 120
+    },
+    {
+      "level": "L2",
+      "trap": "all",
+      "policy": "qaoa_standard_x",
+      "p": "2",
+      "vs": "BFD",
+      "win": 21,
+      "tie": 72,
+      "loss": 27,
+      "runs": 120
+    },
+    {
+      "level": "L2",
+      "trap": "True",
+      "policy": "qaoa_standard_x",
+      "p": "2",
+      "vs": "FirstFit",
+      "win": 9,
+      "tie": 15,
+      "loss": 21,
+      "runs": 45
+    },
+    {
+      "level": "L2",
+      "trap": "True",
+      "policy": "qaoa_standard_x",
+      "p": "2",
+      "vs": "BFD",
+      "win": 21,
+      "tie": 3,
+      "loss": 21,
+      "runs": 45
+    },
+    {
+      "level": "L2",
+      "trap": "False",
+      "policy": "qaoa_standard_x",
+      "p": "2",
+      "vs": "FirstFit",
+      "win": 0,
+      "tie": 69,
+      "loss": 6,
+      "runs": 75
+    },
+    {
+      "level": "L2",
+      "trap": "False",
+      "policy": "qaoa_standard_x",
+      "p": "2",
+      "vs": "BFD",
+      "win": 0,
+      "tie": 69,
+      "loss": 6,
+      "runs": 75
+    }
+  ],
+  "fair_l0_l2": [
+    {
+      "policy": "random",
+      "p": "",
+      "optimal": {
+        "rate": 0.3877777777777778,
+        "cases": 72,
+        "runs": 7200,
+        "successes": 2792,
+        "wilson95": [
+          0.3765857154773377,
+          0.3990895297973503
+        ]
+      },
+      "feasible": {
+        "rate": 0.6755555555555556,
+        "cases": 72,
+        "runs": 7200,
+        "successes": 4864,
+        "wilson95": [
+          0.6646503116593168,
+          0.6862735620693894
+        ]
+      }
+    },
+    {
+      "policy": "FirstFit",
+      "p": "",
+      "optimal": {
+        "rate": 0.7222222222222222,
+        "cases": 72,
+        "runs": 72,
+        "successes": 52,
+        "wilson95": [
+          0.6095334868037199,
+          0.8123985399467706
+        ]
+      },
+      "feasible": {
+        "rate": 0.8333333333333334,
+        "cases": 72,
+        "runs": 72,
+        "successes": 60,
+        "wilson95": [
+          0.730890790978952,
+          0.9020072491467838
+        ]
+      }
+    },
+    {
+      "policy": "BFD",
+      "p": "",
+      "optimal": {
+        "rate": 0.6666666666666666,
+        "cases": 72,
+        "runs": 72,
+        "successes": 48,
+        "wilson95": [
+          0.5517938807199863,
+          0.7646551393428815
+        ]
+      },
+      "feasible": {
+        "rate": 0.8055555555555556,
+        "cases": 72,
+        "runs": 72,
+        "successes": 58,
+        "wilson95": [
+          0.6996702472161007,
+          0.8804862895658236
+        ]
+      }
+    },
+    {
+      "policy": "linear_q",
+      "p": "",
+      "optimal": {
+        "rate": 0.412037037037037,
+        "cases": 72,
+        "runs": 216,
+        "successes": 89,
+        "wilson95": [
+          0.34849146078455684,
+          0.47865681324547216
+        ]
+      },
+      "feasible": {
+        "rate": 0.6990740740740741,
+        "cases": 72,
+        "runs": 216,
+        "successes": 151,
+        "wilson95": [
+          0.6348649672489957,
+          0.7563257809988337
+        ]
+      }
+    },
+    {
+      "policy": "dqn",
+      "p": "",
+      "optimal": {
+        "rate": 0.6666666666666666,
+        "cases": 72,
+        "runs": 216,
+        "successes": 144,
+        "wilson95": [
+          0.6013709194282025,
+          0.7261376139885848
+        ]
+      },
+      "feasible": {
+        "rate": 0.7546296296296295,
+        "cases": 72,
+        "runs": 216,
+        "successes": 163,
+        "wilson95": [
+          0.693123811320322,
+          0.8072364480664365
+        ]
+      }
+    },
+    {
+      "policy": "ppo",
+      "p": "",
+      "optimal": {
+        "rate": 0.6666666666666666,
+        "cases": 72,
+        "runs": 216,
+        "successes": 144,
+        "wilson95": [
+          0.6013709194282025,
+          0.7261376139885848
+        ]
+      },
+      "feasible": {
+        "rate": 0.7685185185185185,
+        "cases": 72,
+        "runs": 216,
+        "successes": 166,
+        "wilson95": [
+          0.7078738914437736,
+          0.8197787457277171
+        ]
+      }
+    },
+    {
+      "policy": "MILP",
+      "p": "",
+      "optimal": {
+        "rate": 1.0,
+        "cases": 72,
+        "runs": 72,
+        "successes": 72,
+        "wilson95": [
+          0.9493470601886036,
+          1.0
+        ]
+      },
+      "feasible": {
+        "rate": 1.0,
+        "cases": 72,
+        "runs": 72,
+        "successes": 72,
+        "wilson95": [
+          0.9493470601886036,
+          1.0
+        ]
+      }
+    },
+    {
+      "policy": "qaoa_valid_dw",
+      "p": "2",
+      "optimal": {
+        "rate": 0.8444444444444444,
+        "cases": 72,
+        "runs": 360,
+        "successes": 304,
+        "wilson95": [
+          0.8033889066479166,
+          0.8782263896788366
+        ]
+      },
+      "feasible": {
+        "rate": 0.8694444444444445,
+        "cases": 72,
+        "runs": 360,
+        "successes": 313,
+        "wilson95": [
+          0.830705303176834,
+          0.9003820711091192
+        ]
+      }
+    },
+    {
+      "policy": "qaoa_standard_x",
+      "p": "2",
+      "optimal": {
+        "rate": 0.6861111111111112,
+        "cases": 72,
+        "runs": 360,
+        "successes": 247,
+        "wilson95": [
+          0.636420233925523,
+          0.7318719019929646
+        ]
+      },
+      "feasible": {
+        "rate": 0.7055555555555555,
+        "cases": 72,
+        "runs": 360,
+        "successes": 254,
+        "wilson95": [
+          0.6565003088948886,
+          0.7502701098807545
+        ]
+      }
+    },
+    {
+      "policy": "qaoa_valid_dw",
+      "p": "1",
+      "optimal": {
+        "rate": 0.8194444444444444,
+        "cases": 72,
+        "runs": 360,
+        "successes": 295,
+        "wilson95": [
+          0.7764035775254019,
+          0.8557396408421514
+        ]
+      },
+      "feasible": {
+        "rate": 0.8361111111111111,
+        "cases": 72,
+        "runs": 360,
+        "successes": 301,
+        "wilson95": [
+          0.7943600764701135,
+          0.8707645272035731
+        ]
+      }
+    }
+  ],
+  "qaoa_metrics": [
+    {
+      "policy": "qaoa_valid_dw",
+      "p": "1",
+      "level": "L0",
+      "cases": 24,
+      "median_amplification_vs_uniform": 4.2371027986657825,
+      "median_amplification_vs_uniform_feasible": 1.0,
+      "mean_p_feasible": 0.1454681189617874,
+      "mean_p_opt": 0.06510755935258072
+    },
+    {
+      "policy": "qaoa_valid_dw",
+      "p": "1",
+      "level": "L1",
+      "cases": 24,
+      "median_amplification_vs_uniform": 5.859425375811952,
+      "median_amplification_vs_uniform_feasible": 1.0,
+      "mean_p_feasible": 0.20170556429031658,
+      "mean_p_opt": 0.0625998155470259
+    },
+    {
+      "policy": "qaoa_valid_dw",
+      "p": "1",
+      "level": "L2",
+      "cases": 24,
+      "median_amplification_vs_uniform": 10.320655135619152,
+      "median_amplification_vs_uniform_feasible": 1.0,
+      "mean_p_feasible": 0.23514404362405728,
+      "mean_p_opt": 0.06608742559950363
+    },
+    {
+      "policy": "qaoa_valid_dw",
+      "p": "2",
+      "level": "L0",
+      "cases": 24,
+      "median_amplification_vs_uniform": 4.217026974665471,
+      "median_amplification_vs_uniform_feasible": 1.0,
+      "mean_p_feasible": 0.13588098846802651,
+      "mean_p_opt": 0.061107106217787616
+    },
+    {
+      "policy": "qaoa_valid_dw",
+      "p": "2",
+      "level": "L1",
+      "cases": 24,
+      "median_amplification_vs_uniform": 6.164481616352509,
+      "median_amplification_vs_uniform_feasible": 1.0,
+      "mean_p_feasible": 0.17840081542960817,
+      "mean_p_opt": 0.05891218223943276
+    },
+    {
+      "policy": "qaoa_valid_dw",
+      "p": "2",
+      "level": "L2",
+      "cases": 24,
+      "median_amplification_vs_uniform": 10.4460643848468,
+      "median_amplification_vs_uniform_feasible": 1.0,
+      "mean_p_feasible": 0.22308589273453736,
+      "mean_p_opt": 0.05902787946569813
+    },
+    {
+      "policy": "qaoa_valid_dw",
+      "p": "3",
+      "level": "L0",
+      "cases": 4,
+      "median_amplification_vs_uniform": 6.371026956122496,
+      "median_amplification_vs_uniform_feasible": 1.0,
+      "mean_p_feasible": 0.0478044421775583,
+      "mean_p_opt": 0.0478044421775583
+    },
+    {
+      "policy": "qaoa_valid_dw",
+      "p": "3",
+      "level": "L1",
+      "cases": 4,
+      "median_amplification_vs_uniform": 5.579600762481784,
+      "median_amplification_vs_uniform_feasible": 1.0,
+      "mean_p_feasible": 0.03540506889732927,
+      "mean_p_opt": 0.03540506889732927
+    },
+    {
+      "policy": "qaoa_valid_dw",
+      "p": "3",
+      "level": "L2",
+      "cases": 4,
+      "median_amplification_vs_uniform": 8.204494265227645,
+      "median_amplification_vs_uniform_feasible": 1.0,
+      "mean_p_feasible": 0.05310130257249227,
+      "mean_p_opt": 0.05310130257249227
+    },
+    {
+      "policy": "qaoa_standard_x",
+      "p": "1",
+      "level": "L0",
+      "cases": 4,
+      "median_amplification_vs_uniform": 1.1577689336701222,
+      "median_amplification_vs_uniform_feasible": 1.0,
+      "mean_p_feasible": 0.01385744767054,
+      "mean_p_opt": 0.01385744767054
+    },
+    {
+      "policy": "qaoa_standard_x",
+      "p": "1",
+      "level": "L1",
+      "cases": 4,
+      "median_amplification_vs_uniform": 1.82355197702653,
+      "median_amplification_vs_uniform_feasible": 1.0,
+      "mean_p_feasible": 0.00911772371662185,
+      "mean_p_opt": 0.00911772371662185
+    },
+    {
+      "policy": "qaoa_standard_x",
+      "p": "1",
+      "level": "L2",
+      "cases": 4,
+      "median_amplification_vs_uniform": 3.519183666881267,
+      "median_amplification_vs_uniform_feasible": 1.0,
+      "mean_p_feasible": 0.023664122416446425,
+      "mean_p_opt": 0.023664122416446425
+    },
+    {
+      "policy": "qaoa_standard_x",
+      "p": "2",
+      "level": "L0",
+      "cases": 24,
+      "median_amplification_vs_uniform": 1.3366006923679485,
+      "median_amplification_vs_uniform_feasible": 1.0,
+      "mean_p_feasible": 0.055847510602866884,
+      "mean_p_opt": 0.029309431037250682
+    },
+    {
+      "policy": "qaoa_standard_x",
+      "p": "2",
+      "level": "L1",
+      "cases": 24,
+      "median_amplification_vs_uniform": 2.0309926702973993,
+      "median_amplification_vs_uniform_feasible": 1.0,
+      "mean_p_feasible": 0.0749205160525235,
+      "mean_p_opt": 0.022146837572300144
+    },
+    {
+      "policy": "qaoa_standard_x",
+      "p": "2",
+      "level": "L2",
+      "cases": 24,
+      "median_amplification_vs_uniform": 3.193863789585288,
+      "median_amplification_vs_uniform_feasible": 1.0,
+      "mean_p_feasible": 0.08143502280520983,
+      "mean_p_opt": 0.024305838732403804
+    },
+    {
+      "policy": "qaoa_standard_x",
+      "p": "3",
+      "level": "L0",
+      "cases": 4,
+      "median_amplification_vs_uniform": 2.007098071736816,
+      "median_amplification_vs_uniform_feasible": 1.0,
+      "mean_p_feasible": 0.023517040899130027,
+      "mean_p_opt": 0.023517040899130027
+    },
+    {
+      "policy": "qaoa_standard_x",
+      "p": "3",
+      "level": "L1",
+      "cases": 4,
+      "median_amplification_vs_uniform": 2.0491658469295007,
+      "median_amplification_vs_uniform_feasible": 1.0,
+      "mean_p_feasible": 0.0149437409273911,
+      "mean_p_opt": 0.0149437409273911
+    },
+    {
+      "policy": "qaoa_standard_x",
+      "p": "3",
+      "level": "L2",
+      "cases": 4,
+      "median_amplification_vs_uniform": 5.494844685141431,
+      "median_amplification_vs_uniform_feasible": 1.0,
+      "mean_p_feasible": 0.03351166016060155,
+      "mean_p_opt": 0.03351166016060155
+    }
+  ],
+  "depth_candidates": {
+    "cases": 12,
+    "rates": [
+      {
+        "policy": "qaoa_valid_dw",
+        "p": "1",
+        "optimal": {
+          "rate": 0.8166666666666665,
+          "cases": 12,
+          "runs": 60,
+          "successes": 49,
+          "wilson95": [
+            0.7008000677353371,
+            0.8944231096286387
+          ]
+        },
+        "mean_p_opt": 0.04861732144251655
+      },
+      {
+        "policy": "qaoa_valid_dw",
+        "p": "2",
+        "optimal": {
+          "rate": 0.8833333333333334,
+          "cases": 12,
+          "runs": 60,
+          "successes": 53,
+          "wilson95": [
+            0.7782097940014187,
+            0.9423235259654995
+          ]
+        },
+        "mean_p_opt": 0.03815763633411746
+      },
+      {
+        "policy": "qaoa_valid_dw",
+        "p": "3",
+        "optimal": {
+          "rate": 0.9666666666666667,
+          "cases": 12,
+          "runs": 60,
+          "successes": 58,
+          "wilson95": [
+            0.8863601247107462,
+            0.9908108735098498
+          ]
+        },
+        "mean_p_opt": 0.04543693788245995
+      },
+      {
+        "policy": "qaoa_standard_x",
+        "p": "1",
+        "optimal": {
+          "rate": 0.65,
+          "cases": 12,
+          "runs": 60,
+          "successes": 39,
+          "wilson95": [
+            0.5236238380947751,
+            0.7583239827618451
+          ]
+        },
+        "mean_p_opt": 0.015546431267869426
+      },
+      {
+        "policy": "qaoa_standard_x",
+        "p": "2",
+        "optimal": {
+          "rate": 0.6166666666666667,
+          "cases": 12,
+          "runs": 60,
+          "successes": 37,
+          "wilson95": [
+            0.4901736454040315,
+            0.7291191041511176
+          ]
+        },
+        "mean_p_opt": 0.01882221709457884
+      },
+      {
+        "policy": "qaoa_standard_x",
+        "p": "3",
+        "optimal": {
+          "rate": 0.5166666666666667,
+          "cases": 12,
+          "runs": 60,
+          "successes": 31,
+          "wilson95": [
+            0.39307594850843575,
+            0.6382515871422999
+          ]
+        },
+        "mean_p_opt": 0.02399081399570756
+      }
+    ]
+  },
+  "rl_training": [
+    {
+      "agent": "dqn",
+      "seed": 70,
+      "train_seconds": 752.9402781999961,
+      "peak_rss_mb": 659.03515625,
+      "steps": 300000
+    },
+    {
+      "agent": "dqn",
+      "seed": 71,
+      "train_seconds": 755.1784166000034,
+      "peak_rss_mb": 657.50390625,
+      "steps": 300000
+    },
+    {
+      "agent": "dqn",
+      "seed": 72,
+      "train_seconds": 759.5820978999946,
+      "peak_rss_mb": 659.35546875,
+      "steps": 300000
+    },
+    {
+      "agent": "linear_q",
+      "seed": 70,
+      "train_seconds": 622.4969852000031,
+      "peak_rss_mb": 539.54296875,
+      "steps": 300000
+    },
+    {
+      "agent": "linear_q",
+      "seed": 71,
+      "train_seconds": 619.4919680999956,
+      "peak_rss_mb": 539.54296875,
+      "steps": 300000
+    },
+    {
+      "agent": "linear_q",
+      "seed": 72,
+      "train_seconds": 623.9923219999946,
+      "peak_rss_mb": 538.484375,
+      "steps": 300000
+    },
+    {
+      "agent": "ppo",
+      "seed": 70,
+      "train_seconds": 222.82922239999607,
+      "peak_rss_mb": 598.765625,
+      "steps": 300000
+    },
+    {
+      "agent": "ppo",
+      "seed": 71,
+      "train_seconds": 222.697160599997,
+      "peak_rss_mb": 570.61328125,
+      "steps": 300000
+    },
+    {
+      "agent": "ppo",
+      "seed": 72,
+      "train_seconds": 222.9436127999943,
+      "peak_rss_mb": 558.83203125,
+      "steps": 300000
+    }
+  ],
+  "l0_rl_sanity": [
+    {
+      "level": "L0",
+      "trap": "all",
+      "policy": "linear_q",
+      "p": "",
+      "optimal": {
+        "rate": 0.4444444444444444,
+        "cases": 24,
+        "runs": 72,
+        "successes": 32,
+        "wilson95": [
+          0.33538885104705246,
+          0.5591281422653248
+        ]
+      },
+      "feasible": {
+        "rate": 0.6388888888888888,
+        "cases": 24,
+        "runs": 72,
+        "successes": 46,
+        "wilson95": [
+          0.5235226614759323,
+          0.740184855243124
+        ]
+      }
+    },
+    {
+      "level": "L0",
+      "trap": "all",
+      "policy": "dqn",
+      "p": "",
+      "optimal": {
+        "rate": 0.5833333333333333,
+        "cases": 24,
+        "runs": 72,
+        "successes": 42,
+        "wilson95": [
+          0.4680748922563983,
+          0.6901496177750356
+        ]
+      },
+      "feasible": {
+        "rate": 0.6805555555555557,
+        "cases": 24,
+        "runs": 72,
+        "successes": 49,
+        "wilson95": [
+          0.5660743422203383,
+          0.7767454295144354
+        ]
+      }
+    },
+    {
+      "level": "L0",
+      "trap": "all",
+      "policy": "ppo",
+      "p": "",
+      "optimal": {
+        "rate": 0.5555555555555555,
+        "cases": 24,
+        "runs": 72,
+        "successes": 40,
+        "wilson95": [
+          0.44087185773467513,
+          0.6646111489529475
+        ]
+      },
+      "feasible": {
+        "rate": 0.6805555555555557,
+        "cases": 24,
+        "runs": 72,
+        "successes": 49,
+        "wilson95": [
+          0.5660743422203383,
+          0.7767454295144354
+        ]
+      }
+    }
+  ],
+  "n34": {
+    "answer": {
+      "answer": "laptop limit: largest 8 x 3 runnable with encoding Q-DW-UP under 4 GiB / 27 qubits",
+      "level": "L2",
+      "qubits": 19,
+      "measurement_stop": "BLOCKED_QUBITS",
+      "source": "E:\\nt409-task-placement\\data\\benchmarks\\nt409_hard_v1\\dataset.json"
+    },
+    "measurements": [
+      {
+        "level": "L0",
+        "encoding": "Q-std",
+        "n_qubits": "42",
+        "kind": "count_only",
+        "p": "",
+        "sec_per_eval": "",
+        "peak_rss_mb": "",
+        "theory_bytes": "70368744177664",
+        "status": "COUNT_ONLY"
+      },
+      {
+        "level": "L0",
+        "encoding": "Q-DW",
+        "n_qubits": "37",
+        "kind": "count_only",
+        "p": "",
+        "sec_per_eval": "",
+        "peak_rss_mb": "",
+        "theory_bytes": "2199023255552",
+        "status": "COUNT_ONLY"
+      },
+      {
+        "level": "L0",
+        "encoding": "Q-DW-UP",
+        "n_qubits": "13",
+        "kind": "count_only",
+        "p": "",
+        "sec_per_eval": "",
+        "peak_rss_mb": "",
+        "theory_bytes": "131072",
+        "status": "COUNT_ONLY"
+      },
+      {
+        "level": "L1",
+        "encoding": "Q-std",
+        "n_qubits": "45",
+        "kind": "count_only",
+        "p": "",
+        "sec_per_eval": "",
+        "peak_rss_mb": "",
+        "theory_bytes": "562949953421312",
+        "status": "COUNT_ONLY"
+      },
+      {
+        "level": "L1",
+        "encoding": "Q-DW",
+        "n_qubits": "39",
+        "kind": "count_only",
+        "p": "",
+        "sec_per_eval": "",
+        "peak_rss_mb": "",
+        "theory_bytes": "8796093022208",
+        "status": "COUNT_ONLY"
+      },
+      {
+        "level": "L1",
+        "encoding": "Q-DW-UP",
+        "n_qubits": "15",
+        "kind": "count_only",
+        "p": "",
+        "sec_per_eval": "",
+        "peak_rss_mb": "",
+        "theory_bytes": "524288",
+        "status": "COUNT_ONLY"
+      },
+      {
+        "level": "L2",
+        "encoding": "Q-std",
+        "n_qubits": "51",
+        "kind": "count_only",
+        "p": "",
+        "sec_per_eval": "",
+        "peak_rss_mb": "",
+        "theory_bytes": "36028797018963968",
+        "status": "COUNT_ONLY"
+      },
+      {
+        "level": "L2",
+        "encoding": "Q-DW",
+        "n_qubits": "43",
+        "kind": "count_only",
+        "p": "",
+        "sec_per_eval": "",
+        "peak_rss_mb": "",
+        "theory_bytes": "140737488355328",
+        "status": "COUNT_ONLY"
+      },
+      {
+        "level": "L2",
+        "encoding": "Q-DW-UP",
+        "n_qubits": "19",
+        "kind": "count_only",
+        "p": "",
+        "sec_per_eval": "",
+        "peak_rss_mb": "",
+        "theory_bytes": "8388608",
+        "status": "COUNT_ONLY"
+      },
+      {
+        "level": "L3",
+        "encoding": "Q-std",
+        "n_qubits": "68",
+        "kind": "count_only",
+        "p": "",
+        "sec_per_eval": "",
+        "peak_rss_mb": "",
+        "theory_bytes": "4722366482869645213696",
+        "status": "COUNT_ONLY"
+      },
+      {
+        "level": "L3",
+        "encoding": "Q-DW",
+        "n_qubits": "60",
+        "kind": "count_only",
+        "p": "",
+        "sec_per_eval": "",
+        "peak_rss_mb": "",
+        "theory_bytes": "18446744073709551616",
+        "status": "COUNT_ONLY"
+      },
+      {
+        "level": "L3",
+        "encoding": "Q-DW-UP",
+        "n_qubits": "28",
+        "kind": "count_only",
+        "p": "",
+        "sec_per_eval": "",
+        "peak_rss_mb": "",
+        "theory_bytes": "4294967296",
+        "status": "COUNT_ONLY"
+      },
+      {
+        "level": "L4",
+        "encoding": "Q-std",
+        "n_qubits": "76",
+        "kind": "count_only",
+        "p": "",
+        "sec_per_eval": "",
+        "peak_rss_mb": "",
+        "theory_bytes": "1208925819614629174706176",
+        "status": "COUNT_ONLY"
+      },
+      {
+        "level": "L4",
+        "encoding": "Q-DW",
+        "n_qubits": "66",
+        "kind": "count_only",
+        "p": "",
+        "sec_per_eval": "",
+        "peak_rss_mb": "",
+        "theory_bytes": "1180591620717411303424",
+        "status": "COUNT_ONLY"
+      },
+      {
+        "level": "L4",
+        "encoding": "Q-DW-UP",
+        "n_qubits": "34",
+        "kind": "count_only",
+        "p": "",
+        "sec_per_eval": "",
+        "peak_rss_mb": "",
+        "theory_bytes": "274877906944",
+        "status": "COUNT_ONLY"
+      },
+      {
+        "level": "L0",
+        "encoding": "Q-DW-UP",
+        "n_qubits": "13",
+        "kind": "measured",
+        "p": "1",
+        "sec_per_eval": "0.008914899997762404",
+        "peak_rss_mb": "202.640625",
+        "theory_bytes": "131072",
+        "status": "OK"
+      },
+      {
+        "level": "L0",
+        "encoding": "Q-DW-UP",
+        "n_qubits": "13",
+        "kind": "measured",
+        "p": "2",
+        "sec_per_eval": "0.015383899997686967",
+        "peak_rss_mb": "205.12890625",
+        "theory_bytes": "131072",
+        "status": "OK"
+      },
+      {
+        "level": "L1",
+        "encoding": "Q-DW-UP",
+        "n_qubits": "15",
+        "kind": "measured",
+        "p": "1",
+        "sec_per_eval": "0.011803799996414455",
+        "peak_rss_mb": "207.35546875",
+        "theory_bytes": "524288",
+        "status": "OK"
+      },
+      {
+        "level": "L1",
+        "encoding": "Q-DW-UP",
+        "n_qubits": "15",
+        "kind": "measured",
+        "p": "2",
+        "sec_per_eval": "0.01879940000071656",
+        "peak_rss_mb": "208.48046875",
+        "theory_bytes": "524288",
+        "status": "OK"
+      },
+      {
+        "level": "L2",
+        "encoding": "Q-DW-UP",
+        "n_qubits": "19",
+        "kind": "measured",
+        "p": "1",
+        "sec_per_eval": "0.1248422999997274",
+        "peak_rss_mb": "219.70703125",
+        "theory_bytes": "8388608",
+        "status": "OK"
+      },
+      {
+        "level": "L2",
+        "encoding": "Q-DW-UP",
+        "n_qubits": "19",
+        "kind": "measured",
+        "p": "2",
+        "sec_per_eval": "0.15064239999992424",
+        "peak_rss_mb": "220.5234375",
+        "theory_bytes": "8388608",
+        "status": "OK"
+      },
+      {
+        "level": "",
+        "encoding": "Q-DW-UP",
+        "n_qubits": "20",
+        "kind": "synthetic",
+        "p": "1",
+        "sec_per_eval": "0.6561903000001621",
+        "peak_rss_mb": "224.26171875",
+        "theory_bytes": "16777216",
+        "status": "OK"
+      },
+      {
+        "level": "",
+        "encoding": "Q-DW-UP",
+        "n_qubits": "20",
+        "kind": "synthetic",
+        "p": "2",
+        "sec_per_eval": "0.7051781999980449",
+        "peak_rss_mb": "225.0703125",
+        "theory_bytes": "16777216",
+        "status": "OK"
+      },
+      {
+        "level": "",
+        "encoding": "Q-DW-UP",
+        "n_qubits": "22",
+        "kind": "synthetic",
+        "p": "1",
+        "sec_per_eval": "0.6861045000005106",
+        "peak_rss_mb": "273.15625",
+        "theory_bytes": "67108864",
+        "status": "OK"
+      },
+      {
+        "level": "",
+        "encoding": "Q-DW-UP",
+        "n_qubits": "22",
+        "kind": "synthetic",
+        "p": "2",
+        "sec_per_eval": "1.1090468000002147",
+        "peak_rss_mb": "273.1171875",
+        "theory_bytes": "67108864",
+        "status": "OK"
+      },
+      {
+        "level": "",
+        "encoding": "Q-DW-UP",
+        "n_qubits": "24",
+        "kind": "synthetic",
+        "p": "1",
+        "sec_per_eval": "10.21869119999974",
+        "peak_rss_mb": "465.65625",
+        "theory_bytes": "268435456",
+        "status": "OK"
+      },
+      {
+        "level": "",
+        "encoding": "Q-DW-UP",
+        "n_qubits": "24",
+        "kind": "synthetic",
+        "p": "2",
+        "sec_per_eval": "12.392141899999842",
+        "peak_rss_mb": "466.4296875",
+        "theory_bytes": "268435456",
+        "status": "OK"
+      },
+      {
+        "level": "",
+        "encoding": "Q-DW-UP",
+        "n_qubits": "26",
+        "kind": "synthetic",
+        "p": "1",
+        "sec_per_eval": "43.07091070000024",
+        "peak_rss_mb": "1234.44921875",
+        "theory_bytes": "1073741824",
+        "status": "OK"
+      },
+      {
+        "level": "",
+        "encoding": "Q-DW-UP",
+        "n_qubits": "26",
+        "kind": "synthetic",
+        "p": "2",
+        "sec_per_eval": "53.81933389999904",
+        "peak_rss_mb": "1235.37109375",
+        "theory_bytes": "1073741824",
+        "status": "OK"
+      },
+      {
+        "level": "L3",
+        "encoding": "Q-DW-UP",
+        "n_qubits": "28",
+        "kind": "measured",
+        "p": "1",
+        "sec_per_eval": "",
+        "peak_rss_mb": "",
+        "theory_bytes": "4294967296",
+        "status": "BLOCKED_QUBITS"
+      },
+      {
+        "level": "L3",
+        "encoding": "Q-DW-UP",
+        "n_qubits": "28",
+        "kind": "measured",
+        "p": "2",
+        "sec_per_eval": "",
+        "peak_rss_mb": "",
+        "theory_bytes": "4294967296",
+        "status": "BLOCKED_QUBITS"
+      }
+    ]
+  },
+  "uniform_feasible_all_one": false,
+  "uniform_feasible_distribution": {
+    "equal_one": 930,
+    "runs": 1260,
+    "min": 0.4275667317018684,
+    "median": 1.0,
+    "max": 2.5049945768704185
+  },
+  "n30_l0_heldout_optimal": {
+    "linear_q": 0.775,
+    "dqn": 0.768,
+    "ppo": 0.72,
+    "FirstFit": 0.562,
+    "BFD": 0.5,
+    "note": "N30 B6 held-out 5Ã—3, 80 cases; distinct from N33b L0"
+  },
+  "protocol": {
+    "qaoa_matrix_runs": 1260,
+    "qaoa_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "qaoa_shots": 1024,
+    "qaoa_maxiter": 200,
+    "qaoa_blocked_levels": [
+      "L3",
+      "L4"
+    ],
+    "rl_train_count": 600,
+    "rl_train_seed_range": [
+      3000000,
+      4000000
+    ],
+    "rl_train_steps": 300000,
+    "rl_seeds": [
+      70,
+      71,
+      72
+    ]
+  },
+  "frozen_source_audit": {
+    "unchanged": 44,
+    "added_after_freeze": "experiments/hard/tractability.py"
+  }
+}

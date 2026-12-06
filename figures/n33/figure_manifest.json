@@ -1,0 +1,51 @@
+{
+  "script": "experiments/hard_report.py",
+  "input_sha256": {
+    "data/reference_results/phase7_hard/n33_qaoa/results.csv": "e89903727dcb1a110b6ea5fc6efd6082336acf9970fee2a4c52f11ec08f339fa",
+    "data/reference_results/phase7_hard/n33b_rl/results.csv": "c84e23683ade78236321cf8c16dc087ba7006f68748037b776dd6970770a1912",
+    "data/reference_results/phase7_hard/n33_qaoa/manifest.json": "92c6325ecbdd831cf553385da09e1c94f3e56cefcc74b8b709190a018a885c7d",
+    "data/reference_results/phase7_hard/n33_qaoa/protocol.json": "8984af2b90fb31f947bf488125521fce3a71494f4633ad2d3105522324ef8a91",
+    "data/reference_results/phase7_hard/n33_qaoa/summary.json": "956986c9505d5c4f517846dbcf2b3e2d890ff282bed4c4fc71c287700d73cce3",
+    "data/reference_results/phase7_hard/n33b_rl/protocol.json": "7c685cc9dc27cd540c1c8f83ebe9f46cb38e2a2b62b939b9b7c6079db344f1e6",
+    "data/reference_results/phase7_hard/n34_tractability/run_20261205T200919755287Z/summary.json": "7dbf571f830d777f9da29601b9fb37e39de15ef4a978061dec853346b3d76157",
+    "data/reference_results/phase7_hard/n34_tractability/run_20261205T200919755287Z/results.csv": "2b6b901dfaa7afad8b0fd4ead3ff6b85a123f55832f4489c05ba04b97661bc8c",
+    "data/benchmarks/nt409_hard_v1/labels.json": "27ed651ef64efbf3851958ed1df051f870804d671563f665c485329c32431709",
+    "data/reference_results/phase7_hard/n33b_rl/dqn_s70.json": "6f4269ad90262da7de92b0c6fbc4c3f91db8ffc29e297b63ae6076b8525ccacb",
+    "data/reference_results/phase7_hard/n33b_rl/dqn_s71.json": "237fb417fac4630601ea7f130be768706645ed6acaf2d678988b081e34403036",
+    "data/reference_results/phase7_hard/n33b_rl/dqn_s72.json": "792d1e2da6b8cbd72ae5dfda4914270ab2602802c05ead36e19dbcf6b6cf795b",
+    "data/reference_results/phase7_hard/n33b_rl/linear_q_s70.json": "a5050fc03351315d62536c5aeffefd25c40d443b87c7effe43907a81b10aad30",
+    "data/reference_results/phase7_hard/n33b_rl/linear_q_s71.json": "8c47eb0cd5cddf29b27a52b7c49c1924e59ef05646296268ff9393e6d95740e9",
+    "data/reference_results/phase7_hard/n33b_rl/linear_q_s72.json": "595d9ea2a4dc7cdb4d89436b223b0cf7e487b1062cf0d9c7bc8a95f50072c592",
+    "data/reference_results/phase7_hard/n33b_rl/ppo_s70.json": "4cffae46fd7067e3320a9e3464b436fb0b1cf0275514e4a1a13e688b76d8ae59",
+    "data/reference_results/phase7_hard/n33b_rl/ppo_s71.json": "c3decc6285ecbdc15b8deaf6cb2f527fd20ff1a1b49e626ec8c5f97dd107d1ed",
+    "data/reference_results/phase7_hard/n33b_rl/ppo_s72.json": "5eaf4fcb04d7f174a3392c6ad01e43fe42a2728b4e719e24301435f0f185ff9d",
+    "N30_VALIDATION.md": "57148220346abe6f2e068db1ef8be873d0f3faa0992ff84a4d591472c8f76ea0"
+  },
+  "n_cases": 120,
+  "n_seeds": {
+    "qaoa": 5,
+    "rl": 3,
+    "random_samples_per_case": 100
+  },
+  "n_failed": 0,
+  "n_blocked": 1440,
+  "files_sha256": {
+    "optimal_rate.png": "ddb93f01dd1a0f2fd28a0b9025919808565a30a42205f68587074df70e225a6b",
+    "optimal_rate.svg": "2569ba6037aa20b709ea266e6575df9f98f07a45abf63566a077a04605318ee7",
+    "win_tie_loss.png": "348271263397bea5838aab9097bd625702981d72f9eb6b1c6c8dfb0e304636f1",
+    "win_tie_loss.svg": "26cedcf5b2d7455a2aef7d0d58aa2ea527a8d90b2f5f3764a8c96e2dc51c49c0",
+    "gap_ecdf.png": "e8c926e498f92ab4b1556f7bc72add5a97b1193322a3cdcf6b89f7fd9ed5c79d",
+    "gap_ecdf.svg": "8865c34d2a66d8b66fb83550ddda58308c4f3e1a3e8d837949759e40cce16c46",
+    "feasibility.png": "9a724feacd5741e7c732fa59df89c22bd90b08188dfbb3f516689874a8cf32dc",
+    "feasibility.svg": "41e931acbcf3bee252a6d705e14d033d694f76194d8240d377152fdf01d68463",
+    "amplification.png": "4812679263a3e5c8b596c8bf50bbb610aa22b6af880143e376012270645f03be",
+    "amplification.svg": "644dd6113b5f3adcf4ea2d8228bb6dceab43279ff11d6ea4c2f0f926a4be593c",
+    "depth.png": "64c5503ca8e000b7e5899f936ed5f557b7c7f413b239e85d1d17827c21db512d",
+    "depth.svg": "15ffc35e772a5b338449ae8a0561368bfc008602a7ca86aebb0c3f382621c756",
+    "pareto.png": "6d00389968ab468877bc9f45b9e5d6d7726a1d0021c4d0f7eb3ab288c7f6730c",
+    "pareto.svg": "75cff5843833b1781c9a8039da09d1d3e58a0adcf71169c8c03d54a521fb7bca",
+    "difficulty_heatmap.png": "c107b7a78e753d1a36b4a3d14187103500a705b996f553e16f571377feceeee5",
+    "difficulty_heatmap.svg": "6738a047d57c10d52d374eec98cf69d7eb4c9ab21f0a854d4b0228bf73c7856b"
+  },
+  "n_infeasible": 4556
+}
