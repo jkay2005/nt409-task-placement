@@ -21,7 +21,7 @@ File này là sổ tiến độ bền. Cập nhật sau mỗi bước. Phiên m�
 | N33-build | xong | e88daaa | pilot: tổng ETA 5 tầng ≈ 3.4h |
 | N33 | ĐANG CHẠY (chain, 22:21) | - | QAOA p=1,2(,3), 5 seed, L0-L2 |
 | N33b | chờ trong chain (sau N33) | - | RL rl_hard, L0-L4 |
-| N34 | Codex build (task n34-build); chain tự chạy nếu tractability.py đã commit | - | tractability |
+| N34 | code xong, chain tự chạy cuối | 1124721 | tractability |
 
 ## Prompt Codex
 Lưu ở `tasks/codex_prompt_<bước>.md`.
