@@ -22,3 +22,5 @@ venv/
 Thumbs.db
 Desktop.ini
 .DS_Store
+# N36 domain-state caches (deterministic, regenerable; hashes kept in manifests)
+**/domain_cache/

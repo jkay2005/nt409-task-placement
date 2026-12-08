@@ -1,0 +1,185 @@
+{
+  "counts": {
+    "test": {
+      "S21_0.9_anti": {
+        "accepted": 6,
+        "draws": 10,
+        "rejection_reasons": {
+          "diversity": 4
+        }
+      },
+      "S21_0.9_pos": {
+        "accepted": 6,
+        "draws": 11,
+        "rejection_reasons": {
+          "infeasible": 1,
+          "diversity": 4
+        }
+      },
+      "S21_0.95_anti": {
+        "accepted": 6,
+        "draws": 10,
+        "rejection_reasons": {
+          "infeasible": 1,
+          "diversity": 3
+        }
+      },
+      "S21_0.95_pos": {
+        "accepted": 6,
+        "draws": 16,
+        "rejection_reasons": {
+          "diversity": 8,
+          "infeasible": 2
+        }
+      },
+      "S23_0.9_anti": {
+        "accepted": 6,
+        "draws": 44,
+        "rejection_reasons": {
+          "diversity": 38
+        }
+      },
+      "S23_0.9_pos": {
+        "accepted": 6,
+        "draws": 51,
+        "rejection_reasons": {
+          "diversity": 45
+        }
+      },
+      "S23_0.95_anti": {
+        "accepted": 6,
+        "draws": 24,
+        "rejection_reasons": {
+          "diversity": 17,
+          "infeasible": 1
+        }
+      },
+      "S23_0.95_pos": {
+        "accepted": 6,
+        "draws": 35,
+        "rejection_reasons": {
+          "diversity": 29
+        }
+      },
+      "S25_0.9_anti": {
+        "accepted": 6,
+        "draws": 33,
+        "rejection_reasons": {
+          "infeasible": 24,
+          "diversity": 3
+        }
+      },
+      "S25_0.9_pos": {
+        "accepted": 6,
+        "draws": 11,
+        "rejection_reasons": {
+          "infeasible": 1,
+          "diversity": 4
+        }
+      },
+      "S25_0.95_anti": {
+        "accepted": 6,
+        "draws": 2662,
+        "rejection_reasons": {
+          "infeasible": 2380,
+          "diversity": 276
+        }
+      },
+      "S25_0.95_pos": {
+        "accepted": 6,
+        "draws": 21,
+        "rejection_reasons": {
+          "infeasible": 13,
+          "diversity": 2
+        }
+      },
+      "L3_0.9_anti": {
+        "accepted": 6,
+        "draws": 8,
+        "rejection_reasons": {
+          "infeasible": 1,
+          "diversity": 1
+        }
+      },
+      "L3_0.9_pos": {
+        "accepted": 6,
+        "draws": 8,
+        "rejection_reasons": {
+          "infeasible": 1,
+          "diversity": 1
+        }
+      },
+      "L3_0.95_anti": {
+        "accepted": 6,
+        "draws": 17,
+        "rejection_reasons": {
+          "infeasible": 10,
+          "diversity": 1
+        }
+      },
+      "L3_0.95_pos": {
+        "accepted": 6,
+        "draws": 15,
+        "rejection_reasons": {
+          "infeasible": 9
+        }
+      }
+    },
+    "source": {
+      "M3_0.6_anti": {
+        "accepted": 2,
+        "draws": 2,
+        "rejection_reasons": {}
+      },
+      "M3_0.6_pos": {
+        "accepted": 2,
+        "draws": 2,
+        "rejection_reasons": {}
+      },
+      "M3_0.75_anti": {
+        "accepted": 2,
+        "draws": 2,
+        "rejection_reasons": {}
+      },
+      "M3_0.75_pos": {
+        "accepted": 2,
+        "draws": 3,
+        "rejection_reasons": {
+          "diversity": 1
+        }
+      },
+      "M4_0.6_anti": {
+        "accepted": 2,
+        "draws": 2,
+        "rejection_reasons": {}
+      },
+      "M4_0.6_pos": {
+        "accepted": 2,
+        "draws": 2,
+        "rejection_reasons": {}
+      },
+      "M4_0.75_anti": {
+        "accepted": 2,
+        "draws": 5,
+        "rejection_reasons": {
+          "infeasible": 2,
+          "diversity": 1
+        }
+      },
+      "M4_0.75_pos": {
+        "accepted": 2,
+        "draws": 3,
+        "rejection_reasons": {
+          "diversity": 1
+        }
+      }
+    }
+  },
+  "runtime_seconds": 17.35044199999993,
+  "files_sha256": {
+    "dataset.json": "d10d3e02b56d364d3d77ca7cfdd46f23af5fa7186230029d6cec1016bdf9b700",
+    "labels.json": "b12890eb64456c64e437ff021ffe391ce8ca0c7c02c35fbfe162fd15898b6bc0",
+    "protocol.json": "3101b9224b64b62ffda368f82be6feb8c0dd4900a1e9d671870d5f26a09c2227",
+    "source.json": "5691c1f60f8a6671dd4b4692a37abe7675c2c5ef5eb04b0abb9995f748a2e787"
+  }
+}

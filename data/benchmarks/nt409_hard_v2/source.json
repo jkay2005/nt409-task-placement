@@ -1,0 +1,1010 @@
+[
+  {
+    "schema_version": 1,
+    "instance_id": "M3_0.6_anti_6000000",
+    "objective": "min_active_hosts",
+    "tasks": [
+      {
+        "id": "t0",
+        "cpu": 4,
+        "ram": 2
+      },
+      {
+        "id": "t1",
+        "cpu": 2,
+        "ram": 4
+      },
+      {
+        "id": "t2",
+        "cpu": 1,
+        "ram": 6
+      },
+      {
+        "id": "t3",
+        "cpu": 4,
+        "ram": 2
+      },
+      {
+        "id": "t4",
+        "cpu": 6,
+        "ram": 1
+      },
+      {
+        "id": "t5",
+        "cpu": 2,
+        "ram": 5
+      }
+    ],
+    "hosts": [
+      {
+        "id": "h0",
+        "cpu": 10,
+        "ram": 11
+      },
+      {
+        "id": "h1",
+        "cpu": 12,
+        "ram": 12
+      },
+      {
+        "id": "h2",
+        "cpu": 10,
+        "ram": 10
+      }
+    ],
+    "size": "M3",
+    "level": "M3",
+    "rho_target": 0.6,
+    "rho_achieved": 0.6060606060606061,
+    "correlation": "anti",
+    "seed": 6000000,
+    "qubits": 15,
+    "pearson_r": -0.9608235911808944,
+    "duplicate_pair_rate": 0.16666666666666663
+  },
+  {
+    "schema_version": 1,
+    "instance_id": "M3_0.6_anti_6000001",
+    "objective": "min_active_hosts",
+    "tasks": [
+      {
+        "id": "t0",
+        "cpu": 3,
+        "ram": 4
+      },
+      {
+        "id": "t1",
+        "cpu": 3,
+        "ram": 3
+      },
+      {
+        "id": "t2",
+        "cpu": 1,
+        "ram": 6
+      },
+      {
+        "id": "t3",
+        "cpu": 3,
+        "ram": 3
+      },
+      {
+        "id": "t4",
+        "cpu": 5,
+        "ram": 1
+      },
+      {
+        "id": "t5",
+        "cpu": 4,
+        "ram": 2
+      }
+    ],
+    "hosts": [
+      {
+        "id": "h0",
+        "cpu": 11,
+        "ram": 9
+      },
+      {
+        "id": "h1",
+        "cpu": 9,
+        "ram": 11
+      },
+      {
+        "id": "h2",
+        "cpu": 12,
+        "ram": 12
+      }
+    ],
+    "size": "M3",
+    "level": "M3",
+    "rho_target": 0.6,
+    "rho_achieved": 0.59375,
+    "correlation": "anti",
+    "seed": 6000001,
+    "qubits": 15,
+    "pearson_r": -0.9755327740999923,
+    "duplicate_pair_rate": 0.16666666666666663
+  },
+  {
+    "schema_version": 1,
+    "instance_id": "M3_0.6_pos_6010000",
+    "objective": "min_active_hosts",
+    "tasks": [
+      {
+        "id": "t0",
+        "cpu": 3,
+        "ram": 4
+      },
+      {
+        "id": "t1",
+        "cpu": 1,
+        "ram": 1
+      },
+      {
+        "id": "t2",
+        "cpu": 2,
+        "ram": 2
+      },
+      {
+        "id": "t3",
+        "cpu": 3,
+        "ram": 3
+      },
+      {
+        "id": "t4",
+        "cpu": 4,
+        "ram": 5
+      },
+      {
+        "id": "t5",
+        "cpu": 4,
+        "ram": 4
+      }
+    ],
+    "hosts": [
+      {
+        "id": "h0",
+        "cpu": 8,
+        "ram": 12
+      },
+      {
+        "id": "h1",
+        "cpu": 11,
+        "ram": 12
+      },
+      {
+        "id": "h2",
+        "cpu": 9,
+        "ram": 8
+      }
+    ],
+    "size": "M3",
+    "level": "M3",
+    "rho_target": 0.6,
+    "rho_achieved": 0.6071428571428571,
+    "correlation": "pos",
+    "seed": 6010000,
+    "qubits": 15,
+    "pearson_r": 0.949177584176923,
+    "duplicate_pair_rate": 0.0
+  },
+  {
+    "schema_version": 1,
+    "instance_id": "M3_0.6_pos_6010001",
+    "objective": "min_active_hosts",
+    "tasks": [
+      {
+        "id": "t0",
+        "cpu": 1,
+        "ram": 1
+      },
+      {
+        "id": "t1",
+        "cpu": 4,
+        "ram": 4
+      },
+      {
+        "id": "t2",
+        "cpu": 3,
+        "ram": 3
+      },
+      {
+        "id": "t3",
+        "cpu": 3,
+        "ram": 4
+      },
+      {
+        "id": "t4",
+        "cpu": 4,
+        "ram": 4
+      },
+      {
+        "id": "t5",
+        "cpu": 2,
+        "ram": 2
+      }
+    ],
+    "hosts": [
+      {
+        "id": "h0",
+        "cpu": 11,
+        "ram": 11
+      },
+      {
+        "id": "h1",
+        "cpu": 8,
+        "ram": 10
+      },
+      {
+        "id": "h2",
+        "cpu": 9,
+        "ram": 9
+      }
+    ],
+    "size": "M3",
+    "level": "M3",
+    "rho_target": 0.6,
+    "rho_achieved": 0.6071428571428571,
+    "correlation": "pos",
+    "seed": 6010001,
+    "qubits": 15,
+    "pearson_r": 0.946753116400804,
+    "duplicate_pair_rate": 0.16666666666666663
+  },
+  {
+    "schema_version": 1,
+    "instance_id": "M3_0.75_anti_6020000",
+    "objective": "min_active_hosts",
+    "tasks": [
+      {
+        "id": "t0",
+        "cpu": 4,
+        "ram": 5
+      },
+      {
+        "id": "t1",
+        "cpu": 5,
+        "ram": 3
+      },
+      {
+        "id": "t2",
+        "cpu": 1,
+        "ram": 8
+      },
+      {
+        "id": "t3",
+        "cpu": 4,
+        "ram": 4
+      },
+      {
+        "id": "t4",
+        "cpu": 5,
+        "ram": 2
+      },
+      {
+        "id": "t5",
+        "cpu": 5,
+        "ram": 2
+      }
+    ],
+    "hosts": [
+      {
+        "id": "h0",
+        "cpu": 12,
+        "ram": 12
+      },
+      {
+        "id": "h1",
+        "cpu": 11,
+        "ram": 8
+      },
+      {
+        "id": "h2",
+        "cpu": 9,
+        "ram": 12
+      }
+    ],
+    "size": "M3",
+    "level": "M3",
+    "rho_target": 0.75,
+    "rho_achieved": 0.75,
+    "correlation": "anti",
+    "seed": 6020000,
+    "qubits": 15,
+    "pearson_r": -0.9624354790229063,
+    "duplicate_pair_rate": 0.16666666666666663
+  },
+  {
+    "schema_version": 1,
+    "instance_id": "M3_0.75_anti_6020001",
+    "objective": "min_active_hosts",
+    "tasks": [
+      {
+        "id": "t0",
+        "cpu": 2,
+        "ram": 7
+      },
+      {
+        "id": "t1",
+        "cpu": 6,
+        "ram": 2
+      },
+      {
+        "id": "t2",
+        "cpu": 5,
+        "ram": 2
+      },
+      {
+        "id": "t3",
+        "cpu": 4,
+        "ram": 3
+      },
+      {
+        "id": "t4",
+        "cpu": 5,
+        "ram": 1
+      },
+      {
+        "id": "t5",
+        "cpu": 2,
+        "ram": 6
+      }
+    ],
+    "hosts": [
+      {
+        "id": "h0",
+        "cpu": 10,
+        "ram": 8
+      },
+      {
+        "id": "h1",
+        "cpu": 10,
+        "ram": 11
+      },
+      {
+        "id": "h2",
+        "cpu": 12,
+        "ram": 9
+      }
+    ],
+    "size": "M3",
+    "level": "M3",
+    "rho_target": 0.75,
+    "rho_achieved": 0.75,
+    "correlation": "anti",
+    "seed": 6020001,
+    "qubits": 15,
+    "pearson_r": -0.9349288794797335,
+    "duplicate_pair_rate": 0.0
+  },
+  {
+    "schema_version": 1,
+    "instance_id": "M3_0.75_pos_6030001",
+    "objective": "min_active_hosts",
+    "tasks": [
+      {
+        "id": "t0",
+        "cpu": 3,
+        "ram": 3
+      },
+      {
+        "id": "t1",
+        "cpu": 2,
+        "ram": 2
+      },
+      {
+        "id": "t2",
+        "cpu": 2,
+        "ram": 2
+      },
+      {
+        "id": "t3",
+        "cpu": 5,
+        "ram": 5
+      },
+      {
+        "id": "t4",
+        "cpu": 1,
+        "ram": 1
+      },
+      {
+        "id": "t5",
+        "cpu": 7,
+        "ram": 7
+      }
+    ],
+    "hosts": [
+      {
+        "id": "h0",
+        "cpu": 8,
+        "ram": 10
+      },
+      {
+        "id": "h1",
+        "cpu": 9,
+        "ram": 8
+      },
+      {
+        "id": "h2",
+        "cpu": 10,
+        "ram": 8
+      }
+    ],
+    "size": "M3",
+    "level": "M3",
+    "rho_target": 0.75,
+    "rho_achieved": 0.7692307692307693,
+    "correlation": "pos",
+    "seed": 6030001,
+    "qubits": 15,
+    "pearson_r": 1.0,
+    "duplicate_pair_rate": 0.16666666666666663
+  },
+  {
+    "schema_version": 1,
+    "instance_id": "M3_0.75_pos_6030002",
+    "objective": "min_active_hosts",
+    "tasks": [
+      {
+        "id": "t0",
+        "cpu": 5,
+        "ram": 5
+      },
+      {
+        "id": "t1",
+        "cpu": 2,
+        "ram": 2
+      },
+      {
+        "id": "t2",
+        "cpu": 5,
+        "ram": 5
+      },
+      {
+        "id": "t3",
+        "cpu": 3,
+        "ram": 3
+      },
+      {
+        "id": "t4",
+        "cpu": 6,
+        "ram": 5
+      },
+      {
+        "id": "t5",
+        "cpu": 1,
+        "ram": 1
+      }
+    ],
+    "hosts": [
+      {
+        "id": "h0",
+        "cpu": 8,
+        "ram": 9
+      },
+      {
+        "id": "h1",
+        "cpu": 10,
+        "ram": 8
+      },
+      {
+        "id": "h2",
+        "cpu": 11,
+        "ram": 11
+      }
+    ],
+    "size": "M3",
+    "level": "M3",
+    "rho_target": 0.75,
+    "rho_achieved": 0.7586206896551724,
+    "correlation": "pos",
+    "seed": 6030002,
+    "qubits": 15,
+    "pearson_r": 0.9820411876937902,
+    "duplicate_pair_rate": 0.16666666666666663
+  },
+  {
+    "schema_version": 1,
+    "instance_id": "M4_0.6_anti_6040000",
+    "objective": "min_active_hosts",
+    "tasks": [
+      {
+        "id": "t0",
+        "cpu": 5,
+        "ram": 5
+      },
+      {
+        "id": "t1",
+        "cpu": 4,
+        "ram": 7
+      },
+      {
+        "id": "t2",
+        "cpu": 5,
+        "ram": 5
+      },
+      {
+        "id": "t3",
+        "cpu": 5,
+        "ram": 6
+      },
+      {
+        "id": "t4",
+        "cpu": 6,
+        "ram": 3
+      }
+    ],
+    "hosts": [
+      {
+        "id": "h0",
+        "cpu": 12,
+        "ram": 9
+      },
+      {
+        "id": "h1",
+        "cpu": 10,
+        "ram": 12
+      },
+      {
+        "id": "h2",
+        "cpu": 10,
+        "ram": 10
+      },
+      {
+        "id": "h3",
+        "cpu": 9,
+        "ram": 12
+      }
+    ],
+    "size": "M4",
+    "level": "M4",
+    "rho_target": 0.6,
+    "rho_achieved": 0.6097560975609756,
+    "correlation": "anti",
+    "seed": 6040000,
+    "qubits": 19,
+    "pearson_r": -0.9534625892455922,
+    "duplicate_pair_rate": 0.19999999999999996
+  },
+  {
+    "schema_version": 1,
+    "instance_id": "M4_0.6_anti_6040001",
+    "objective": "min_active_hosts",
+    "tasks": [
+      {
+        "id": "t0",
+        "cpu": 6,
+        "ram": 5
+      },
+      {
+        "id": "t1",
+        "cpu": 6,
+        "ram": 5
+      },
+      {
+        "id": "t2",
+        "cpu": 8,
+        "ram": 2
+      },
+      {
+        "id": "t3",
+        "cpu": 5,
+        "ram": 5
+      },
+      {
+        "id": "t4",
+        "cpu": 3,
+        "ram": 7
+      }
+    ],
+    "hosts": [
+      {
+        "id": "h0",
+        "cpu": 12,
+        "ram": 12
+      },
+      {
+        "id": "h1",
+        "cpu": 12,
+        "ram": 9
+      },
+      {
+        "id": "h2",
+        "cpu": 12,
+        "ram": 10
+      },
+      {
+        "id": "h3",
+        "cpu": 10,
+        "ram": 9
+      }
+    ],
+    "size": "M4",
+    "level": "M4",
+    "rho_target": 0.6,
+    "rho_achieved": 0.6086956521739131,
+    "correlation": "anti",
+    "seed": 6040001,
+    "qubits": 19,
+    "pearson_r": -0.9539590550898287,
+    "duplicate_pair_rate": 0.19999999999999996
+  },
+  {
+    "schema_version": 1,
+    "instance_id": "M4_0.6_pos_6050000",
+    "objective": "min_active_hosts",
+    "tasks": [
+      {
+        "id": "t0",
+        "cpu": 7,
+        "ram": 5
+      },
+      {
+        "id": "t1",
+        "cpu": 5,
+        "ram": 5
+      },
+      {
+        "id": "t2",
+        "cpu": 5,
+        "ram": 5
+      },
+      {
+        "id": "t3",
+        "cpu": 3,
+        "ram": 3
+      },
+      {
+        "id": "t4",
+        "cpu": 6,
+        "ram": 5
+      }
+    ],
+    "hosts": [
+      {
+        "id": "h0",
+        "cpu": 11,
+        "ram": 9
+      },
+      {
+        "id": "h1",
+        "cpu": 10,
+        "ram": 9
+      },
+      {
+        "id": "h2",
+        "cpu": 11,
+        "ram": 10
+      },
+      {
+        "id": "h3",
+        "cpu": 12,
+        "ram": 10
+      }
+    ],
+    "size": "M4",
+    "level": "M4",
+    "rho_target": 0.6,
+    "rho_achieved": 0.6052631578947368,
+    "correlation": "pos",
+    "seed": 6050000,
+    "qubits": 19,
+    "pearson_r": 0.8291561975888501,
+    "duplicate_pair_rate": 0.19999999999999996
+  },
+  {
+    "schema_version": 1,
+    "instance_id": "M4_0.6_pos_6050001",
+    "objective": "min_active_hosts",
+    "tasks": [
+      {
+        "id": "t0",
+        "cpu": 6,
+        "ram": 6
+      },
+      {
+        "id": "t1",
+        "cpu": 3,
+        "ram": 3
+      },
+      {
+        "id": "t2",
+        "cpu": 5,
+        "ram": 6
+      },
+      {
+        "id": "t3",
+        "cpu": 4,
+        "ram": 5
+      },
+      {
+        "id": "t4",
+        "cpu": 5,
+        "ram": 5
+      }
+    ],
+    "hosts": [
+      {
+        "id": "h0",
+        "cpu": 9,
+        "ram": 9
+      },
+      {
+        "id": "h1",
+        "cpu": 11,
+        "ram": 8
+      },
+      {
+        "id": "h2",
+        "cpu": 9,
+        "ram": 12
+      },
+      {
+        "id": "h3",
+        "cpu": 9,
+        "ram": 12
+      }
+    ],
+    "size": "M4",
+    "level": "M4",
+    "rho_target": 0.6,
+    "rho_achieved": 0.6097560975609756,
+    "correlation": "pos",
+    "seed": 6050001,
+    "qubits": 19,
+    "pearson_r": 0.895143592549291,
+    "duplicate_pair_rate": 0.0
+  },
+  {
+    "schema_version": 1,
+    "instance_id": "M4_0.75_anti_6060000",
+    "objective": "min_active_hosts",
+    "tasks": [
+      {
+        "id": "t0",
+        "cpu": 4,
+        "ram": 8
+      },
+      {
+        "id": "t1",
+        "cpu": 6,
+        "ram": 8
+      },
+      {
+        "id": "t2",
+        "cpu": 8,
+        "ram": 2
+      },
+      {
+        "id": "t3",
+        "cpu": 8,
+        "ram": 4
+      },
+      {
+        "id": "t4",
+        "cpu": 8,
+        "ram": 6
+      }
+    ],
+    "hosts": [
+      {
+        "id": "h0",
+        "cpu": 12,
+        "ram": 11
+      },
+      {
+        "id": "h1",
+        "cpu": 12,
+        "ram": 10
+      },
+      {
+        "id": "h2",
+        "cpu": 10,
+        "ram": 9
+      },
+      {
+        "id": "h3",
+        "cpu": 12,
+        "ram": 8
+      }
+    ],
+    "size": "M4",
+    "level": "M4",
+    "rho_target": 0.75,
+    "rho_achieved": 0.7391304347826086,
+    "correlation": "anti",
+    "seed": 6060000,
+    "qubits": 19,
+    "pearson_r": -0.7717436331412897,
+    "duplicate_pair_rate": 0.0
+  },
+  {
+    "schema_version": 1,
+    "instance_id": "M4_0.75_anti_6060004",
+    "objective": "min_active_hosts",
+    "tasks": [
+      {
+        "id": "t0",
+        "cpu": 6,
+        "ram": 7
+      },
+      {
+        "id": "t1",
+        "cpu": 7,
+        "ram": 4
+      },
+      {
+        "id": "t2",
+        "cpu": 6,
+        "ram": 7
+      },
+      {
+        "id": "t3",
+        "cpu": 3,
+        "ram": 8
+      },
+      {
+        "id": "t4",
+        "cpu": 6,
+        "ram": 3
+      }
+    ],
+    "hosts": [
+      {
+        "id": "h0",
+        "cpu": 10,
+        "ram": 11
+      },
+      {
+        "id": "h1",
+        "cpu": 8,
+        "ram": 9
+      },
+      {
+        "id": "h2",
+        "cpu": 11,
+        "ram": 9
+      },
+      {
+        "id": "h3",
+        "cpu": 9,
+        "ram": 10
+      }
+    ],
+    "size": "M4",
+    "level": "M4",
+    "rho_target": 0.75,
+    "rho_achieved": 0.7435897435897436,
+    "correlation": "anti",
+    "seed": 6060004,
+    "qubits": 19,
+    "pearson_r": -0.6387140179060973,
+    "duplicate_pair_rate": 0.19999999999999996
+  },
+  {
+    "schema_version": 1,
+    "instance_id": "M4_0.75_pos_6070000",
+    "objective": "min_active_hosts",
+    "tasks": [
+      {
+        "id": "t0",
+        "cpu": 7,
+        "ram": 8
+      },
+      {
+        "id": "t1",
+        "cpu": 7,
+        "ram": 8
+      },
+      {
+        "id": "t2",
+        "cpu": 4,
+        "ram": 5
+      },
+      {
+        "id": "t3",
+        "cpu": 4,
+        "ram": 4
+      },
+      {
+        "id": "t4",
+        "cpu": 6,
+        "ram": 7
+      }
+    ],
+    "hosts": [
+      {
+        "id": "h0",
+        "cpu": 8,
+        "ram": 12
+      },
+      {
+        "id": "h1",
+        "cpu": 11,
+        "ram": 11
+      },
+      {
+        "id": "h2",
+        "cpu": 10,
+        "ram": 8
+      },
+      {
+        "id": "h3",
+        "cpu": 8,
+        "ram": 11
+      }
+    ],
+    "size": "M4",
+    "level": "M4",
+    "rho_target": 0.75,
+    "rho_achieved": 0.7619047619047619,
+    "correlation": "pos",
+    "seed": 6070000,
+    "qubits": 19,
+    "pearson_r": 0.9800379116648475,
+    "duplicate_pair_rate": 0.19999999999999996
+  },
+  {
+    "schema_version": 1,
+    "instance_id": "M4_0.75_pos_6070002",
+    "objective": "min_active_hosts",
+    "tasks": [
+      {
+        "id": "t0",
+        "cpu": 4,
+        "ram": 4
+      },
+      {
+        "id": "t1",
+        "cpu": 7,
+        "ram": 7
+      },
+      {
+        "id": "t2",
+        "cpu": 6,
+        "ram": 6
+      },
+      {
+        "id": "t3",
+        "cpu": 5,
+        "ram": 5
+      },
+      {
+        "id": "t4",
+        "cpu": 7,
+        "ram": 7
+      }
+    ],
+    "hosts": [
+      {
+        "id": "h0",
+        "cpu": 8,
+        "ram": 8
+      },
+      {
+        "id": "h1",
+        "cpu": 10,
+        "ram": 10
+      },
+      {
+        "id": "h2",
+        "cpu": 11,
+        "ram": 12
+      },
+      {
+        "id": "h3",
+        "cpu": 10,
+        "ram": 9
+      }
+    ],
+    "size": "M4",
+    "level": "M4",
+    "rho_target": 0.75,
+    "rho_achieved": 0.7435897435897436,
+    "correlation": "pos",
+    "seed": 6070002,
+    "qubits": 19,
+    "pearson_r": 1.0,
+    "duplicate_pair_rate": 0.19999999999999996
+  }
+]
