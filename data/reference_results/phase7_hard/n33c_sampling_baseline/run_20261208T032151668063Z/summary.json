@@ -1,0 +1,788 @@
+{
+  "K": [
+    1,
+    8,
+    64,
+    256,
+    1024
+  ],
+  "cases": 72,
+  "comparison_K1024": [
+    {
+      "level": "L0",
+      "trap": "all",
+      "policy": "sample_uniform",
+      "p_opt_decision": 0.4479512349693023,
+      "cases": 24
+    },
+    {
+      "level": "L0",
+      "trap": "all",
+      "policy": "sample_valid_dw",
+      "p_opt_decision": 0.6777257999449547,
+      "cases": 24
+    },
+    {
+      "level": "L0",
+      "trap": "all",
+      "policy": "qaoa_valid_dw p2",
+      "p_opt_decision": 0.7083333333333334,
+      "cases": 24
+    },
+    {
+      "level": "L0",
+      "trap": "all",
+      "policy": "qaoa_standard_x p2",
+      "p_opt_decision": 0.4666666666666666,
+      "cases": 24
+    },
+    {
+      "level": "L0",
+      "trap": "all",
+      "policy": "qaoa_valid_dw p1",
+      "p_opt_decision": 0.7000000000000001,
+      "cases": 24
+    },
+    {
+      "level": "L0",
+      "trap": "all",
+      "policy": "FirstFit",
+      "p_opt_decision": 0.625,
+      "cases": 24
+    },
+    {
+      "level": "L0",
+      "trap": "all",
+      "policy": "BFD",
+      "p_opt_decision": 0.5416666666666666,
+      "cases": 24
+    },
+    {
+      "level": "L0",
+      "trap": "all",
+      "policy": "dqn",
+      "p_opt_decision": 0.5833333333333333,
+      "cases": 24
+    },
+    {
+      "level": "L0",
+      "trap": "all",
+      "policy": "ppo",
+      "p_opt_decision": 0.5555555555555555,
+      "cases": 24
+    },
+    {
+      "level": "L0",
+      "trap": "all",
+      "policy": "linear_q",
+      "p_opt_decision": 0.4444444444444444,
+      "cases": 24
+    },
+    {
+      "level": "L0",
+      "trap": "all",
+      "policy": "random",
+      "p_opt_decision": 0.36041666666666666,
+      "cases": 24
+    },
+    {
+      "level": "L0",
+      "trap": "True",
+      "policy": "sample_uniform",
+      "p_opt_decision": 0.45360573017064404,
+      "cases": 13
+    },
+    {
+      "level": "L0",
+      "trap": "True",
+      "policy": "sample_valid_dw",
+      "p_opt_decision": 0.7688575921635495,
+      "cases": 13
+    },
+    {
+      "level": "L0",
+      "trap": "True",
+      "policy": "qaoa_valid_dw p2",
+      "p_opt_decision": 0.8,
+      "cases": 13
+    },
+    {
+      "level": "L0",
+      "trap": "True",
+      "policy": "qaoa_standard_x p2",
+      "p_opt_decision": 0.5230769230769231,
+      "cases": 13
+    },
+    {
+      "level": "L0",
+      "trap": "True",
+      "policy": "qaoa_valid_dw p1",
+      "p_opt_decision": 0.8307692307692308,
+      "cases": 13
+    },
+    {
+      "level": "L0",
+      "trap": "True",
+      "policy": "FirstFit",
+      "p_opt_decision": 0.3076923076923077,
+      "cases": 13
+    },
+    {
+      "level": "L0",
+      "trap": "True",
+      "policy": "BFD",
+      "p_opt_decision": 0.15384615384615385,
+      "cases": 13
+    },
+    {
+      "level": "L0",
+      "trap": "True",
+      "policy": "dqn",
+      "p_opt_decision": 0.46153846153846145,
+      "cases": 13
+    },
+    {
+      "level": "L0",
+      "trap": "True",
+      "policy": "ppo",
+      "p_opt_decision": 0.48717948717948717,
+      "cases": 13
+    },
+    {
+      "level": "L0",
+      "trap": "True",
+      "policy": "linear_q",
+      "p_opt_decision": 0.28205128205128205,
+      "cases": 13
+    },
+    {
+      "level": "L0",
+      "trap": "True",
+      "policy": "random",
+      "p_opt_decision": 0.23230769230769227,
+      "cases": 13
+    },
+    {
+      "level": "L0",
+      "trap": "False",
+      "policy": "sample_uniform",
+      "p_opt_decision": 0.44126864973135294,
+      "cases": 11
+    },
+    {
+      "level": "L0",
+      "trap": "False",
+      "policy": "sample_valid_dw",
+      "p_opt_decision": 0.5700245909593429,
+      "cases": 11
+    },
+    {
+      "level": "L0",
+      "trap": "False",
+      "policy": "qaoa_valid_dw p2",
+      "p_opt_decision": 0.6,
+      "cases": 11
+    },
+    {
+      "level": "L0",
+      "trap": "False",
+      "policy": "qaoa_standard_x p2",
+      "p_opt_decision": 0.4,
+      "cases": 11
+    },
+    {
+      "level": "L0",
+      "trap": "False",
+      "policy": "qaoa_valid_dw p1",
+      "p_opt_decision": 0.5454545454545454,
+      "cases": 11
+    },
+    {
+      "level": "L0",
+      "trap": "False",
+      "policy": "FirstFit",
+      "p_opt_decision": 1.0,
+      "cases": 11
+    },
+    {
+      "level": "L0",
+      "trap": "False",
+      "policy": "BFD",
+      "p_opt_decision": 1.0,
+      "cases": 11
+    },
+    {
+      "level": "L0",
+      "trap": "False",
+      "policy": "dqn",
+      "p_opt_decision": 0.7272727272727273,
+      "cases": 11
+    },
+    {
+      "level": "L0",
+      "trap": "False",
+      "policy": "ppo",
+      "p_opt_decision": 0.6363636363636362,
+      "cases": 11
+    },
+    {
+      "level": "L0",
+      "trap": "False",
+      "policy": "linear_q",
+      "p_opt_decision": 0.6363636363636364,
+      "cases": 11
+    },
+    {
+      "level": "L0",
+      "trap": "False",
+      "policy": "random",
+      "p_opt_decision": 0.5118181818181818,
+      "cases": 11
+    },
+    {
+      "level": "L1",
+      "trap": "all",
+      "policy": "sample_uniform",
+      "p_opt_decision": 0.546913521064337,
+      "cases": 24
+    },
+    {
+      "level": "L1",
+      "trap": "all",
+      "policy": "sample_valid_dw",
+      "p_opt_decision": 0.9049912954648266,
+      "cases": 24
+    },
+    {
+      "level": "L1",
+      "trap": "all",
+      "policy": "qaoa_valid_dw p2",
+      "p_opt_decision": 0.9666666666666667,
+      "cases": 24
+    },
+    {
+      "level": "L1",
+      "trap": "all",
+      "policy": "qaoa_standard_x p2",
+      "p_opt_decision": 0.8166666666666668,
+      "cases": 24
+    },
+    {
+      "level": "L1",
+      "trap": "all",
+      "policy": "qaoa_valid_dw p1",
+      "p_opt_decision": 0.9166666666666666,
+      "cases": 24
+    },
+    {
+      "level": "L1",
+      "trap": "all",
+      "policy": "FirstFit",
+      "p_opt_decision": 0.7916666666666666,
+      "cases": 24
+    },
+    {
+      "level": "L1",
+      "trap": "all",
+      "policy": "BFD",
+      "p_opt_decision": 0.75,
+      "cases": 24
+    },
+    {
+      "level": "L1",
+      "trap": "all",
+      "policy": "dqn",
+      "p_opt_decision": 0.7222222222222222,
+      "cases": 24
+    },
+    {
+      "level": "L1",
+      "trap": "all",
+      "policy": "ppo",
+      "p_opt_decision": 0.6666666666666666,
+      "cases": 24
+    },
+    {
+      "level": "L1",
+      "trap": "all",
+      "policy": "linear_q",
+      "p_opt_decision": 0.4444444444444444,
+      "cases": 24
+    },
+    {
+      "level": "L1",
+      "trap": "all",
+      "policy": "random",
+      "p_opt_decision": 0.40750000000000003,
+      "cases": 24
+    },
+    {
+      "level": "L1",
+      "trap": "True",
+      "policy": "sample_uniform",
+      "p_opt_decision": 0.4086677299773561,
+      "cases": 9
+    },
+    {
+      "level": "L1",
+      "trap": "True",
+      "policy": "sample_valid_dw",
+      "p_opt_decision": 0.8389656955601192,
+      "cases": 9
+    },
+    {
+      "level": "L1",
+      "trap": "True",
+      "policy": "qaoa_valid_dw p2",
+      "p_opt_decision": 0.9333333333333333,
+      "cases": 9
+    },
+    {
+      "level": "L1",
+      "trap": "True",
+      "policy": "qaoa_standard_x p2",
+      "p_opt_decision": 0.7111111111111111,
+      "cases": 9
+    },
+    {
+      "level": "L1",
+      "trap": "True",
+      "policy": "qaoa_valid_dw p1",
+      "p_opt_decision": 0.8666666666666666,
+      "cases": 9
+    },
+    {
+      "level": "L1",
+      "trap": "True",
+      "policy": "FirstFit",
+      "p_opt_decision": 0.4444444444444444,
+      "cases": 9
+    },
+    {
+      "level": "L1",
+      "trap": "True",
+      "policy": "BFD",
+      "p_opt_decision": 0.3333333333333333,
+      "cases": 9
+    },
+    {
+      "level": "L1",
+      "trap": "True",
+      "policy": "dqn",
+      "p_opt_decision": 0.5925925925925926,
+      "cases": 9
+    },
+    {
+      "level": "L1",
+      "trap": "True",
+      "policy": "ppo",
+      "p_opt_decision": 0.48148148148148145,
+      "cases": 9
+    },
+    {
+      "level": "L1",
+      "trap": "True",
+      "policy": "linear_q",
+      "p_opt_decision": 0.18518518518518517,
+      "cases": 9
+    },
+    {
+      "level": "L1",
+      "trap": "True",
+      "policy": "random",
+      "p_opt_decision": 0.18333333333333332,
+      "cases": 9
+    },
+    {
+      "level": "L1",
+      "trap": "False",
+      "policy": "sample_uniform",
+      "p_opt_decision": 0.6298609957165255,
+      "cases": 15
+    },
+    {
+      "level": "L1",
+      "trap": "False",
+      "policy": "sample_valid_dw",
+      "p_opt_decision": 0.944606655407651,
+      "cases": 15
+    },
+    {
+      "level": "L1",
+      "trap": "False",
+      "policy": "qaoa_valid_dw p2",
+      "p_opt_decision": 0.9866666666666667,
+      "cases": 15
+    },
+    {
+      "level": "L1",
+      "trap": "False",
+      "policy": "qaoa_standard_x p2",
+      "p_opt_decision": 0.8800000000000001,
+      "cases": 15
+    },
+    {
+      "level": "L1",
+      "trap": "False",
+      "policy": "qaoa_valid_dw p1",
+      "p_opt_decision": 0.9466666666666668,
+      "cases": 15
+    },
+    {
+      "level": "L1",
+      "trap": "False",
+      "policy": "FirstFit",
+      "p_opt_decision": 1.0,
+      "cases": 15
+    },
+    {
+      "level": "L1",
+      "trap": "False",
+      "policy": "BFD",
+      "p_opt_decision": 1.0,
+      "cases": 15
+    },
+    {
+      "level": "L1",
+      "trap": "False",
+      "policy": "dqn",
+      "p_opt_decision": 0.8,
+      "cases": 15
+    },
+    {
+      "level": "L1",
+      "trap": "False",
+      "policy": "ppo",
+      "p_opt_decision": 0.7777777777777776,
+      "cases": 15
+    },
+    {
+      "level": "L1",
+      "trap": "False",
+      "policy": "linear_q",
+      "p_opt_decision": 0.6,
+      "cases": 15
+    },
+    {
+      "level": "L1",
+      "trap": "False",
+      "policy": "random",
+      "p_opt_decision": 0.542,
+      "cases": 15
+    },
+    {
+      "level": "L2",
+      "trap": "all",
+      "policy": "sample_uniform",
+      "p_opt_decision": 0.3861992656343101,
+      "cases": 24
+    },
+    {
+      "level": "L2",
+      "trap": "all",
+      "policy": "sample_valid_dw",
+      "p_opt_decision": 0.7753715547060996,
+      "cases": 24
+    },
+    {
+      "level": "L2",
+      "trap": "all",
+      "policy": "qaoa_valid_dw p2",
+      "p_opt_decision": 0.8583333333333334,
+      "cases": 24
+    },
+    {
+      "level": "L2",
+      "trap": "all",
+      "policy": "qaoa_standard_x p2",
+      "p_opt_decision": 0.775,
+      "cases": 24
+    },
+    {
+      "level": "L2",
+      "trap": "all",
+      "policy": "qaoa_valid_dw p1",
+      "p_opt_decision": 0.8416666666666667,
+      "cases": 24
+    },
+    {
+      "level": "L2",
+      "trap": "all",
+      "policy": "FirstFit",
+      "p_opt_decision": 0.75,
+      "cases": 24
+    },
+    {
+      "level": "L2",
+      "trap": "all",
+      "policy": "BFD",
+      "p_opt_decision": 0.7083333333333334,
+      "cases": 24
+    },
+    {
+      "level": "L2",
+      "trap": "all",
+      "policy": "dqn",
+      "p_opt_decision": 0.6944444444444445,
+      "cases": 24
+    },
+    {
+      "level": "L2",
+      "trap": "all",
+      "policy": "ppo",
+      "p_opt_decision": 0.7777777777777777,
+      "cases": 24
+    },
+    {
+      "level": "L2",
+      "trap": "all",
+      "policy": "linear_q",
+      "p_opt_decision": 0.34722222222222215,
+      "cases": 24
+    },
+    {
+      "level": "L2",
+      "trap": "all",
+      "policy": "random",
+      "p_opt_decision": 0.3954166666666667,
+      "cases": 24
+    },
+    {
+      "level": "L2",
+      "trap": "True",
+      "policy": "sample_uniform",
+      "p_opt_decision": 0.16191324971800303,
+      "cases": 9
+    },
+    {
+      "level": "L2",
+      "trap": "True",
+      "policy": "sample_valid_dw",
+      "p_opt_decision": 0.5347310584709706,
+      "cases": 9
+    },
+    {
+      "level": "L2",
+      "trap": "True",
+      "policy": "qaoa_valid_dw p2",
+      "p_opt_decision": 0.6888888888888889,
+      "cases": 9
+    },
+    {
+      "level": "L2",
+      "trap": "True",
+      "policy": "qaoa_standard_x p2",
+      "p_opt_decision": 0.5333333333333333,
+      "cases": 9
+    },
+    {
+      "level": "L2",
+      "trap": "True",
+      "policy": "qaoa_valid_dw p1",
+      "p_opt_decision": 0.6888888888888889,
+      "cases": 9
+    },
+    {
+      "level": "L2",
+      "trap": "True",
+      "policy": "FirstFit",
+      "p_opt_decision": 0.3333333333333333,
+      "cases": 9
+    },
+    {
+      "level": "L2",
+      "trap": "True",
+      "policy": "BFD",
+      "p_opt_decision": 0.2222222222222222,
+      "cases": 9
+    },
+    {
+      "level": "L2",
+      "trap": "True",
+      "policy": "dqn",
+      "p_opt_decision": 0.4444444444444444,
+      "cases": 9
+    },
+    {
+      "level": "L2",
+      "trap": "True",
+      "policy": "ppo",
+      "p_opt_decision": 0.5185185185185185,
+      "cases": 9
+    },
+    {
+      "level": "L2",
+      "trap": "True",
+      "policy": "linear_q",
+      "p_opt_decision": 0.14814814814814814,
+      "cases": 9
+    },
+    {
+      "level": "L2",
+      "trap": "True",
+      "policy": "random",
+      "p_opt_decision": 0.1622222222222222,
+      "cases": 9
+    },
+    {
+      "level": "L2",
+      "trap": "False",
+      "policy": "sample_uniform",
+      "p_opt_decision": 0.5207708751840945,
+      "cases": 15
+    },
+    {
+      "level": "L2",
+      "trap": "False",
+      "policy": "sample_valid_dw",
+      "p_opt_decision": 0.9197558524471771,
+      "cases": 15
+    },
+    {
+      "level": "L2",
+      "trap": "False",
+      "policy": "qaoa_valid_dw p2",
+      "p_opt_decision": 0.9600000000000001,
+      "cases": 15
+    },
+    {
+      "level": "L2",
+      "trap": "False",
+      "policy": "qaoa_standard_x p2",
+      "p_opt_decision": 0.92,
+      "cases": 15
+    },
+    {
+      "level": "L2",
+      "trap": "False",
+      "policy": "qaoa_valid_dw p1",
+      "p_opt_decision": 0.9333333333333333,
+      "cases": 15
+    },
+    {
+      "level": "L2",
+      "trap": "False",
+      "policy": "FirstFit",
+      "p_opt_decision": 1.0,
+      "cases": 15
+    },
+    {
+      "level": "L2",
+      "trap": "False",
+      "policy": "BFD",
+      "p_opt_decision": 1.0,
+      "cases": 15
+    },
+    {
+      "level": "L2",
+      "trap": "False",
+      "policy": "dqn",
+      "p_opt_decision": 0.8444444444444446,
+      "cases": 15
+    },
+    {
+      "level": "L2",
+      "trap": "False",
+      "policy": "ppo",
+      "p_opt_decision": 0.9333333333333333,
+      "cases": 15
+    },
+    {
+      "level": "L2",
+      "trap": "False",
+      "policy": "linear_q",
+      "p_opt_decision": 0.4666666666666667,
+      "cases": 15
+    },
+    {
+      "level": "L2",
+      "trap": "False",
+      "policy": "random",
+      "p_opt_decision": 0.5353333333333334,
+      "cases": 15
+    }
+  ],
+  "paired_qaoa_valid_dw_p2_minus_sample_valid_dw": [
+    {
+      "level": "L0",
+      "trap": "all",
+      "mean_difference": 0.030607533388378547,
+      "higher": 17,
+      "equal": 0,
+      "lower": 7,
+      "cases": 24
+    },
+    {
+      "level": "L0",
+      "trap": "True",
+      "mean_difference": 0.031142407836450496,
+      "higher": 10,
+      "equal": 0,
+      "lower": 3,
+      "cases": 13
+    },
+    {
+      "level": "L0",
+      "trap": "False",
+      "mean_difference": 0.029975409040657156,
+      "higher": 7,
+      "equal": 0,
+      "lower": 4,
+      "cases": 11
+    },
+    {
+      "level": "L1",
+      "trap": "all",
+      "mean_difference": 0.0616753712018401,
+      "higher": 21,
+      "equal": 1,
+      "lower": 2,
+      "cases": 24
+    },
+    {
+      "level": "L1",
+      "trap": "True",
+      "mean_difference": 0.09436763777321415,
+      "higher": 8,
+      "equal": 0,
+      "lower": 1,
+      "cases": 9
+    },
+    {
+      "level": "L1",
+      "trap": "False",
+      "mean_difference": 0.04206001125901568,
+      "higher": 13,
+      "equal": 1,
+      "lower": 1,
+      "cases": 15
+    },
+    {
+      "level": "L2",
+      "trap": "all",
+      "mean_difference": 0.08296177862723367,
+      "higher": 21,
+      "equal": 1,
+      "lower": 2,
+      "cases": 24
+    },
+    {
+      "level": "L2",
+      "trap": "True",
+      "mean_difference": 0.15415783041791833,
+      "higher": 8,
+      "equal": 0,
+      "lower": 1,
+      "cases": 9
+    },
+    {
+      "level": "L2",
+      "trap": "False",
+      "mean_difference": 0.04024414755282289,
+      "higher": 13,
+      "equal": 1,
+      "lower": 1,
+      "cases": 15
+    }
+  ]
+}
