@@ -1,0 +1,47 @@
+{
+  "tier": 2,
+  "benchmark": "v2",
+  "case": "S21_0.9_anti_5000006",
+  "p": 2,
+  "angle_mode": "transfer",
+  "seed": 0,
+  "status": "done",
+  "qubits": 21,
+  "scaling": {
+    "method": "max_abs",
+    "scale": 18.655555555555555,
+    "raw_max_abs_coefficient": 18.655555555555555,
+    "execution_max_abs_coefficient": 1.0
+  },
+  "nfev": 0,
+  "point": [
+    0.9311760181105821,
+    1.2670315307753943,
+    0.7312067490455424,
+    1.10931647898468
+  ],
+  "leakage": -1.5543122344752192e-15,
+  "expected_energy": 28.165340723118995,
+  "shot_index": 1963120,
+  "placement": [
+    0,
+    0,
+    2,
+    1,
+    0,
+    1,
+    2,
+    2,
+    1
+  ],
+  "hosts": 3,
+  "feasible": true,
+  "optimal": true,
+  "best_shot_hosts": 3,
+  "energy": 1.2412126313641463,
+  "p_feasible": 0.0021738063725927218,
+  "p_opt": 0.0021738063725927218,
+  "time_s": 0.1454078999995545,
+  "peak_rss_mb": 232.82421875,
+  "attempt": 1
+}
