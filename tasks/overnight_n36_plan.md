@@ -51,8 +51,14 @@ Baseline thêm: lấy mẫu p=0 chính xác cho v1 L3/L4 (FF/BFD/MILP/RL đã c�
 ## Trạng thái
 | Bước | Trạng thái | Commit |
 |---|---|---|
-| Build A (dataset + baseline) | Codex | - |
-| Build B (QAOA transfer campaign) | Codex | - |
-| Review + pilot + freeze | chờ | - |
-| Chuỗi đêm | chờ | - |
+| Build A (dataset v2 + baseline) | xong | d1f34d7 |
+| Build B/C (campaign, mô phỏng không gian con) | xong, test 9 OK | 920a570 |
+| Freeze protocol + góc chuyển | xong (H1-H4 trong protocol) | 98c1a8d |
+| Chuỗi đêm `tasks/overnight_chain_n36.ps1` | đang chạy, PID 1824, bắt đầu 23:31, hạn 07:40 | e2dc715 |
 | Báo cáo + hình | sáng mai | - |
+
+## Chuỗi đêm
+v1_sampler (p=0 cho v1 L3/L4) -> tier 1..8 (mỗi tier commit) -> status -> summarize -> commit.
+Log: `tasks/overnight_logs_n36/chain.log`. Chạy lại script là tiếp tục (run bỏ qua run đã xong).
+Tier: 1 v2 COBYLA p2 s0 | 2 góc chuyển v2 + v1 L3/L4 | 3 v2 p2 s1 | 4 v2 p1 s0 | 5 v1 L3 p2 s0 | 6 v2 p2 s2 | 7 v1 L3 p1 s0 | 8 v1 L4 p1 s0 (phần còn lại).
+Ước tính tier 1-6 xong khoảng 06:45; tier 8 chỉ chạy được một phần, phần thiếu ghi pending.
