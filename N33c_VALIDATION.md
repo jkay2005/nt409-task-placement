@@ -54,3 +54,38 @@ Nguồn số: `data/reference_results/phase7_hard/n33c_sampling_baseline/run_202
 - Kiểm tra dấu (sign test hai phía) trên các cặp không hòa, theo thứ tự L0/L1/L2/gộp: p ≈ 0,064, 7·10⁻⁵, 7·10⁻⁵ và dưới 10⁻⁸ (59 cao hơn, 11 thấp hơn). Kiểm tra này chỉ để tham khảo, vì tỉ lệ QAOA của mỗi bài là trung bình 5 seed có nhiễu lấy mẫu, còn sampler được tính chính xác. Ở L0 chưa đủ bằng chứng ở mức 5%.
 - Xác suất một shot trúng nghiệm tối ưu không tăng: `P_opt` trung bình của `qaoa_valid_dw` p2 là 0,061/0,059/0,059, còn trạng thái đầu valid_dw với p=0 (K=1) là 0,063/0,058/0,065. Phần hơn của QAOA nằm ở quyết định 1024 shot. QAOA dịch phân phối về phía các trạng thái năng lượng thấp, nên mẫu có năng lượng nhỏ nhất thường là nghiệm tối ưu hơn. QAOA không khuếch đại xác suất trúng nghiệm tối ưu trong một shot.
 - Tôi đã tính lại độc lập `sample_uniform` và `sample_valid_dw` cho K=1 và K=1024 từ 72 file NPZ. Kết quả khớp với `summary.json` ở 3 chữ số thập phân.
+
+## QAOA giúp ở đâu
+
+Nguồn: `data/reference_results/phase7_hard/n33c_sampling_baseline/where_20261208T033237038553Z/groups.json`. Trên 72 bài L0–L2, mỗi bài lấy trung bình `qaoa_valid_dw` p2 qua 5 seed, so với phương pháp tốt hơn giữa FirstFit và BFD trên chính bài đó; RL là phương pháp tốt hơn giữa trung bình DQN và PPO. Mốc p=0 là `sample_valid_dw`, K=1024. Các chênh lệch dưới đây tính bằng điểm phần trăm. Bẫy chỉ xác định sau MILP, nên không dùng làm tiêu chí chọn phương pháp; ρ và tương quan CPU/RAM biết từ đầu vào.
+
+| ρ mục tiêu | Số bài | QAOA | FF/BFD tốt nhất | p=0 | QAOA − FF/BFD | QAOA − p=0 |
+|---|---:|---:|---:|---:|---:|---:|
+| 0,60 | 24 | 80,8% | 79,2% | 73,2% | +1,7 | +7,6 |
+| 0,75 | 24 | 95,8% | 95,8% | 99,4% | 0,0 | −3,6 |
+| 0,90 | 24 | 76,7% | 70,8% | 63,2% | +5,8 | +13,5 |
+
+| Tương quan CPU/RAM | Số bài | QAOA | FF/BFD tốt nhất | p=0 | QAOA − FF/BFD | QAOA − p=0 |
+|---|---:|---:|---:|---:|---:|---:|
+| anti | 36 | 81,1% | 72,2% | 72,5% | +8,9 | +8,7 |
+| pos | 36 | 87,8% | 91,7% | 84,7% | −3,9 | +3,0 |
+
+| Cấp | Bẫy | Số bài | QAOA | FF/BFD tốt nhất | p=0 | QAOA − FF/BFD | QAOA − p=0 |
+|---|---|---:|---:|---:|---:|---:|---:|
+| L0 | Không | 11 | 60,0% | 100,0% | 57,0% | −40,0 | +3,0 |
+| L0 | Có | 13 | 80,0% | 46,2% | 76,9% | +33,8 | +3,1 |
+| L1 | Không | 15 | 98,7% | 100,0% | 94,5% | −1,3 | +4,2 |
+| L1 | Có | 9 | 93,3% | 77,8% | 83,9% | +15,6 | +9,4 |
+| L2 | Không | 15 | 96,0% | 100,0% | 92,0% | −4,0 | +4,0 |
+| L2 | Có | 9 | 68,9% | 55,6% | 53,5% | +13,3 | +15,4 |
+
+| ρ mục tiêu | Tương quan | Số bài | QAOA | FF/BFD tốt nhất | p=0 | QAOA − FF/BFD | QAOA − p=0 |
+|---|---|---:|---:|---:|---:|---:|---:|
+| 0,60 | anti | 12 | 76,7% | 75,0% | 64,3% | +1,7 | +12,3 |
+| 0,60 | pos | 12 | 85,0% | 83,3% | 82,1% | +1,7 | +2,9 |
+| 0,75 | anti | 12 | 91,7% | 91,7% | 98,8% | 0,0 | −7,1 |
+| 0,75 | pos | 12 | 100,0% | 100,0% | 100,0% | 0,0 | +0,0 |
+| 0,90 | anti | 12 | 75,0% | 50,0% | 54,3% | +25,0 | +20,7 |
+| 0,90 | pos | 12 | 78,3% | 91,7% | 72,2% | −13,3 | +6,2 |
+
+Lợi thế tập trung ở ρ=0,90 với CPU/RAM tương quan nghịch. So với p=0, chênh lệch chung tăng theo cấp: L0 +3,1, L1 +6,2, L2 +8,3 điểm; tại ρ=0,90 cũng tăng theo cấp. Ở ρ=0,75, sampler p=0 vượt QAOA theo trung bình. Trên các bài không bẫy, QAOA thua FF/BFD ở cả ba cấp. Mỗi ô (cấp, ρ) chỉ có 8 bài: đây là xu hướng mô tả, không phải kết luận về ý nghĩa thống kê.

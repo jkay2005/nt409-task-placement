@@ -7,3 +7,5 @@ Hai sampler lấy K mẫu độc lập rồi chọn mẫu có năng lượng QUB
 Với nhóm năng lượng g, gọi `S_g` là khối lượng ở năng lượng thấp hơn và `q_g` là khối lượng nhóm: `P(g)=(1-S_g)^K-(1-S_g-q_g)^K`. Trong nhóm, chia theo khối lượng cờ `optimal`/`feasible` đã lưu. Gap khả thi là kỳ vọng `(hosts − milp_hosts)/milp_hosts` có điều kiện quyết định khả thi. MILP chỉ tham gia qua cờ `optimal` của cache khi chấm tối ưu.
 
 Xem bảng đầy đủ và chênh lệch ghép cặp trong `N33c_VALIDATION.md`. `results.csv` ghi xác suất chính xác từng bài, sampler, K; `summary.json` ghi trung bình từng bài rồi trung bình qua bài cho cả 11 chính sách. `manifest.json` và `figure_manifest.json` ghi SHA256 đầu ra.
+
+- Phân tích QAOA giúp ở đâu: chạy `python -m experiments.qaoa_where`; xem bảng theo ρ, tương quan và bẫy trong `N33c_VALIDATION.md`, dữ liệu trong `where_*/groups.json`, hình `figures/n33c/where_qaoa_helps.png`.
