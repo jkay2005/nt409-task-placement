@@ -1,0 +1,150 @@
+{
+  "H1": {
+    "protocol": {
+      "subset": "rho_target >= 0.9 and correlation == anti",
+      "comparison": "valid_dw p2 optimal decision rate > max(FF,BFD)"
+    },
+    "alternative": "greater",
+    "primary": {
+      "n": 48,
+      "win": 8,
+      "tie": 28,
+      "loss": 12,
+      "mean_qaoa": 0.4236111111111111,
+      "mean_comparison": 0.5,
+      "p_value": 0.8684120178222656,
+      "pass": false,
+      "mean_difference": -0.0763888888888889,
+      "bootstrap_95_ci": [
+        -0.2152777777777778,
+        0.06249999999999998
+      ]
+    },
+    "secondary_seed0": {
+      "n": 48,
+      "win": 5,
+      "tie": 35,
+      "loss": 8,
+      "mean_qaoa": 0.4375,
+      "mean_comparison": 0.5,
+      "p_value": 0.8665771484375,
+      "pass": false,
+      "mean_difference": -0.0625,
+      "bootstrap_95_ci": [
+        -0.20833333333333334,
+        0.08333333333333333
+      ]
+    }
+  },
+  "H2": {
+    "protocol": {
+      "subset": "rho_target >= 0.9 and correlation == anti",
+      "comparison": "valid_dw p2 optimal decision rate > p=0 sampler"
+    },
+    "alternative": "greater",
+    "primary": {
+      "n": 48,
+      "win": 23,
+      "tie": 0,
+      "loss": 25,
+      "mean_qaoa": 0.4236111111111111,
+      "mean_comparison": 0.2545065782873195,
+      "p_value": 0.6672670939616906,
+      "pass": false,
+      "mean_difference": 0.16910453282379165,
+      "bootstrap_95_ci": [
+        0.09581882666027912,
+        0.24311981402739463
+      ]
+    },
+    "secondary_seed0": {
+      "n": 48,
+      "win": 21,
+      "tie": 0,
+      "loss": 27,
+      "mean_qaoa": 0.4375,
+      "mean_comparison": 0.2545065782873195,
+      "p_value": 0.8438365962633654,
+      "pass": false,
+      "mean_difference": 0.18299342171268052,
+      "bootstrap_95_ci": [
+        0.08376527212411627,
+        0.2847821696244706
+      ]
+    }
+  },
+  "H3": {
+    "protocol": {
+      "subset": "correlation == pos",
+      "comparison": "valid_dw p2 optimal decision rate <= max(FF,BFD)"
+    },
+    "alternative": "less",
+    "primary": {
+      "n": 48,
+      "win": 5,
+      "tie": 27,
+      "loss": 16,
+      "mean_qaoa": 0.46527777777777773,
+      "mean_comparison": 0.6666666666666666,
+      "p_value": 0.013301849365234375,
+      "pass": true,
+      "mean_difference": -0.20138888888888892,
+      "bootstrap_95_ci": [
+        -0.3333333333333333,
+        -0.0763888888888889
+      ]
+    },
+    "secondary_seed0": {
+      "n": 48,
+      "win": 3,
+      "tie": 34,
+      "loss": 11,
+      "mean_qaoa": 0.5,
+      "mean_comparison": 0.6666666666666666,
+      "p_value": 0.0286865234375,
+      "pass": true,
+      "mean_difference": -0.16666666666666666,
+      "bootstrap_95_ci": [
+        -0.3125,
+        -0.020833333333333332
+      ]
+    }
+  },
+  "H4": {
+    "protocol": {
+      "subset": "rho_target >= 0.9 and correlation == anti",
+      "comparison": "valid_dw p2 optimal decision rate > best RL per case: max(DQN, PPO mean over seeds)"
+    },
+    "alternative": "greater",
+    "primary": {
+      "n": 48,
+      "win": 14,
+      "tie": 18,
+      "loss": 16,
+      "mean_qaoa": 0.4236111111111111,
+      "mean_comparison": 0.375,
+      "p_value": 0.707667644135654,
+      "pass": false,
+      "mean_difference": 0.048611111111111126,
+      "bootstrap_95_ci": [
+        -0.06249999999999998,
+        0.15972222222222224
+      ]
+    },
+    "secondary_seed0": {
+      "n": 48,
+      "win": 16,
+      "tie": 14,
+      "loss": 18,
+      "mean_qaoa": 0.4375,
+      "mean_comparison": 0.375,
+      "p_value": 0.69620431936346,
+      "pass": false,
+      "mean_difference": 0.06250000000000004,
+      "bootstrap_95_ci": [
+        -0.06944444444444442,
+        0.1944444444444445
+      ]
+    }
+  }
+}
