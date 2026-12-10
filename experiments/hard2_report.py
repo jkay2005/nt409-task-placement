@@ -17,8 +17,8 @@ from experiments.hard_figures import apply_style, footer, policy_color, save
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = ROOT / "data/reference_results/phase7_hard"
-FIGURES = ROOT / "figures/n36"
-POLICIES = ("qaoa_p2", "qaoa_p2_s0", "qaoa_p1", "transfer_p1", "transfer_p2",
+FIGURES = ROOT / "figures/n37"  # final run with N37b seeds; figures/n36 keeps the first run
+POLICIES = ("qaoa_p2", "qaoa_p2_s0", "qaoa_p1", "qaoa_p1_s0", "transfer_p1", "transfer_p2",
             "best_ffbfd", "FirstFit", "BFD", "MILP", "p0", "p0_k1", "p0_k64",
             "linear_q", "dqn", "ppo", "best_rl", "masked_random")
 
@@ -59,6 +59,28 @@ def load_inputs():
     return protocol, [pd.read_csv(p) for p in (paths[1], paths[4], paths[5], paths[6])], hashes
 
 
+def load_n37b(folder=None):
+    folder = Path(folder) if folder else BASE / "n37b_seeds"
+    protocol_path = folder / "protocol.json"
+    if not protocol_path.exists():
+        return [], {}, []
+    protocol = json.loads(protocol_path.read_text(encoding="utf-8"))
+    if protocol["status"] != "FROZEN":
+        raise ValueError("Unexpected N37b protocol")
+    hashes = {protocol_path.relative_to(ROOT).as_posix(): sha(protocol_path)} if protocol_path.is_relative_to(ROOT) else {str(protocol_path): sha(protocol_path)}
+    reports = []
+    for row in protocol["matrix"]:
+        path = folder / "runs" / "v1" / row["case"] / f"cobyla_p{row['p']}_s{row['seed']}.json"
+        data = path.read_bytes() if path.exists() else None
+        report = json.loads(data) if data is not None else {"status": "pending"}
+        if any(report.get(key, row[key]) != row[key] for key in ("case", "p", "seed", "angle_mode")):
+            raise ValueError(f"N37b report does not match matrix: {path}")
+        if data is not None:
+            hashes[path.relative_to(ROOT).as_posix() if path.is_relative_to(ROOT) else str(path)] = hashlib.sha256(data).hexdigest()
+        reports.append({**row, **report, "instance_id": row["case"], "policy": "qaoa_valid_dw"})
+    return reports, hashes, protocol["matrix"]
+
+
 def seed_mean(rows, policy, p=None, mode=None, seed=None, field="optimal"):
     """One mean per case; pending runs do not become failures or zeros."""
     part = rows[rows.policy.eq(policy) & rows.status.eq("done")]
@@ -76,16 +98,20 @@ def sign_test(frame, left, right, alternative):
     diff = pair[left] - pair[right]
     win, loss = int((diff > 1e-12).sum()), int((diff < -1e-12).sum())
     p = float(binomtest(win, win + loss, alternative=alternative).pvalue) if win + loss else None
-    bootstrap = np.random.default_rng(0).choice(diff.to_numpy(), (10000, len(diff)), replace=True).mean(axis=1)
+    bootstrap = (np.random.default_rng(0).choice(diff.to_numpy(), (10000, len(diff)), replace=True).mean(axis=1)
+                 if len(diff) else None)
     return {"n": len(pair), "win": win, "tie": len(pair) - win - loss, "loss": loss,
-            "mean_qaoa": float(pair[left].mean()), "mean_comparison": float(pair[right].mean()),
+            "mean_qaoa": float(pair[left].mean()) if len(pair) else None,
+            "mean_comparison": float(pair[right].mean()) if len(pair) else None,
             "p_value": p, "pass": p is not None and p < 0.05,
-            "mean_difference": float(diff.mean()),
-            "bootstrap_95_ci": [float(x) for x in np.quantile(bootstrap, [.025, .975])]}
+            "mean_difference": float(diff.mean()) if len(diff) else None,
+            "bootstrap_95_ci": [float(x) for x in np.quantile(bootstrap, [.025, .975])] if len(diff) else None}
 
 
-def build_cases(q, b, sampler, comparison, protocol):
+def build_cases(q, b, sampler, comparison, protocol, extra=None):
     q = q.copy()
+    if extra:
+        q = pd.concat([q, pd.DataFrame(extra)], ignore_index=True)
     b = b.copy()
     comparison = comparison.copy()
     for frame in (q, b, comparison):
@@ -113,15 +139,23 @@ def build_cases(q, b, sampler, comparison, protocol):
                    "trap": str(first.trap) == "True", "milp_hosts": int(first.milp_hosts)}
             for label, p, mode, seed in (("qaoa_p2", 2, "cobyla", None),
                                           ("qaoa_p2_s0", 2, "cobyla", 0),
-                                          ("qaoa_p1", 1, "cobyla", 0),
+                                          ("qaoa_p1", 1, "cobyla", None),
+                                          ("qaoa_p1_s0", 1, "cobyla", 0),
                                           ("transfer_p1", 1, "transfer", 0),
                                           ("transfer_p2", 2, "transfer", 0)):
                 chosen = qr[qr.p.eq(p) & qr.angle_mode.eq(mode) & (qr.seed.eq(seed) if seed is not None else True)]
                 done = chosen[chosen.status.eq("done")]
-                row[label] = float(done.optimal.mean()) if len(done) == len(chosen) and len(done) else None
+                available = len(done) and (benchmark == "v1" or len(done) == len(chosen))
+                row[label] = float(done.optimal.mean()) if available else None
                 row[label + "_done"] = len(done)
                 row[label + "_pending"] = int(chosen.status.eq("pending").sum())
-                row[label + "_hosts"] = float(pd.to_numeric(done.hosts).mean()) if len(done) == len(chosen) and len(done) else None
+                row[label + "_failed"] = int((~chosen.status.isin(["done", "pending"])).sum())
+                row[label + "_hosts"] = float(pd.to_numeric(done.hosts).mean()) if available else None
+                if mode == "cobyla" and seed is None:
+                    row[label + "_n_seeds"] = int(done.seed.nunique())
+                    row[label + "_feasible"] = float(done.feasible.astype(str).eq("True").mean()) if available else None
+                    row[label + "_seed_min"] = float(done.optimal.min()) if available else None
+                    row[label + "_seed_max"] = float(done.optimal.max()) if available else None
             for policy in ("FirstFit", "BFD", "MILP", "linear_q", "dqn", "ppo", "masked_random"):
                 source_policy = "random" if benchmark == "v1" and policy == "masked_random" else policy
                 chosen = br[br.policy.eq(source_policy)]
@@ -159,10 +193,40 @@ def make_scenarios(cases):
                "n": len(group), "trap_count": int(group.trap.sum()),
                "pending": int(group.qaoa_p1_pending.sum())}
         row.update({key: float(group[key].mean()) if group[key].notna().any() else None for key in POLICIES})
+        for key in ("qaoa_p1", "qaoa_p2"):
+            row[key + "_n_seeds"] = int(group[key + "_n_seeds"].max())
+            row[key + "_pending"] = int(group[key + "_pending"].sum())
+            row[key + "_failed"] = int(group[key + "_failed"].sum())
         row["qaoa_p2_gap_hosts"] = float((group.qaoa_p2_hosts - group.milp_hosts).mean()) if group.qaoa_p2_hosts.notna().any() else None
         row["best_ffbfd_gap_hosts"] = float((group.best_ffbfd_hosts - group.milp_hosts).mean())
         rows.append(row)
     return pd.DataFrame(rows)
+
+
+def make_n37(cases):
+    v1 = cases[cases.benchmark.eq("v1")].copy()
+    by_size = {}
+    for size, group in v1.groupby("size"):
+        configs = {}
+        for p in (1, 2):
+            key = f"qaoa_p{p}"
+            configs[f"p{p}"] = {"cases": len(group),
+                                "seeds_available": int(group[key + "_n_seeds"].max()),
+                                "runs_done": int(group[key + "_done"].sum()),
+                                "runs_pending": int(group[key + "_pending"].sum()),
+                                "runs_failed": int(group[key + "_failed"].sum()),
+                                "optimal_rate": float(group[key].mean()) if group[key].notna().any() else None,
+                                "feasible_rate": float(group[key + "_feasible"].mean()) if group[key + "_feasible"].notna().any() else None}
+        group["best_cobyla"] = group[["qaoa_p1", "qaoa_p2"]].max(axis=1)
+        by_size[size] = {"configs": configs, "comparisons": {
+            other: {"alternative": "two-sided", "descriptive_only": True,
+                    **sign_test(group, "best_cobyla", other, "two-sided")}
+            for other in ("best_ffbfd", "best_rl")}}
+        if size == "L3":
+            by_size[size]["p1_vs_p2"] = {
+                "one_sided_p1_greater": sign_test(group, "qaoa_p1", "qaoa_p2", "greater"),
+                "two_sided": sign_test(group, "qaoa_p1", "qaoa_p2", "two-sided")}
+    return by_size
 
 
 def make_metrics(q, protocol):
@@ -190,12 +254,13 @@ def make_metrics(q, protocol):
     return metrics, pairs
 
 
-def figures(scenarios, hypotheses, metrics, cases, source, replace=False):
+def figures(scenarios, hypotheses, metrics, cases, source, seed_rows=None, replace=False):
     if FIGURES.exists() and not replace:
         raise FileExistsError(FIGURES)
     FIGURES.mkdir(parents=True, exist_ok=replace)
     apply_style()
-    note = "Nguồn: " + source + "; 6 bài/ô; L4 COBYLA p1 còn chờ"
+    l4_pending = int(cases[cases["size"].eq("L4")].qaoa_p1_pending.sum())
+    note = "Nguồn: " + source + f"; 6 bài/ô; L4 COBYLA p1: {l4_pending} pending"
     made = []
     def finish(fig, name):
         footer(fig, note)
@@ -268,23 +333,39 @@ def figures(scenarios, hypotheses, metrics, cases, source, replace=False):
         group = cases[(cases.benchmark.eq("v1")) & cases["size"].eq(size)]
         values = [group[name].mean() if group[name].notna().any() else 0 for name in names]
         ax.bar(range(len(names)), values, color=["#6A3FA0"] * 4 + [policy_color("BFD"), "#9B6BD3", policy_color("dqn"), policy_color("linear_q"), policy_color("random")])
+        for p in (1, 2):
+            key = f"qaoa_p{p}"
+            n = int(group[key + "_n_seeds"].max())
+            ax.text(p - 1, -.12, f"{n} seeds", ha="center", transform=ax.get_xaxis_transform(), fontsize=8)
+            pending = int(group[key + "_pending"].sum())
+            if pending:
+                ax.text(p - 1, 1.02, f"{pending} pending", ha="center", fontsize=8)
+            if seed_rows is not None and n > 1:
+                selected = seed_rows[(seed_rows["size"].eq(size)) & seed_rows.p.eq(p) &
+                                     seed_rows.angle_mode.eq("cobyla") & seed_rows.status.eq("done")]
+                rates = selected.groupby("seed").optimal.mean()
+                if len(rates) > 1:
+                    ax.errorbar(p - 1, values[p - 1],
+                                yerr=[[max(0, values[p - 1] - rates.min())],
+                                      [max(0, rates.max() - values[p - 1])]],
+                                fmt="none", ecolor="black", capsize=4)
         ax.set(xticks=range(len(names)), xticklabels=["C p1", "C p2", "T p1", "T p2",
                "FF/BFD", "p=0", "RL", "Linear Q", "Mask"], ylim=(0, 1.1),
                title=f"v1 {size}: {len(group)} bài", ylabel="Tỉ lệ tối ưu")
-        if size == "L4":
-            ax.text(0, 1.02, f"COBYLA p1: {int(group.qaoa_p1_pending.sum())} đang chờ", fontsize=9)
-            ax.text(1, .05, "chưa chạy", rotation=90, ha="center", fontsize=8)
+    fig.subplots_adjust(bottom=.2)
     fig.text(.5, .01, "C = COBYLA; T = góc chuyển", ha="center", fontsize=9)
     finish(fig, "n37_large")
-    write_json(FIGURES / "figure_manifest.json", {p.name: sha(p) for p in made})
+    return {p.name: sha(p) for p in made}
 
 
 def run(output=None, make_figures=True):
     protocol, (q, b, sampler, comparison), hashes = load_inputs()
+    extra, extra_hashes, _ = load_n37b()
+    hashes.update(extra_hashes)
     output = Path(output) if output else BASE / "n36_report" / ("run_" + datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ"))
     if output.exists() or (make_figures and FIGURES.exists()):
         raise FileExistsError(output if output.exists() else FIGURES)
-    cases = build_cases(q, b, sampler, comparison, protocol)
+    cases = build_cases(q, b, sampler, comparison, protocol, extra)
     scenarios = make_scenarios(cases)
     hypotheses = make_hypotheses(cases, protocol)
     metrics, transfers = make_metrics(q, protocol)
@@ -299,17 +380,24 @@ def run(output=None, make_figures=True):
                "dataset_caveats": {"s25_accepted": 24, "s25_candidates": 2727,
                                    "false_minimum_rate_s25": 0.125, "false_minimum_rate_l3": 0.083},
                "resources": metrics.to_dict("records"), "transfer_vs_cobyla": transfers,
+               "n37": make_n37(cases),
                "scenarios": scenarios.astype(object).where(pd.notna(scenarios), None).to_dict("records")}
     output.mkdir(parents=True)
     cases.to_csv(output / "per_case.csv", index=False)
     scenarios.to_csv(output / "scenarios.csv", index=False)
     write_json(output / "hypotheses.json", hypotheses)
     write_json(output / "summary.json", summary)
+    figure_hashes = {}
     if make_figures:
-        figures(scenarios, hypotheses, metrics, cases, (output / "per_case.csv").relative_to(ROOT).as_posix())
+        seed_rows = pd.concat([q, pd.DataFrame(extra)], ignore_index=True) if extra else q.copy()
+        size_by_case = cases.set_index("instance_id")["size"]
+        seed_rows["size"] = seed_rows.instance_id.map(size_by_case)
+        seed_rows["optimal"] = seed_rows.optimal.astype(str).eq("True").astype(float)
+        figure_hashes = figures(scenarios, hypotheses, metrics, cases,
+                                (output / "per_case.csv").relative_to(ROOT).as_posix(), seed_rows)
     generated = {p.relative_to(ROOT).as_posix(): sha(p) for p in output.iterdir()}
     write_json(output / "manifest.json", {"input_sha256": hashes, "output_sha256": generated,
-                                                  "figure_manifest": sha(FIGURES / "figure_manifest.json") if make_figures else None})
+                                                  "figures_sha256": figure_hashes})
     return output
 
 
