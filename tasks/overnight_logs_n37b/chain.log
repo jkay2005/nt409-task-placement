@@ -2,3 +2,10 @@
 2026-12-09T23:03:44 WAIT for N36 tier 8 PID 23068
 2026-12-10T07:09:47 RESTART after Windows Update reboot: L4 PID 5932, N37b tier1 PID 9560
 2026-12-10T07:11:35 STOPPED by user request; rescheduled for tonight
+2026-12-10T23:13:41 CHAIN START
+2026-12-10T23:13:41 START n36_tier8_resume : -m experiments.hard2.campaign run --tier 8 --max-minutes 481
+2026-12-11T00:00:59 END n36_tier8_resume exit=0
+2026-12-11T00:00:59 START n36_status : -m experiments.hard2.campaign status
+2026-12-11T00:01:01 END n36_status exit=0
+2026-12-11T00:01:01 START n36_summarize : -m experiments.hard2.campaign summarize
+2026-12-11T00:01:20 END n36_summarize exit=0
