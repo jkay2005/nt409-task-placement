@@ -9,7 +9,7 @@ $env:PYTHONIOENCODING = 'utf-8'
 $logDir = 'tasks\overnight_logs_n37b'
 New-Item -ItemType Directory -Force $logDir | Out-Null
 $log = Join-Path $logDir 'chain.log'
-$deadline = Get-Date '2026-12-11T07:45:00'
+$deadline = Get-Date '2026-12-11T07:40:00'
 $reserve = 25   # one L4 COBYLA run can take up to ~25 min
 
 function Write-Step($msg) { "$(Get-Date -Format s) $msg" | Out-File -Append -Encoding utf8 $log }
@@ -45,4 +45,7 @@ foreach ($tier in 1..3) {
 Invoke-Stage 'n37b_status' @('-m', 'experiments.n37b_extend', 'status')
 Invoke-Stage 'n37b_summarize' @('-m', 'experiments.n37b_extend', 'summarize')
 Save-Progress 'data: N37b seeds summary (overnight)' @($n37b, $logDir)
+Invoke-Stage 'report' @('-m', 'experiments.hard2_report')
+Invoke-Stage 'diagnose' @('-m', 'experiments.hard2_diagnose', '--runs', "$n37b/runs")
+Save-Progress 'data: N36/N37 final report and 4-host diagnosis (overnight)' @('data/reference_results/phase7_hard/n36_report', 'figures/n37', 'figures/n36/diagnose_4host.png', 'figures/n36/diagnose_4host.svg', $logDir)
 Write-Step 'CHAIN END'
