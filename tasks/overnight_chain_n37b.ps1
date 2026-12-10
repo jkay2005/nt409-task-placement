@@ -1,5 +1,5 @@
 # Overnight chain N37 L4 completion + N37b seeds (2026-12-09 -> 2026-12-10).
-# Waits for the running N36 tier 8 process (PID in l4_tier8.pid), then runs N37b tiers 1..3.
+# Rescheduled to 2026-12-10 night after the Windows Update reboot: N36 tier 8 remainder, then N37b tiers 1..3.
 # One QAOA process at a time, resumable, local commits only (push is done by Claude in the morning).
 $ErrorActionPreference = 'Continue'
 Set-Location 'E:\nt409-task-placement'
@@ -9,7 +9,7 @@ $env:PYTHONIOENCODING = 'utf-8'
 $logDir = 'tasks\overnight_logs_n37b'
 New-Item -ItemType Directory -Force $logDir | Out-Null
 $log = Join-Path $logDir 'chain.log'
-$deadline = Get-Date '2026-12-10T07:45:00'
+$deadline = Get-Date '2026-12-11T07:45:00'
 $reserve = 25   # one L4 COBYLA run can take up to ~25 min
 
 function Write-Step($msg) { "$(Get-Date -Format s) $msg" | Out-File -Append -Encoding utf8 $log }
@@ -29,12 +29,7 @@ $n36 = 'data/reference_results/phase7_hard/n36_qaoa'
 $n37b = 'data/reference_results/phase7_hard/n37b_seeds'
 
 Write-Step 'CHAIN START'
-$l4pid = [int]((Get-Content (Join-Path $logDir 'l4_tier8.pid') -Raw).Split(' ')[0])
-Write-Step "WAIT for N36 tier 8 PID $l4pid"
-while (Get-Process -Id $l4pid -ErrorAction SilentlyContinue) { Start-Sleep -Seconds 60 }
-Write-Step 'N36 tier 8 process ended'
-
-# Resume tier 8 once in case the process died early (skips finished runs).
+# N36 tier 8: finish the remaining L4 COBYLA p1 runs (skips finished runs).
 $left = Minutes-Left
 if ($left -gt 5) { Invoke-Stage 'n36_tier8_resume' @('-m', 'experiments.hard2.campaign', 'run', '--tier', '8', '--max-minutes', "$left") }
 Invoke-Stage 'n36_status' @('-m', 'experiments.hard2.campaign', 'status')
