@@ -1,0 +1,24 @@
+﻿python.exe : Traceback (most recent call last):
+At E:\nt409-task-placement\tasks\overnight_chain_n37b.ps1:18 char:5
++     & $py $wrap @cmdArgs 2>&1 | Out-File -Append -Encoding utf8 (Join ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "E:\nt409-task-placement\tasks\scripts\noerrbox.py", line 18, in <module>
+    runpy.run_module(module, run_name='__main__', alter_sys=True)
+  File "<frozen runpy>", line 226, in run_module
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "E:\nt409-task-placement\experiments\hard2_diagnose.py", line 260, in <module>
+    main()
+  File "E:\nt409-task-placement\experiments\hard2_diagnose.py", line 255, in main
+    output, groups = run([QAOA / 'runs', *args.runs])
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nt409-task-placement\experiments\hard2_diagnose.py", line 188, in run
+    rel = str(path.relative_to(ROOT)).replace('\\', '/')
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dotha\anaconda3\envs\quantumlab\Lib\pathlib.py", line 682, in relative_to
+    raise ValueError(f"{str(self)!r} is not in the subpath of {str(other)!r}")
+ValueError: 'data\\reference_results\\phase7_hard\\n37b_seeds\\runs\\v1\\L3_0.6_anti_1190000\\cobyla_p1_s1.json' is 
+not in the subpath of 'E:\\nt409-task-placement'

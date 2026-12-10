@@ -23,3 +23,8 @@
 2026-12-11T05:54:20 END n37b_status exit=0
 2026-12-11T05:54:20 START n37b_summarize : -m experiments.n37b_extend summarize
 2026-12-11T05:54:23 END n37b_summarize exit=0
+2026-12-11T05:54:23 COMMIT data: N37b seeds summary (overnight) -> ab8ed66
+2026-12-11T05:54:23 START report : -m experiments.hard2_report
+2026-12-11T05:54:34 END report exit=0
+2026-12-11T05:54:34 START diagnose : -m experiments.hard2_diagnose --runs data/reference_results/phase7_hard/n37b_seeds/runs
+2026-12-11T05:54:35 END diagnose exit=1
