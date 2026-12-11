@@ -1,4 +1,6 @@
-# Bàn giao báo cáo NT409 (bản cuối 2026-12-11)
+# Bàn giao báo cáo NT409 (cập nhật 2026-12-11, thêm N38/N39)
+
+**Cập nhật N38/N39 (branch `feat/n38-decision-k`, tách từ `rl_followup`).** Hai bước mới đổi cách đặt bài toán cho QAOA thành bài toán quyết định "vừa k host?". Kết quả của hai bước nằm ở mục 2, phần cuối, và đổi thông điệp kết luận ở slide 15–17. Mọi số N31–N37 bên dưới giữ nguyên.
 
 Tài liệu này chốt cách kể và số liệu cuối. Mọi lượt N37 L4 COBYLA p1 và seed bổ sung N37b (L3 p1/p2 seed 1–2, L4 p1 seed 1) đã chạy xong, không có lượt pending hay failed. Run báo cáo cuối: `data/reference_results/phase7_hard/n36_report/run_20261210T225426028098Z/`; hình cuối trong `figures/n37/`. Run và hình tạm ngày 2026-12-09 (`run_20261209T021504921080Z`, `figures/n36/`) được giữ nguyên để truy vết. Nguồn trạng thái: `N37_VALIDATION.md`, `tasks/overnight_logs_n37b/chain.log`.
 
@@ -49,6 +51,26 @@ Nguồn bảng: `N37_VALIDATION.md`; `data/reference_results/phase7_hard/n36_rep
 
 **Vì sao QAOA thua ở 4 host.** Trong 230 run trượt ở các nhóm 4 host, 82,6% là lỗi lấy mẫu (trạng thái tối ưu có năng lượng thấp nhất nhưng 1024 shot không trúng), 17,4% là lỗi encoding (trạng thái không tối ưu có năng lượng thấp hơn). Ở 3 host, mọi run trượt là lỗi lấy mẫu. Nguồn: `N36_VALIDATION.md`, mục chẩn đoán; `figures/n37/diagnose_4host.png`.
 
+**N38 — đổi cách đặt bài toán.** QAOA không còn tối ưu trực tiếp số host. Một vòng lặp cổ điển tăng k bắt đầu từ cận dưới LB; LB chỉ tính từ input, là k nhỏ nhất sao cho k host lớn nhất đủ tổng CPU và RAM. Với mỗi k, vòng lặp thử mọi tập k host có tổng dung lượng đủ, tập lớn trước. QAOA chỉ trả lời "các task có vừa tập này không?", trên N(k−1) qubit domain-wall, không có qubit y và không có hạng Σy. Một shot chỉ được nhận sau khi qua phép kiểm CPU/RAM cổ điển. Khi thay QAOA bằng bộ giải duyệt hết, vòng lặp cho đúng số host MILP trên 96/96 bài, nên cách đặt mới không làm mất nghiệm tối ưu. Trên 96 bài 4 host của N36/N37, kết quả kiểm định khóa trước với QAOA p1:
+
+| Giả thuyết N38 (p1) | Thắng/hòa/thua | N38 / đối chứng | p | Kết quả |
+|---|---:|---:|---:|---|
+| H1: > QAOA p1 cũ N36/N37 | 62/31/3 | 66,0% / 25,0% | 1,2e-15 | Đạt |
+| H2: > p=0 cùng vòng lặp | 18/61/17 | 66,0% / 64,2% | 0,50 | Không đạt |
+| H3: > FF/BFD tốt nhất | 29/47/20 | 66,0% / 58,3% | 0,13 | Không đạt |
+
+H1 thay đổi hai thứ cùng lúc: cách đặt bài toán và luật nhận nghiệm. Riêng p=0 đã tăng từ 22,4% lên 64,2%, nên phần lớn mức tăng đến từ vòng lặp và phép kiểm cổ điển. Phân tích hậu nghiệm cho thấy p2 hơn p=0 (31/60/5), nhưng p2 không phải cấu hình đã khóa. Nguồn: `N38_VALIDATION.md`, `data/reference_results/phase8_decision/n38_qaoa/`.
+
+**N39 — xác nhận p2 trên bài mới.** N39 dùng 96 bài 4 host mới (`nt409_hard_v3`, seed từ 9.000.000, không trùng v1/v2), cùng vòng lặp N38, QAOA p2 khóa trước làm cấu hình chính. FF, BFD và RL N33b được chạy lại trên bộ mới.
+
+| Giả thuyết N39 (p2) | Thắng/hòa/thua | QAOA p2 / đối chứng | p | Kết quả |
+|---|---:|---:|---:|---|
+| H1: > p=0 cùng vòng lặp | 29/60/7 | 71,5% / 61,5% | 1,6e-4 | Đạt |
+| H2: > FF/BFD tốt nhất | 27/60/9 | 71,5% / 56,3% | 2,0e-3 | Đạt |
+| H3: > RL tốt nhất | 46/42/8 | 71,5% / 50,0% | 6,9e-8 | Đạt |
+
+Đây là kết quả QAOA đầu tiên của dự án được xác nhận trên dữ liệu mới. Mẫu kết quả lặp lại đúng N38: p1 không hơn p=0 (14/72/10, p=0,27), p2 hơn p1 (26/65/5). Đóng góp riêng của QAOA là H1, khoảng +10 điểm phần trăm, rõ nhất ở nhóm ρ cao (S25: 62,5% so với p=0 43,1%; L3H: 47,2% so với 36,1%). Nguồn: `N39_VALIDATION.md`, `data/reference_results/phase8_decision/n39_qaoa/`.
+
 ## 3. Mạch trình bày đề xuất
 
 Mỗi dòng là một slide; giữ lời nói ở cột thông điệp, dùng hình để chỉ vào bằng chứng. Đường dẫn hình đối chiếu qua `figures/*/figure_manifest.json`.
@@ -68,7 +90,10 @@ Mỗi dòng là một slide; giữ lời nói ở cột thông điệp, dùng h�
 | 11 | Kiểm định N36 | H1/H2/H4 không đạt, H3 đạt trên bài mới. | `figures/n37/hypotheses.png`, `figures/n37/heatmap_vs_classic.png` |
 | 12 | Bài lớn N37 | L3: p2 không hơn p1, QAOA dưới FF/BFD và RL. L4: QAOA thua rõ. | `figures/n37/n37_large.png` |
 | 13 | Chi phí và giới hạn | Trần mô phỏng N34; nêu rõ phép mô phỏng không gian con cho N36. | `figures/n34/tractability.png`, `figures/n37/resources.png` |
-| 14 | Kết luận và việc tiếp theo | Không có chứng cứ lợi thế lượng tử. Ở 4 host, QAOA trượt chủ yếu do lấy mẫu, khoảng 1/6 do encoding. | `figures/n37/diagnose_4host.png` |
+| 14 | Chẩn đoán 4 host | Ở 4 host, QAOA trượt chủ yếu do lấy mẫu, khoảng 1/6 do encoding. Đây là lý do đổi cách đặt bài toán. | `figures/n37/diagnose_4host.png` |
+| 15 | N38: bài toán quyết định | Vòng lặp tăng k từ LB, QAOA chỉ kiểm khả thi. Duyệt hết khớp MILP 96/96. H1 đạt, nhưng mức tăng chủ yếu từ vòng lặp; p1 ngang p=0. | Bảng N38 ở mục 2 (chưa có hình). |
+| 16 | N39: xác nhận trên bài mới | p2 khóa trước: hơn p=0, FF/BFD và RL trên 96 bài mới. | Bảng N39 ở mục 2 (chưa có hình). |
+| 17 | Kết luận và việc tiếp theo | Không có lợi thế lượng tử. Trong vòng lặp quyết định, QAOA p2 tăng khoảng 10 điểm so với lấy mẫu ngẫu nhiên; p1 thì không. So với FF/BFD/RL là so hai quy trình khác chi phí. | Không cần hình. |
 
 ## 4. Mục lục hình
 
@@ -306,6 +331,8 @@ Bảng và hình trên dùng bản cuối trong `figures/n37/`; bản tạm cùn
 | N34 | Q-DW-UP L2 / L3 | 19 qubit chạy được / 28 qubit `BLOCKED_QUBITS` theo guard. |
 | N36 | Kiểm định xác nhận | H1, H2, H4 không đạt; H3 đạt. |
 | N37 | L3 COBYLA p1 / p2; L4 p1 | 45,8% / 48,6% (3 seed); L4 p1 41,7% (2 seed), FF/BFD tốt nhất 75,0%. |
+| N38 | 96 bài 4 host cũ: p=0 / QAOA p1 / QAOA p2 / QAOA p1 cũ | 64,2% / 66,0% / 76,4% / 25,0%; H1 đạt, H2 và H3 không đạt. |
+| N39 | 96 bài 4 host mới: p=0 / QAOA p1 / QAOA p2 / FF/BFD / RL | 61,5% / 62,2% / 71,5% / 56,3% / 50,0%; H1, H2, H3 đạt. |
 
 Nguồn bảng: `N31_VALIDATION.md`, `N32_VALIDATION.md`, `N33_VALIDATION.md`, `N33b_VALIDATION.md`, `N33c_VALIDATION.md`, `N34_VALIDATION.md`, `N36_VALIDATION.md`, `N37_VALIDATION.md`; chi tiết N36/N37 tại `data/reference_results/phase7_hard/n36_report/run_20261210T225426028098Z/summary.json`, `hypotheses.json`, `scenarios.csv`.
 
@@ -346,6 +373,9 @@ Các CLI báo cáo: `python -m experiments.hard_report`, `python -m experiments.
 - Góc chuyển dùng bài nguồn ρ=0,6/0,75; không thể gọi là tối ưu trực tiếp trên bài đích. S25 chỉ nhận 24/2727 bản sinh. Nguồn: `N36_VALIDATION.md`, `N37_VALIDATION.md`.
 - N34 guard 27 qubit / 4 GiB là giới hạn protocol và máy; N37 dùng phép mô phỏng khác. Nguồn: `N34_VALIDATION.md`, `N37_README_FIRST.md`.
 - Không tuyên bố lợi thế lượng tử, tốc độ lượng tử, hay hơn hẳn FF/BFD/RL. Nguồn kết quả: `N36_VALIDATION.md`, `N37_VALIDATION.md`.
+- N38/N39: Hamiltonian không chứa mục tiêu giảm host; việc giảm host do vòng lặp cổ điển làm. Chỉ riêng p=0 trong vòng lặp đã vượt FF/BFD và RL, nên H2/H3 của N39 so hai quy trình khác chi phí. Quy trình rút ít nhất 1024 mẫu và cần khoảng 241 lần đánh giá COBYLA mỗi bài ở p2, còn FF/BFD chạy một lượt. Đóng góp riêng của QAOA chỉ đọc từ H1 (so với p=0). Nguồn: `N38_VALIDATION.md`, `N39_VALIDATION.md`.
+- N38/N39: mọi lượt trượt là NOT_FOUND, tức không có lời giải nào (N39 p2: 82/288 lượt). Duyệt hết đạt 100% ở cỡ bài này. N38 so với QAOA cũ (H1) đổi cả cách đặt bài toán lẫn luật nhận nghiệm. Nguồn: như trên.
+- N39 RL dùng policy N33b đã train trên v1, chạy greedy, không train lại. Env `nt409-khiem` được cài thêm `torch==2.15.0+cpu` (cùng bản N33b) để chạy các policy này; các gói của QAOA stack giữ nguyên phiên bản. Nguồn: `N39_README_FIRST.md`.
 
 ## 9. Câu hỏi thường gặp từ hội đồng
 
@@ -365,6 +395,12 @@ Các CLI báo cáo: `python -m experiments.hard_report`, `python -m experiments.
 
 **Kết luận về 4 host đã chốt chưa?** Đã chốt trong phạm vi đã chạy. L4 COBYLA p1 đủ 24 bài × 2 seed và thua FF/BFD 0/14/10. Chẩn đoán: 82,6% run trượt ở 4 host là lỗi lấy mẫu, 17,4% là lỗi encoding. Đây là so sánh mô tả, không phải giả thuyết khóa trước. Nguồn: `N36_VALIDATION.md`, `N37_VALIDATION.md`.
 
+**N38/N39 có chứng minh QAOA tốt hơn FF/BFD không?** Không theo nghĩa thuật toán cùng chi phí. N39 cho thấy quy trình "vòng lặp quyết định + QAOA p2" đạt tỉ lệ tối ưu cao hơn FF/BFD và RL trên bài mới. Nhưng chính vòng lặp với lấy mẫu ngẫu nhiên đã vượt FF/BFD. Phần QAOA thêm vào là khoảng +10 điểm so với p=0 (H1 N39). Nguồn: `N39_VALIDATION.md`.
+
+**Đổi cách đặt bài toán có làm mất nghiệm tối ưu không?** Không. Với bộ giải duyệt hết, vòng lặp tăng k từ LB và thử mọi tập k host đủ dung lượng cho đúng số host MILP trên 96/96 bài. Lý do: LB ≤ OPT, bước lọc chỉ bỏ tập không thể chứa nghiệm, và ở k = OPT luôn có ít nhất một tập khả thi. Nguồn: `N38_VALIDATION.md`.
+
+**Vì sao chỉ p2 có tác dụng mà p1 không?** Ở cả N38 và N39, p1 không hơn p=0, còn p2 hơn. Đo trên N38: QAOA p1 chỉ tăng xác suất shot khả thi khoảng ×1,03 so với phân bố đều (trung vị), còn p2 tăng khoảng ×2,1. Đây là quan sát, chưa có giải thích lý thuyết. Nguồn: `N38_VALIDATION.md`.
+
 ## 10. Bản đồ thư mục
 
 | Nơi | Dùng để tìm |
@@ -377,5 +413,7 @@ Các CLI báo cáo: `python -m experiments.hard_report`, `python -m experiments.
 | `figures/legacy_restyled/`, `figures/n31/` đến `figures/n37/` | PNG/SVG và `figure_manifest.json`. |
 | `docs/`, `NEN_CONG_THUC.md`, `N*_README_FIRST.md`, `N*_VALIDATION.md` | Đặc tả, công thức, cách chạy và kết luận kiểm chứng. |
 | `tests/`, `tasks/` | Test, kế hoạch, script hỗ trợ và lịch N37b. |
+| `experiments/hard3/`, `experiments/hard4/` | N38 (vòng lặp quyết định, mô phỏng tập k host) và N39 (bộ bài mới, baseline, campaign xác nhận). |
+| `data/benchmarks/nt409_hard_v3/`, `data/reference_results/phase8_decision/` | Bộ bài N39 và kết quả N38/N39 (`n38_qaoa`, `n39_baselines`, `n39_qaoa`). |
 
 Nguồn bản đồ: `CLAUDE.md`, các README N31–N37 và `tasks/overnight_n37b_plan.md`.
