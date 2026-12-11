@@ -42,15 +42,16 @@ Các cột chính sách còn lại, gap số host, tính khả thi, thời gian,
 So năng lượng thấp nhất của trạng thái tối ưu (`e_opt`) với trạng thái không tối ưu (`e_bad`): thấp hơn là E, hòa trong 1e-9 là E_tie; các run trượt còn lại là S.
 OK là run chọn nghiệm tối ưu. Với mỗi run, O đánh dấu `p_opt` QAOA không vượt `p_opt` của p=0, K=1 trên cùng bài; O có thể đi cùng E hoặc S.
 Xác suất trúng nghiệm tối ưu trong 1024 shot là `1-(1-p_opt)^1024`; MILP chỉ dùng làm nhãn oracle. Bảng là nhóm headline COBYLA p2 của v2 và COBYLA p1/p2 của v1.
-Nguồn số: [groups.json](data/reference_results/phase7_hard/n36_report/diagnose_20261209T160831889697Z/groups.json); [chi tiết từng run](data/reference_results/phase7_hard/n36_report/diagnose_20261209T160831889697Z/per_run.csv); [hình](figures/n36/diagnose_4host.png).
+Bản cuối (2026-12-11, có seed N37b): [groups.json](data/reference_results/phase7_hard/n36_report/diagnose_20261211T001702494071Z/groups.json); [chi tiết từng run](data/reference_results/phase7_hard/n36_report/diagnose_20261211T001702494071Z/per_run.csv); [hình](figures/n37/diagnose_4host.png). Run chẩn đoán tạm `diagnose_20261209T160831889697Z` và hình `figures/n36/diagnose_4host.png` được giữ nguyên.
 
 | Cỡ | Host | Runs | OK | E | E_tie | S | O trong run trượt | Khuếch đại trung vị | Hit trung bình |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| S21 v2 | 3 | 72 | 59 (81,9%) | 0 | 0 | 13 (18,1%) | 0,0% | 2,83 | 80,6% |
-| S23 v2 | 3 | 72 | 51 (70,8%) | 0 | 0 | 21 (29,2%) | 23,8% | 3,62 | 71,5% |
-| S25 v2 | 4 | 72 | 5 (6,9%) | 9 (12,5%) | 0 | 58 (80,6%) | 47,8% | 1,84 | 6,9% |
-| L3 v2 | 4 | 72 | 13 (18,1%) | 5 (6,9%) | 0 | 54 (75,0%) | 49,2% | 2,85 | 13,6% |
-| L3 v1 | 4 | 48 | 24 (50,0%) | 6 (12,5%) | 0 | 18 (37,5%) | 41,7% | 1,53 | 51,1% |
-| L4 v1 | 4 | 8 | 5 (62,5%) | 0 | 0 | 3 (37,5%) | 100,0% | 1,96 | 89,1% |
+| S21 v2 p2 | 3 | 72 | 59 (81,9%) | 0 | 0 | 13 (18,1%) | 0,0% | 2,83 | 80,6% |
+| S23 v2 p2 | 3 | 72 | 51 (70,8%) | 0 | 0 | 21 (29,2%) | 23,8% | 3,62 | 71,5% |
+| S25 v2 p2 | 4 | 72 | 5 (6,9%) | 9 (12,5%) | 0 | 58 (80,6%) | 47,8% | 1,84 | 6,9% |
+| L3 v2 p2 | 4 | 72 | 13 (18,1%) | 5 (6,9%) | 0 | 54 (75,0%) | 49,2% | 2,85 | 13,6% |
+| L3 v1 p1 | 4 | 72 | 33 (45,8%) | 9 (12,5%) | 0 | 30 (41,7%) | 33,3% | 1,15 | 47,6% |
+| L3 v1 p2 | 4 | 72 | 35 (48,6%) | 9 (12,5%) | 0 | 28 (38,9%) | 51,4% | 3,31 | 54,6% |
+| L4 v1 p1 | 4 | 48 | 20 (41,7%) | 8 (16,7%) | 0 | 20 (41,7%) | 32,1% | 1,36 | 47,7% |
 
-Trong nhóm 4 host, E chiếm 20/153 run trượt (13,1%); S chiếm 133/153 (86,9%); không có E_tie. Ở hai nhóm 3 host, 34 run trượt đều là S. Góc QAOA khuếch đại xác suất tối ưu theo trung vị ở mọi cỡ, nhưng O xuất hiện ở 41,7–100% run trượt của các nhóm 4 host v1 và 47,8–49,2% của S25/L3 v2, so với 0–23,8% ở 3 host. L4 v1 hiện chỉ có 8 run hoàn tất trong nhóm headline; kết luận chỉ mô tả phần này.
+Trong nhóm 4 host, E chiếm 40/230 run trượt (17,4%); S chiếm 190/230 (82,6%); không có E_tie. Ở hai nhóm 3 host, 34 run trượt đều là S. Vậy phần lớn lần trượt ở 4 host là do lấy mẫu: trạng thái tối ưu có năng lượng thấp nhất nhưng 1024 shot không trúng. Khoảng 1/6 là do encoding: một trạng thái không tối ưu có năng lượng thấp hơn. Góc QAOA khuếch đại xác suất tối ưu theo trung vị ở mọi nhóm, nhưng O xuất hiện ở 32,1–51,4% run trượt của các nhóm 4 host, so với 0–23,8% ở 3 host.

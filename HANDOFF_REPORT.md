@@ -1,6 +1,6 @@
-# BẢN NHÁP 2026-12-09 — Bàn giao báo cáo NT409
+# Bàn giao báo cáo NT409 (bản cuối 2026-12-11)
 
-Tài liệu này chốt cách kể và số liệu đã có tại thời điểm ghi. **Sẽ cập nhật** N37 L4 COBYLA p1: 17 lượt đang chạy tối nay; N37b: seed bổ sung L3 p1/p2 (seed 1–2), L4 p1 (seed 1); và hình chẩn đoán `figures/n36/diagnose_4host.png`. Mốc nhận dự kiến: **2026-12-10 09:00**. Không điền kết quả của các lượt đang chờ. Nguồn trạng thái: `N37_VALIDATION.md`, `tasks/overnight_n37b_plan.md`.
+Tài liệu này chốt cách kể và số liệu cuối. Mọi lượt N37 L4 COBYLA p1 và seed bổ sung N37b (L3 p1/p2 seed 1–2, L4 p1 seed 1) đã chạy xong, không có lượt pending hay failed. Run báo cáo cuối: `data/reference_results/phase7_hard/n36_report/run_20261210T225426028098Z/`; hình cuối trong `figures/n37/`. Run và hình tạm ngày 2026-12-09 (`run_20261209T021504921080Z`, `figures/n36/`) được giữ nguyên để truy vết. Nguồn trạng thái: `N37_VALIDATION.md`, `tasks/overnight_logs_n37b/chain.log`.
 
 ## 1. Bài toán trong 5 dòng
 
@@ -16,7 +16,7 @@ Nguồn định nghĩa: `docs/problem_spec.md`, `docs/qubo_formulation.md`, `CLA
 
 **Điều đã kiểm chứng.** N31 tạo bộ bài có nhãn MILP và mức khó theo mật độ, tương quan CPU/RAM. N32 giảm số bit bằng domain-wall và phạt dung lượng bất cân bằng, nhưng cực tiểu QUBO vẫn có thể sai: L0 sai 4/24 bài. N33 cho thấy QAOA `valid_dw` p2 đạt tỉ lệ quyết định tối ưu 70,8% / 96,7% / 85,8% ở L0/L1/L2; `standard_x` p2 là 46,7% / 81,7% / 77,5%. Đây là kết quả mô phỏng, không phải lợi thế lượng tử. N33c so đúng luật chọn nghiệm có năng lượng thấp nhất sau 1.024 mẫu: `sample_valid_dw` đạt 67,77% / 90,50% / 77,54%; chênh lệch QAOA `valid_dw` p2 là +3,06 / +6,17 / +8,30 điểm phần trăm. Xác suất **một shot** trúng nghiệm tối ưu của QAOA không tăng nhất quán so với p=0. Nguồn: `N31_VALIDATION.md`, `N32_VALIDATION.md`, `N33_VALIDATION.md`, `N33c_VALIDATION.md`.
 
-**Chỗ QAOA thua.** Trên N33c, nhóm không bẫy có FF/BFD tốt nhất đạt 100,0% ở cả L0–L2, còn QAOA lần lượt 60,0% / 98,7% / 96,0%. Ở ρ=0,75, p=0 đạt 99,4%, QAOA 95,8%. N36 là phép kiểm tra trên bài và seed mới: giả thuyết QAOA hơn FF/BFD trên nhóm tương quan nghịch **không đạt**; QAOA kém FF/BFD rõ trên nhóm tương quan cùng chiều. N37 L4 hiện thiếu 17 lượt COBYLA p1, nên không so trực tiếp tỉ lệ từ 7 bài hoàn thành với đối chứng trên 24 bài. Nguồn: `N33c_VALIDATION.md`, `N36_VALIDATION.md`, `N37_VALIDATION.md`.
+**Chỗ QAOA thua.** Trên N33c, nhóm không bẫy có FF/BFD tốt nhất đạt 100,0% ở cả L0–L2, còn QAOA lần lượt 60,0% / 98,7% / 96,0%. Ở ρ=0,75, p=0 đạt 99,4%, QAOA 95,8%. N36 là phép kiểm tra trên bài và seed mới: giả thuyết QAOA hơn FF/BFD trên nhóm tương quan nghịch **không đạt**; QAOA kém FF/BFD rõ trên nhóm tương quan cùng chiều. Ở N37 L4 10×4, QAOA COBYLA p1 đạt 41,7%, thấp hơn FF/BFD tốt nhất (75,0%) và RL tốt nhất (68,1%); không bài nào QAOA hơn FF/BFD (0/14/10). Nguồn: `N33c_VALIDATION.md`, `N36_VALIDATION.md`, `N37_VALIDATION.md`.
 
 **Giới hạn quy mô.** N34 đo Q-DW-UP đến L2 (8 task × 3 host, 19 qubit); L3 cần 28 qubit và bị chặn bởi trần protocol 27 qubit / 4 GiB. N36/N37 dùng mô phỏng cổ điển chính xác trong không gian con domain-wall để xét bài lớn hơn; không phải chạy phần cứng lượng tử. Nguồn: `N34_VALIDATION.md`, `N36_README_FIRST.md`, `N37_README_FIRST.md`.
 
@@ -31,19 +31,23 @@ Nguồn định nghĩa: `docs/problem_spec.md`, `docs/qubo_formulation.md`, `CLA
 
 Nguồn bảng: `N36_VALIDATION.md`; `data/reference_results/phase7_hard/n36_report/run_20261209T021504921080Z/hypotheses.json`. H2 có chênh lệch trung bình dương nhưng số bài thắng ít hơn số bài thua, nên kiểm định dấu không đạt.
 
-**N37 — số tạm thời, tỉ lệ quyết định tối ưu.** Mỗi cấp có 24 bài; riêng L4 COBYLA p1 chỉ tính trên 7 bài hoàn thành.
+**N37 — số cuối, tỉ lệ quyết định tối ưu.** Mỗi cấp có 24 bài. COBYLA lấy trung bình seed theo bài: L3 có 3 seed, L4 p1 có 2 seed.
 
 | Phương pháp | L3 8×4 | L4 10×4 |
 |---|---:|---:|
-| COBYLA p1 | 58,3% (24/24) | 57,1% (7/24; 17 sẽ cập nhật) |
-| COBYLA p2 | 41,7% (24/24) | Chưa chạy |
+| COBYLA p1 | 45,8% (3 seed) | 41,7% (2 seed) |
+| COBYLA p2 | 48,6% (3 seed) | Không chạy |
 | Góc chuyển p1 / p2 | 50,0% / 37,5% | 41,7% / 37,5% |
 | FF / BFD | 58,3% / 54,2% | 62,5% / 70,8% |
+| FF/BFD tốt nhất theo bài | 75,0% | 75,0% |
+| RL tốt nhất theo bài | 66,7% | 68,1% |
 | MILP | 100,0% | 100,0% |
 | p=0, K=1024 | 41,3% | 38,7% |
 | Linear Q / DQN / PPO | 55,6% / 58,3% / 51,4% | 48,6% / 61,1% / 55,6% |
 
-Nguồn bảng: `N37_VALIDATION.md`; `data/reference_results/phase7_hard/n36_report/run_20261209T021504921080Z/summary.json`. N37b thêm seed và hình chẩn đoán 4 host: **sẽ cập nhật**.
+Nguồn bảng: `N37_VALIDATION.md`; `data/reference_results/phase7_hard/n36_report/run_20261210T225426028098Z/summary.json` (mục `n37`). So sánh theo bài (mô tả, kiểm định dấu hai phía): L3 QAOA thua FF/BFD 3/13/8 (p=0,23), thua RL 4/12/8 (p=0,39); L3 p1 so với p2 6/11/7 (p=1,0). L4 QAOA p1 thua FF/BFD 0/14/10 (p=0,002), thua RL 1/12/11 (p=0,006).
+
+**Vì sao QAOA thua ở 4 host.** Trong 230 run trượt ở các nhóm 4 host, 82,6% là lỗi lấy mẫu (trạng thái tối ưu có năng lượng thấp nhất nhưng 1024 shot không trúng), 17,4% là lỗi encoding (trạng thái không tối ưu có năng lượng thấp hơn). Ở 3 host, mọi run trượt là lỗi lấy mẫu. Nguồn: `N36_VALIDATION.md`, mục chẩn đoán; `figures/n37/diagnose_4host.png`.
 
 ## 3. Mạch trình bày đề xuất
 
@@ -61,10 +65,10 @@ Mỗi dòng là một slide; giữ lời nói ở cột thông điệp, dùng h�
 | 8 | QAOA, cổ điển và RL | So cùng bộ test, nhìn cả chất lượng lẫn thời gian. | `figures/n33/pareto.png`, `figures/n33/gap_ecdf.png` |
 | 9 | Baseline lấy mẫu | So đúng luật chọn mẫu năng lượng thấp; lợi ích p=0 không thể bỏ qua. | `figures/n33c/sampling_baseline.png` |
 | 10 | Tín hiệu khám phá N33c | QAOA có vẻ hữu ích ở một số ô; đây là giả thuyết cho N36. | `figures/n33c/where_qaoa_helps.png` |
-| 11 | Kiểm định N36 | H1/H2/H4 không đạt, H3 đạt trên bài mới. | `figures/n36/hypotheses.png`, `figures/n36/heatmap_vs_classic.png` |
-| 12 | Bài lớn N37 | L3/L4: p2 chưa hơn p1; L4 COBYLA p1 còn chờ. | `figures/n36/n37_large.png` |
-| 13 | Chi phí và giới hạn | Trần mô phỏng N34; nêu rõ phép mô phỏng không gian con cho N36. | `figures/n34/tractability.png`, `figures/n36/resources.png` |
-| 14 | Kết luận và việc tiếp theo | Không có chứng cứ lợi thế lượng tử; cập nhật N37/N37b và chẩn đoán nguyên nhân 4 host. | `figures/n36/diagnose_4host.png` (**sẽ cập nhật**) |
+| 11 | Kiểm định N36 | H1/H2/H4 không đạt, H3 đạt trên bài mới. | `figures/n37/hypotheses.png`, `figures/n37/heatmap_vs_classic.png` |
+| 12 | Bài lớn N37 | L3: p2 không hơn p1, QAOA dưới FF/BFD và RL. L4: QAOA thua rõ. | `figures/n37/n37_large.png` |
+| 13 | Chi phí và giới hạn | Trần mô phỏng N34; nêu rõ phép mô phỏng không gian con cho N36. | `figures/n34/tractability.png`, `figures/n37/resources.png` |
+| 14 | Kết luận và việc tiếp theo | Không có chứng cứ lợi thế lượng tử. Ở 4 host, QAOA trượt chủ yếu do lấy mẫu, khoảng 1/6 do encoding. | `figures/n37/diagnose_4host.png` |
 
 ## 4. Mục lục hình
 
@@ -147,9 +151,11 @@ Nguồn bảng N34: `figures/n34/figure_manifest.json`, `N34_VALIDATION.md`; mã
 | `figures/n36/heatmap_vs_classic.png` | N36; dọc là cỡ bài, ngang là ρ/tương quan; màu PuOr quanh 0 là QAOA trừ FF/BFD hoặc p=0. | 11: “Có ô QAOA thua rõ đối chứng.” | Không chọn ô đẹp thay cho kết quả H1–H4. |
 | `figures/n36/transfer_vs_cobyla.png` | N36; ngang là cỡ bài và p, dọc là tỉ lệ tối ưu; màu so góc chuyển với COBYLA. | 12: “Góc chuyển không thay được kiểm tra trên bài đích.” | Không gọi góc chuyển là tối ưu lại. |
 | `figures/n36/resources.png` | N36/N37; ngang là qubit, dọc log là thời gian/RSS; màu và đường theo mode/p, vạch đỏ là ngân sách RAM. | 13: “Chi phí tăng khi lên bài lớn.” | Không so trực tiếp với thời gian phần cứng lượng tử. |
-| `figures/n36/n37_large.png` | N37; hai ô L3/L4, dọc là tỉ lệ tối ưu, màu theo họ phương pháp; C=COBYLA, T=góc chuyển. | 12: “L4 COBYLA p1 mới có một phần kết quả.” | Không đọc cột L4 p1 như mẫu đủ; cột p2 chưa chạy. |
+| `figures/n36/n37_large.png` | N37; hai ô L3/L4, dọc là tỉ lệ tối ưu, màu theo họ phương pháp; C=COBYLA, T=góc chuyển. | 12: “Ở L4, QAOA thấp hơn rõ FF/BFD và RL.” | L4 p2 không chạy; không suy ra xu hướng theo p ở L4. |
 
-Nguồn bảng N36/N37: `figures/n36/figure_manifest.json`, `N36_VALIDATION.md`, `N37_VALIDATION.md`; mã vẽ `experiments/hard2_report.py`. `figures/n36/diagnose_4host.png`: **sẽ cập nhật**, chưa nằm trong manifest hiện tại.
+| `figures/n37/diagnose_4host.png` | Chẩn đoán; mỗi nhóm cỡ/p là một cột, chia OK / E (encoding) / S (lấy mẫu); kèm tỉ lệ O và khuếch đại. | 14: “Ở 4 host, đa số lần trượt là do lấy mẫu, không phải encoding.” | Không nói encoding không có lỗi: E vẫn chiếm 17,4% run trượt. |
+
+Các hình trên dùng bản cuối trong `figures/n37/` (cùng tên file); bản tạm trong `figures/n36/` giữ nguyên. Hash hình cuối nằm trong `manifest.json` của `n36_report/run_20261210T225426028098Z/` và `n36_report/diagnose_20261211T001702494071Z/`. Nguồn số: `N36_VALIDATION.md`, `N37_VALIDATION.md`; mã vẽ `experiments/hard2_report.py`, `experiments/hard2_diagnose.py`.
 
 ## 5. Bảng số chính và nguồn
 
@@ -162,9 +168,9 @@ Nguồn bảng N36/N37: `figures/n36/figure_manifest.json`, `N36_VALIDATION.md`,
 | N33c | `valid_dw` p2 trừ `sample_valid_dw`, K=1024 | L0 +3,06; L1 +6,17; L2 +8,30 điểm %. |
 | N34 | Q-DW-UP L2 / L3 | 19 qubit chạy được / 28 qubit `BLOCKED_QUBITS` theo guard. |
 | N36 | Kiểm định xác nhận | H1, H2, H4 không đạt; H3 đạt. |
-| N37 | L3 COBYLA p1 / p2; L4 p1 | 58,3% / 41,7%; L4 p1 57,1% trên 7/24 bài, 17 sẽ cập nhật. |
+| N37 | L3 COBYLA p1 / p2; L4 p1 | 45,8% / 48,6% (3 seed); L4 p1 41,7% (2 seed), FF/BFD tốt nhất 75,0%. |
 
-Nguồn bảng: `N31_VALIDATION.md`, `N32_VALIDATION.md`, `N33_VALIDATION.md`, `N33b_VALIDATION.md`, `N33c_VALIDATION.md`, `N34_VALIDATION.md`, `N36_VALIDATION.md`, `N37_VALIDATION.md`; chi tiết N36/N37 tại `data/reference_results/phase7_hard/n36_report/run_20261209T021504921080Z/summary.json`, `hypotheses.json`, `scenarios.csv`.
+Nguồn bảng: `N31_VALIDATION.md`, `N32_VALIDATION.md`, `N33_VALIDATION.md`, `N33b_VALIDATION.md`, `N33c_VALIDATION.md`, `N34_VALIDATION.md`, `N36_VALIDATION.md`, `N37_VALIDATION.md`; chi tiết N36/N37 tại `data/reference_results/phase7_hard/n36_report/run_20261210T225426028098Z/summary.json`, `hypotheses.json`, `scenarios.csv`.
 
 ## 6. Công thức và tài liệu tham khảo
 
@@ -218,9 +224,9 @@ Các CLI báo cáo: `python -m experiments.hard_report`, `python -m experiments.
 
 **Tại sao N34 chặn L3 mà N37 có số L3/L4?** N34 xét statevector/Aer toàn bộ theo guard; N36/N37 mô phỏng chính xác trong không gian con domain-wall rồi đối chiếu Aer trên bài kiểm tra. Hai cách tính tài nguyên khác nhau. Nguồn: `N34_VALIDATION.md`, `N36_README_FIRST.md`.
 
-**Có thể nói p2 luôn tốt hơn p1?** Không. N37 L3 COBYLA p1 58,3%, p2 41,7% trong số hiện có; N33 chỉ cho thấy xu hướng khác trên bài nhỏ. Seed bổ sung N37b: **sẽ cập nhật**. Nguồn: `N33_VALIDATION.md`, `N37_VALIDATION.md`, `tasks/overnight_n37b_plan.md`.
+**Có thể nói p2 luôn tốt hơn p1?** Không. Với 3 seed, N37 L3 COBYLA p1 đạt 45,8%, p2 đạt 48,6%; theo bài 6 thắng/11 hòa/7 thua, p=1,0. Bản tạm 1 seed (58,3% / 41,7%) đảo chiều, nên khác biệt là nhiễu seed. Nguồn: `N33_VALIDATION.md`, `N37_VALIDATION.md`.
 
-**Kết luận về 4 host đã chốt chưa?** Chưa. N37 L4 COBYLA p1 mới hoàn thành 7/24, còn 17 lượt chạy tối nay; hình chẩn đoán nguyên nhân trượt sẽ cập nhật. Không so tỉ lệ 7 bài với đối chứng 24 bài. Nguồn: `N37_VALIDATION.md`, `tasks/overnight_n37b_plan.md`.
+**Kết luận về 4 host đã chốt chưa?** Đã chốt trong phạm vi đã chạy. L4 COBYLA p1 đủ 24 bài × 2 seed và thua FF/BFD 0/14/10. Chẩn đoán: 82,6% run trượt ở 4 host là lỗi lấy mẫu, 17,4% là lỗi encoding. Đây là so sánh mô tả, không phải giả thuyết khóa trước. Nguồn: `N36_VALIDATION.md`, `N37_VALIDATION.md`.
 
 ## 10. Bản đồ thư mục
 
@@ -231,7 +237,7 @@ Các CLI báo cáo: `python -m experiments.hard_report`, `python -m experiments.
 | `notebooks/` | Notebook từng bước; xem đặc biệt N31–N34 dưới dạng chỉ đọc. |
 | `data/instances/`, `data/benchmarks/` | Input nhỏ và bộ benchmark đã khóa. |
 | `data/reference_results/phase7_hard/` | Kết quả thô, protocol, báo cáo N31–N37. |
-| `figures/legacy_restyled/`, `figures/n31/` đến `figures/n36/` | PNG/SVG và `figure_manifest.json`. |
+| `figures/legacy_restyled/`, `figures/n31/` đến `figures/n37/` | PNG/SVG và `figure_manifest.json`. |
 | `docs/`, `NEN_CONG_THUC.md`, `N*_README_FIRST.md`, `N*_VALIDATION.md` | Đặc tả, công thức, cách chạy và kết luận kiểm chứng. |
 | `tests/`, `tasks/` | Test, kế hoạch, script hỗ trợ và lịch N37b. |
 
