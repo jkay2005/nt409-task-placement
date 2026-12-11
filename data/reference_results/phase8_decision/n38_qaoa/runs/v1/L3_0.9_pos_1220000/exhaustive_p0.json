@@ -1,0 +1,63 @@
+{
+  "tier": 1,
+  "benchmark": "v1",
+  "case": "L3_0.9_pos_1220000",
+  "method": "exhaustive",
+  "p": 0,
+  "status": "done",
+  "seeds": {
+    "all": {
+      "found": true,
+      "k": 4,
+      "subset": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "hosts": 4,
+      "placement": [
+        "h2",
+        "h0",
+        "h1",
+        "h3",
+        "h1",
+        "h3",
+        "h3",
+        "h0"
+      ],
+      "attempts": [
+        {
+          "k": 4,
+          "subset": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "found": true,
+          "code": 15826,
+          "used": 4
+        }
+      ]
+    }
+  },
+  "diagnostics": [
+    {
+      "k": 4,
+      "subset": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "states": 65536,
+      "feasible_states": 54,
+      "ground_feasible": true,
+      "false_minimum": false
+    }
+  ],
+  "time_s": 0.030865799999446608,
+  "peak_rss_mb": 182.99609375,
+  "attempt": 1
+}

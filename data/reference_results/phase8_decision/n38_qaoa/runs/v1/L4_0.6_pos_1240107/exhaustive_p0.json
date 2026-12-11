@@ -1,0 +1,111 @@
+{
+  "tier": 1,
+  "benchmark": "v1",
+  "case": "L4_0.6_pos_1240107",
+  "method": "exhaustive",
+  "p": 0,
+  "status": "done",
+  "seeds": {
+    "all": {
+      "found": true,
+      "k": 3,
+      "subset": [
+        0,
+        1,
+        3
+      ],
+      "hosts": 3,
+      "placement": [
+        "h1",
+        "h3",
+        "h3",
+        "h1",
+        "h3",
+        "h1",
+        "h0",
+        "h0",
+        "h0",
+        "h0"
+      ],
+      "attempts": [
+        {
+          "k": 3,
+          "subset": [
+            0,
+            1,
+            3
+          ],
+          "found": true,
+          "code": 457,
+          "used": 3
+        }
+      ]
+    }
+  },
+  "diagnostics": [
+    {
+      "k": 3,
+      "subset": [
+        0,
+        1,
+        3
+      ],
+      "states": 59049,
+      "feasible_states": 14100,
+      "ground_feasible": true,
+      "false_minimum": false
+    },
+    {
+      "k": 3,
+      "subset": [
+        0,
+        1,
+        2
+      ],
+      "states": 59049,
+      "feasible_states": 8304,
+      "ground_feasible": true,
+      "false_minimum": false
+    },
+    {
+      "k": 3,
+      "subset": [
+        0,
+        2,
+        3
+      ],
+      "states": 59049,
+      "feasible_states": 7531,
+      "ground_feasible": true,
+      "false_minimum": false
+    },
+    {
+      "k": 3,
+      "subset": [
+        1,
+        2,
+        3
+      ],
+      "states": 59049,
+      "feasible_states": 5007,
+      "ground_feasible": true,
+      "false_minimum": false
+    },
+    {
+      "k": 4,
+      "subset": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "states": 1048576,
+      "feasible_states": 406282,
+      "ground_feasible": true,
+      "false_minimum": false
+    }
+  ],
+  "time_s": 0.6493899000015517,
+  "peak_rss_mb": 202.7734375,
+  "attempt": 1
+}

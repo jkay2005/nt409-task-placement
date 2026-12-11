@@ -1,0 +1,35 @@
+{
+  "H1": {
+    "n": 96,
+    "win": 62,
+    "tie": 31,
+    "loss": 3,
+    "ours_mean": 0.6597222222222222,
+    "theirs_mean": 0.25,
+    "p": 1.2421162189080182e-15,
+    "passed": true,
+    "statement": "N38 QAOA p1 optimal rate > N36/N37 valid_dw COBYLA p1 (per_case.csv qaoa_p1)"
+  },
+  "H2": {
+    "n": 96,
+    "win": 18,
+    "tie": 61,
+    "loss": 17,
+    "ours_mean": 0.6597222222222222,
+    "theirs_mean": 0.6423611111111112,
+    "p": 0.5000000000000001,
+    "passed": false,
+    "statement": "N38 QAOA p1 optimal rate > N38 p=0 sampler in the same search loop"
+  },
+  "H3": {
+    "n": 96,
+    "win": 29,
+    "tie": 47,
+    "loss": 20,
+    "ours_mean": 0.6597222222222222,
+    "theirs_mean": 0.5833333333333334,
+    "p": 0.12643486508380164,
+    "passed": false,
+    "statement": "N38 QAOA p1 optimal rate > max(FF, BFD) (per_case.csv best_ffbfd)"
+  }
+}

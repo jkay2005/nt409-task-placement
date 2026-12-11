@@ -1,0 +1,62 @@
+{
+  "tier": 1,
+  "benchmark": "v2",
+  "case": "S25_0.9_anti_5080032",
+  "method": "exhaustive",
+  "p": 0,
+  "status": "done",
+  "seeds": {
+    "all": {
+      "found": true,
+      "k": 4,
+      "subset": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "hosts": 4,
+      "placement": [
+        "h2",
+        "h3",
+        "h1",
+        "h0",
+        "h1",
+        "h2",
+        "h3"
+      ],
+      "attempts": [
+        {
+          "k": 4,
+          "subset": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "found": true,
+          "code": 14622,
+          "used": 4
+        }
+      ]
+    }
+  },
+  "diagnostics": [
+    {
+      "k": 4,
+      "subset": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "states": 16384,
+      "feasible_states": 3,
+      "ground_feasible": true,
+      "false_minimum": false
+    }
+  ],
+  "time_s": 0.0069304999997257255,
+  "peak_rss_mb": 164.22265625,
+  "attempt": 1
+}
