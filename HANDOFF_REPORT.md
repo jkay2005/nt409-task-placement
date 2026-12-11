@@ -71,6 +71,8 @@ H1 thay đổi hai thứ cùng lúc: cách đặt bài toán và luật nhận n
 
 Đây là kết quả QAOA đầu tiên của dự án được xác nhận trên dữ liệu mới. Mẫu kết quả lặp lại đúng N38: p1 không hơn p=0 (14/72/10, p=0,27), p2 hơn p1 (26/65/5). Đóng góp riêng của QAOA là H1, khoảng +10 điểm phần trăm, rõ nhất ở nhóm ρ cao (S25: 62,5% so với p=0 43,1%; L3H: 47,2% so với 36,1%). Nguồn: `N39_VALIDATION.md`, `data/reference_results/phase8_decision/n39_qaoa/`.
 
+**N39b — cân ngân sách shot.** QAOA p2 (71,5%) tương đương lấy mẫu ngẫu nhiên p=0 với khoảng 2.048 shot, tức gấp đôi 1.024 shot (p=0 khi đó đạt 71,3%). Khi tính cả các lần đánh giá COBYLA vào ngân sách, p=0 cùng ngân sách đạt 97,1% với S = 100 shot mỗi lần đánh giá (QAOA thắng/hòa/thua 15/42/39), và 100% với S = 1.024. Vậy H1 của N39 chỉ đúng khi chưa tính chi phí huấn luyện góc. Nguồn: `N39b_VALIDATION.md`, `data/reference_results/phase8_decision/n39b_budget/`.
+
 ## 3. Mạch trình bày đề xuất
 
 Mỗi dòng là một slide; giữ lời nói ở cột thông điệp, dùng hình để chỉ vào bằng chứng. Đường dẫn hình đối chiếu qua `figures/*/figure_manifest.json`.
@@ -93,7 +95,8 @@ Mỗi dòng là một slide; giữ lời nói ở cột thông điệp, dùng h�
 | 14 | Chẩn đoán 4 host | Ở 4 host, QAOA trượt chủ yếu do lấy mẫu, khoảng 1/6 do encoding. Đây là lý do đổi cách đặt bài toán. | `figures/n37/diagnose_4host.png` |
 | 15 | N38: bài toán quyết định | Vòng lặp tăng k từ LB, QAOA chỉ kiểm khả thi. Duyệt hết khớp MILP 96/96. H1 đạt, nhưng mức tăng chủ yếu từ vòng lặp; p1 ngang p=0. | Bảng N38 ở mục 2 (chưa có hình). |
 | 16 | N39: xác nhận trên bài mới | p2 khóa trước: hơn p=0, FF/BFD và RL trên 96 bài mới. | Bảng N39 ở mục 2 (chưa có hình). |
-| 17 | Kết luận và việc tiếp theo | Không có lợi thế lượng tử. Trong vòng lặp quyết định, QAOA p2 tăng khoảng 10 điểm so với lấy mẫu ngẫu nhiên; p1 thì không. So với FF/BFD/RL là so hai quy trình khác chi phí. | Không cần hình. |
+| 17 | Cân ngân sách (N39b) | QAOA p2 tương đương p=0 với gấp đôi shot; tính cả chi phí COBYLA thì p=0 thắng. | Bảng N39b ở mục 2. |
+| 18 | Kết luận và việc tiếp theo | Không có lợi thế lượng tử. Cách đặt bài toán quyết định giúp mọi bộ lấy mẫu; QAOA p2 khuếch đại khoảng ×2 ở cùng số shot cuối, nhưng không bù được chi phí huấn luyện góc. Câu hỏi mở: góc chuyển và xu hướng theo cỡ bài. | Không cần hình. |
 
 ## 4. Mục lục hình
 
@@ -333,6 +336,7 @@ Bảng và hình trên dùng bản cuối trong `figures/n37/`; bản tạm cùn
 | N37 | L3 COBYLA p1 / p2; L4 p1 | 45,8% / 48,6% (3 seed); L4 p1 41,7% (2 seed), FF/BFD tốt nhất 75,0%. |
 | N38 | 96 bài 4 host cũ: p=0 / QAOA p1 / QAOA p2 / QAOA p1 cũ | 64,2% / 66,0% / 76,4% / 25,0%; H1 đạt, H2 và H3 không đạt. |
 | N39 | 96 bài 4 host mới: p=0 / QAOA p1 / QAOA p2 / FF/BFD / RL | 61,5% / 62,2% / 71,5% / 56,3% / 50,0%; H1, H2, H3 đạt. |
+| N39b | p=0 theo K shot: 1.024 / 2.048 / 16.384; cùng ngân sách S=100 | 61,3% / 71,3% / 95,7%; p=0 cùng ngân sách 97,1%, QAOA p2 thua 15/42/39. |
 
 Nguồn bảng: `N31_VALIDATION.md`, `N32_VALIDATION.md`, `N33_VALIDATION.md`, `N33b_VALIDATION.md`, `N33c_VALIDATION.md`, `N34_VALIDATION.md`, `N36_VALIDATION.md`, `N37_VALIDATION.md`; chi tiết N36/N37 tại `data/reference_results/phase7_hard/n36_report/run_20261210T225426028098Z/summary.json`, `hypotheses.json`, `scenarios.csv`.
 
@@ -395,7 +399,7 @@ Các CLI báo cáo: `python -m experiments.hard_report`, `python -m experiments.
 
 **Kết luận về 4 host đã chốt chưa?** Đã chốt trong phạm vi đã chạy. L4 COBYLA p1 đủ 24 bài × 2 seed và thua FF/BFD 0/14/10. Chẩn đoán: 82,6% run trượt ở 4 host là lỗi lấy mẫu, 17,4% là lỗi encoding. Đây là so sánh mô tả, không phải giả thuyết khóa trước. Nguồn: `N36_VALIDATION.md`, `N37_VALIDATION.md`.
 
-**N38/N39 có chứng minh QAOA tốt hơn FF/BFD không?** Không theo nghĩa thuật toán cùng chi phí. N39 cho thấy quy trình "vòng lặp quyết định + QAOA p2" đạt tỉ lệ tối ưu cao hơn FF/BFD và RL trên bài mới. Nhưng chính vòng lặp với lấy mẫu ngẫu nhiên đã vượt FF/BFD. Phần QAOA thêm vào là khoảng +10 điểm so với p=0 (H1 N39). Nguồn: `N39_VALIDATION.md`.
+**N38/N39 có chứng minh QAOA tốt hơn FF/BFD không?** Không theo nghĩa thuật toán cùng chi phí. N39 cho thấy quy trình "vòng lặp quyết định + QAOA p2" đạt tỉ lệ tối ưu cao hơn FF/BFD và RL trên bài mới. Nhưng chính vòng lặp với lấy mẫu ngẫu nhiên đã vượt FF/BFD. Phần QAOA thêm vào là khoảng +10 điểm so với p=0 ở cùng 1024 shot cuối (H1 N39). Khi tính cả chi phí COBYLA, phần này mất: N39b cho thấy p=0 cùng ngân sách đạt 97–100%. Nguồn: `N39_VALIDATION.md`, `N39b_VALIDATION.md`.
 
 **Đổi cách đặt bài toán có làm mất nghiệm tối ưu không?** Không. Với bộ giải duyệt hết, vòng lặp tăng k từ LB và thử mọi tập k host đủ dung lượng cho đúng số host MILP trên 96/96 bài. Lý do: LB ≤ OPT, bước lọc chỉ bỏ tập không thể chứa nghiệm, và ở k = OPT luôn có ít nhất một tập khả thi. Nguồn: `N38_VALIDATION.md`.
 

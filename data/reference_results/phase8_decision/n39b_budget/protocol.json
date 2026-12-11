@@ -1,0 +1,39 @@
+{
+  "status": "FROZEN",
+  "created_utc": "2026-12-11T09:26:38.887141+00:00",
+  "step": "N39b",
+  "question": "does QAOA p2 beat the p=0 sampler when p=0 gets the same total shot budget?",
+  "source": "N39 runs (exhaustive diagnostics, qaoa_p2, p0); no new simulation",
+  "p0_rate": "exact: 1 - prod over size-OPT subsets of (1 - feasible fraction)^K",
+  "qaoa_budget": "S * nfev_total + 1024 * mean attempts per seed; S in shots_per_evaluation",
+  "shots_per_evaluation": [
+    100,
+    1024
+  ],
+  "grid": [
+    1024,
+    2048,
+    4096,
+    8192,
+    16384,
+    32768,
+    65536,
+    131072,
+    262144,
+    524288,
+    1048576
+  ],
+  "decision": "paired one-sided sign test, QAOA p2 > p=0 at matched budget, alpha 0.05, per S; break-even K = smallest grid K where mean p=0 rate >= QAOA p2 mean rate",
+  "input_sha256": {
+    "data/reference_results/phase8_decision/n39_qaoa/hypotheses.json": "fdccee3c24b282abf80a382553e610ffd3c65db887d5423196288ce90f4340d5",
+    "data/reference_results/phase8_decision/n39_qaoa/ledger.json": "76174ff130a25897352103eb33bb5d1c6b6871297514dfb5b77686856a91e231",
+    "data/reference_results/phase8_decision/n39_qaoa/manifest.json": "325ab1fefb5827f81dd8528f2c06a08a713de90f91f8dbb2a5ef287da999da6c",
+    "data/reference_results/phase8_decision/n39_qaoa/protocol.json": "3a7df1523d9c582232888967b264c199308584ec556b1e1a53e722f871308614",
+    "data/reference_results/phase8_decision/n39_qaoa/summary.json": "e943af2705e6f3fdb1e434132e1b9b7fa8a18616ae48041e858c937c8318814b",
+    "data/benchmarks/nt409_hard_v3/labels.json": "24b348dff3f826fb67378c30218aec616c0b218143ed43bce0f7b99b15000bbc"
+  },
+  "source_sha256": {
+    "experiments/hard5/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/hard5/budget.py": "a10afc91869002292f09ae18cf1da27dba8de40263310e581f24982a0abe73f2"
+  }
+}
