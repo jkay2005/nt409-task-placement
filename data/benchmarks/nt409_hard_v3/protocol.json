@@ -1,0 +1,199 @@
+{
+  "status": "FROZEN",
+  "created_utc": "2026-12-11T08:02:20.807879+00:00",
+  "step": "N39",
+  "generator": "n31_v2",
+  "groups": {
+    "S25": {
+      "shape": [
+        7,
+        4
+      ],
+      "rho_targets": [
+        0.9,
+        0.95
+      ],
+      "per_cell": 6
+    },
+    "L3H": {
+      "shape": [
+        8,
+        4
+      ],
+      "rho_targets": [
+        0.9,
+        0.95
+      ],
+      "per_cell": 6
+    },
+    "L3": {
+      "shape": [
+        8,
+        4
+      ],
+      "rho_targets": [
+        0.6,
+        0.75,
+        0.9
+      ],
+      "per_cell": 4
+    },
+    "L4": {
+      "shape": [
+        10,
+        4
+      ],
+      "rho_targets": [
+        0.6,
+        0.75,
+        0.9
+      ],
+      "per_cell": 4
+    }
+  },
+  "correlations": [
+    "anti",
+    "pos"
+  ],
+  "seed_start": 9000000,
+  "cell_seed_stride": 10000,
+  "acceptance": "N31 diversity rule, not identical to any v1/v2 case, MILP optimal within 30 s",
+  "counts": {
+    "S25_0.9_anti": {
+      "accepted": 6,
+      "first_seed": 9000000,
+      "rejected": {
+        "diversity": 4,
+        "infeasible": 23
+      }
+    },
+    "S25_0.9_pos": {
+      "accepted": 6,
+      "first_seed": 9010000,
+      "rejected": {
+        "infeasible": 2
+      }
+    },
+    "S25_0.95_anti": {
+      "accepted": 6,
+      "first_seed": 9020000,
+      "rejected": {
+        "infeasible": 2485,
+        "diversity": 276
+      }
+    },
+    "S25_0.95_pos": {
+      "accepted": 6,
+      "first_seed": 9030000,
+      "rejected": {
+        "diversity": 7,
+        "infeasible": 15
+      }
+    },
+    "L3H_0.9_anti": {
+      "accepted": 6,
+      "first_seed": 9040000,
+      "rejected": {
+        "infeasible": 3
+      }
+    },
+    "L3H_0.9_pos": {
+      "accepted": 6,
+      "first_seed": 9050000,
+      "rejected": {}
+    },
+    "L3H_0.95_anti": {
+      "accepted": 6,
+      "first_seed": 9060000,
+      "rejected": {
+        "infeasible": 14,
+        "diversity": 1
+      }
+    },
+    "L3H_0.95_pos": {
+      "accepted": 6,
+      "first_seed": 9070000,
+      "rejected": {
+        "infeasible": 5
+      }
+    },
+    "L3_0.6_anti": {
+      "accepted": 4,
+      "first_seed": 9080000,
+      "rejected": {
+        "diversity": 1
+      }
+    },
+    "L3_0.6_pos": {
+      "accepted": 4,
+      "first_seed": 9090000,
+      "rejected": {}
+    },
+    "L3_0.75_anti": {
+      "accepted": 4,
+      "first_seed": 9100000,
+      "rejected": {}
+    },
+    "L3_0.75_pos": {
+      "accepted": 4,
+      "first_seed": 9110000,
+      "rejected": {
+        "diversity": 1
+      }
+    },
+    "L3_0.9_anti": {
+      "accepted": 4,
+      "first_seed": 9120000,
+      "rejected": {}
+    },
+    "L3_0.9_pos": {
+      "accepted": 4,
+      "first_seed": 9130000,
+      "rejected": {}
+    },
+    "L4_0.6_anti": {
+      "accepted": 4,
+      "first_seed": 9140000,
+      "rejected": {
+        "diversity": 19
+      }
+    },
+    "L4_0.6_pos": {
+      "accepted": 4,
+      "first_seed": 9150000,
+      "rejected": {
+        "diversity": 180
+      }
+    },
+    "L4_0.75_anti": {
+      "accepted": 4,
+      "first_seed": 9160000,
+      "rejected": {
+        "diversity": 12
+      }
+    },
+    "L4_0.75_pos": {
+      "accepted": 4,
+      "first_seed": 9170000,
+      "rejected": {
+        "diversity": 37
+      }
+    },
+    "L4_0.9_anti": {
+      "accepted": 4,
+      "first_seed": 9180000,
+      "rejected": {
+        "infeasible": 1,
+        "diversity": 4
+      }
+    },
+    "L4_0.9_pos": {
+      "accepted": 4,
+      "first_seed": 9190000,
+      "rejected": {
+        "diversity": 8
+      }
+    }
+  },
+  "runtime_seconds": 13.891257999999652
+}
