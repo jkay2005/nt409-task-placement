@@ -47,6 +47,8 @@ Nguồn bảng: `N36_VALIDATION.md`; `data/reference_results/phase7_hard/n36_rep
 
 Nguồn bảng: `N37_VALIDATION.md`; `data/reference_results/phase7_hard/n36_report/run_20261210T225426028098Z/summary.json` (mục `n37`). So sánh theo bài (mô tả, kiểm định dấu hai phía): L3 QAOA thua FF/BFD 3/13/8 (p=0,23), thua RL 4/12/8 (p=0,39); L3 p1 so với p2 6/11/7 (p=1,0). L4 QAOA p1 thua FF/BFD 0/14/10 (p=0,002), thua RL 1/12/11 (p=0,006).
 
+**Hướng B (B1, branch `feat/b-knapsack`) — lấp từng host bằng knapsack.** Mỗi bước, một mạch QAOA ≤10 qubit chọn tập task cho một host; vòng lặp lấp host theo dung lượng giảm dần. Cấu hình chọn trên 88 bài dev: α=4, p1, 1024 shot; protocol commit trước khi chạy test. Trên 96 bài 4 host của N36/N37: B-QAOA 79,2%, B-exact 81,3%, B-p0 81,3%, FF/BFD tốt nhất 58,3%, RL tốt nhất 50,0%, QAOA trực tiếp N36 p1 25,0%. Giả thuyết khóa trước (dấu một phía, Holm): H1 B-QAOA > B-p0 **không đạt** (0/2/94); H2 > FF/BFD **đạt** (30/10/56, p Holm 0,0022); H3 > RL **đạt** (47/13/36, p Holm 1,8e-5). Lợi thế đến từ cách chia bài cổ điển, không phải từ QAOA: B-exact và B-p0 bằng nhau, QAOA ở 1024 shot không thắng p0 bài nào. Hạn chế: vòng lặp tham lam để 17/96 bài `NOT_PLACED`; năng lượng QUBO và tiêu chí chọn shot lệch nhau (QAOA kém B-exact ở 2 bài). Nguồn: `B1_VALIDATION.md`, `data/reference_results/phase8_knapsack_b/`.
+
 **Vì sao QAOA thua ở 4 host.** Trong 230 run trượt ở các nhóm 4 host, 82,6% là lỗi lấy mẫu (trạng thái tối ưu có năng lượng thấp nhất nhưng 1024 shot không trúng), 17,4% là lỗi encoding (trạng thái không tối ưu có năng lượng thấp hơn). Ở 3 host, mọi run trượt là lỗi lấy mẫu. Nguồn: `N36_VALIDATION.md`, mục chẩn đoán; `figures/n37/diagnose_4host.png`.
 
 ## 3. Mạch trình bày đề xuất
@@ -306,6 +308,7 @@ Bảng và hình trên dùng bản cuối trong `figures/n37/`; bản tạm cùn
 | N34 | Q-DW-UP L2 / L3 | 19 qubit chạy được / 28 qubit `BLOCKED_QUBITS` theo guard. |
 | N36 | Kiểm định xác nhận | H1, H2, H4 không đạt; H3 đạt. |
 | N37 | L3 COBYLA p1 / p2; L4 p1 | 45,8% / 48,6% (3 seed); L4 p1 41,7% (2 seed), FF/BFD tốt nhất 75,0%. |
+| B1 | 96 bài 4 host: B-QAOA / B-exact / FF-BFD tốt nhất / RL tốt nhất | 79,2% / 81,3% / 58,3% / 50,0%; H1 không đạt, H2 và H3 đạt. |
 
 Nguồn bảng: `N31_VALIDATION.md`, `N32_VALIDATION.md`, `N33_VALIDATION.md`, `N33b_VALIDATION.md`, `N33c_VALIDATION.md`, `N34_VALIDATION.md`, `N36_VALIDATION.md`, `N37_VALIDATION.md`; chi tiết N36/N37 tại `data/reference_results/phase7_hard/n36_report/run_20261210T225426028098Z/summary.json`, `hypotheses.json`, `scenarios.csv`.
 
@@ -346,6 +349,7 @@ Các CLI báo cáo: `python -m experiments.hard_report`, `python -m experiments.
 - Góc chuyển dùng bài nguồn ρ=0,6/0,75; không thể gọi là tối ưu trực tiếp trên bài đích. S25 chỉ nhận 24/2727 bản sinh. Nguồn: `N36_VALIDATION.md`, `N37_VALIDATION.md`.
 - N34 guard 27 qubit / 4 GiB là giới hạn protocol và máy; N37 dùng phép mô phỏng khác. Nguồn: `N34_VALIDATION.md`, `N37_README_FIRST.md`.
 - Không tuyên bố lợi thế lượng tử, tốc độ lượng tử, hay hơn hẳn FF/BFD/RL. Nguồn kết quả: `N36_VALIDATION.md`, `N37_VALIDATION.md`.
+- B1 hơn FF/BFD và RL nhờ cách chia bài cổ điển; B-exact đạt bằng B-p0 và cao hơn B-QAOA. Không được trình bày B1 như bằng chứng QAOA có đóng góp. Cấu hình (p1, 1024 shot) do người dùng chọn sau khi xem bảng dev, với lý do ghi trong `config_selection.json`; trên dev, QAOA chỉ hơn p0 ở 16 shot với p3. Shot huấn luyện COBYLA không được tính (kỳ vọng chính xác). Nguồn: `B1_VALIDATION.md`.
 
 ## 9. Câu hỏi thường gặp từ hội đồng
 
@@ -374,6 +378,7 @@ Các CLI báo cáo: `python -m experiments.hard_report`, `python -m experiments.
 | `notebooks/` | Notebook từng bước; xem đặc biệt N31–N34 dưới dạng chỉ đọc. |
 | `data/instances/`, `data/benchmarks/` | Input nhỏ và bộ benchmark đã khóa. |
 | `data/reference_results/phase7_hard/` | Kết quả thô, protocol, báo cáo N31–N37. |
+| `experiments/knapsack_b/`, `data/reference_results/phase8_knapsack_b/` | Mã, protocol và kết quả hướng B (B1); xem `B1_README_FIRST.md`. |
 | `figures/legacy_restyled/`, `figures/n31/` đến `figures/n37/` | PNG/SVG và `figure_manifest.json`. |
 | `docs/`, `NEN_CONG_THUC.md`, `N*_README_FIRST.md`, `N*_VALIDATION.md` | Đặc tả, công thức, cách chạy và kết luận kiểm chứng. |
 | `tests/`, `tasks/` | Test, kế hoạch, script hỗ trợ và lịch N37b. |

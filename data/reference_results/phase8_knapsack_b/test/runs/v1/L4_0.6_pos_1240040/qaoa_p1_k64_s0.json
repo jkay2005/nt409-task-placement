@@ -1,0 +1,116 @@
+{
+  "benchmark": "v1",
+  "case": "L4_0.6_pos_1240040",
+  "method": "qaoa",
+  "p": 1,
+  "seed": 0,
+  "shots": 64,
+  "status": "done",
+  "placement": [
+    0,
+    3,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    3,
+    1
+  ],
+  "hosts": 3,
+  "unplaced": [],
+  "fallbacks": 0,
+  "nfev": 171,
+  "total_shots": 192,
+  "steps": [
+    {
+      "host": 0,
+      "k": 10,
+      "nfev": 57,
+      "shots": 64,
+      "point": [
+        1.3687224717248978,
+        0.24817147817490015
+      ],
+      "optimizer_stop": {
+        "status": 0,
+        "success": true,
+        "message": "Return from COBYLA because the trust region radius reaches its lower bound.",
+        "nfev": 57
+      },
+      "expected_energy": -1.0372238051494889,
+      "first_energy": 3.462532636717394,
+      "p_feasible": 0.14483742866787555,
+      "feasible_shots": 12,
+      "source": "sample",
+      "chosen": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "fill": 1.9166666666666667,
+      "exact_fill": 2.0
+    },
+    {
+      "host": 1,
+      "k": 6,
+      "nfev": 61,
+      "shots": 64,
+      "point": [
+        1.9370750138313717,
+        1.1032487542854956
+      ],
+      "optimizer_stop": {
+        "status": 0,
+        "success": true,
+        "message": "Return from COBYLA because the trust region radius reaches its lower bound.",
+        "nfev": 61
+      },
+      "expected_energy": -0.5597181882081829,
+      "first_energy": 2.300861081908643,
+      "p_feasible": 0.608755552791216,
+      "feasible_shots": 42,
+      "source": "sample",
+      "chosen": [
+        5,
+        6,
+        7,
+        9
+      ],
+      "fill": 2.0,
+      "exact_fill": 2.0
+    },
+    {
+      "host": 3,
+      "k": 2,
+      "nfev": 53,
+      "shots": 64,
+      "point": [
+        0.776959280279202,
+        2.5397075621358223
+      ],
+      "optimizer_stop": {
+        "status": 0,
+        "success": true,
+        "message": "Return from COBYLA because the trust region radius reaches its lower bound.",
+        "nfev": 53
+      },
+      "expected_energy": -1.1345954310774138,
+      "first_energy": 0.9222363874092888,
+      "p_feasible": 0.9585217424080869,
+      "feasible_shots": 62,
+      "source": "sample",
+      "chosen": [
+        1,
+        8
+      ],
+      "fill": 0.696969696969697,
+      "exact_fill": 0.696969696969697
+    }
+  ],
+  "outcome": "PLACED",
+  "time_s": 0.12175919999936013,
+  "attempt": 1
+}

@@ -1,0 +1,136 @@
+{
+  "benchmark": "v2",
+  "case": "S25_0.95_pos_5110016",
+  "method": "qaoa",
+  "p": 1,
+  "seed": 0,
+  "shots": 1024,
+  "status": "done",
+  "placement": [
+    2,
+    3,
+    0,
+    3,
+    1,
+    -1,
+    1
+  ],
+  "hosts": null,
+  "unplaced": [
+    5
+  ],
+  "fallbacks": 0,
+  "nfev": 235,
+  "total_shots": 4096,
+  "steps": [
+    {
+      "host": 1,
+      "k": 7,
+      "nfev": 89,
+      "shots": 1024,
+      "point": [
+        1.8639866759331492,
+        4.233957156248084
+      ],
+      "optimizer_stop": {
+        "status": 0,
+        "success": true,
+        "message": "Return from COBYLA because the trust region radius reaches its lower bound.",
+        "nfev": 89
+      },
+      "expected_energy": -0.1022035420945227,
+      "first_energy": 2.3598942619783516,
+      "p_feasible": 0.13282629080146166,
+      "feasible_shots": 144,
+      "source": "sample",
+      "chosen": [
+        4,
+        6
+      ],
+      "fill": 2.0,
+      "exact_fill": 2.0
+    },
+    {
+      "host": 3,
+      "k": 5,
+      "nfev": 51,
+      "shots": 1024,
+      "point": [
+        1.753785809515969,
+        1.634256056044372
+      ],
+      "optimizer_stop": {
+        "status": 0,
+        "success": true,
+        "message": "Return from COBYLA because the trust region radius reaches its lower bound.",
+        "nfev": 51
+      },
+      "expected_energy": -0.07261244701151298,
+      "first_energy": 1.4288471074695182,
+      "p_feasible": 0.32012090917995567,
+      "feasible_shots": 323,
+      "source": "sample",
+      "chosen": [
+        1,
+        3
+      ],
+      "fill": 2.0,
+      "exact_fill": 2.0
+    },
+    {
+      "host": 0,
+      "k": 3,
+      "nfev": 43,
+      "shots": 1024,
+      "point": [
+        1.27426825147323,
+        0.40121209753287296
+      ],
+      "optimizer_stop": {
+        "status": 0,
+        "success": true,
+        "message": "Return from COBYLA because the trust region radius reaches its lower bound.",
+        "nfev": 43
+      },
+      "expected_energy": -0.7042686565158901,
+      "first_energy": 1.3470838415865551,
+      "p_feasible": 0.6176163422875132,
+      "feasible_shots": 627,
+      "source": "sample",
+      "chosen": [
+        2
+      ],
+      "fill": 1.45,
+      "exact_fill": 1.45
+    },
+    {
+      "host": 2,
+      "k": 2,
+      "nfev": 52,
+      "shots": 1024,
+      "point": [
+        2.40155480751614,
+        2.858585719857277
+      ],
+      "optimizer_stop": {
+        "status": 0,
+        "success": true,
+        "message": "Return from COBYLA because the trust region radius reaches its lower bound.",
+        "nfev": 52
+      },
+      "expected_energy": -0.758514850204658,
+      "first_energy": 0.9259825413427971,
+      "p_feasible": 0.29562861053174383,
+      "feasible_shots": 306,
+      "source": "sample",
+      "chosen": [
+        0
+      ],
+      "fill": 1.225,
+      "exact_fill": 1.225
+    }
+  ],
+  "outcome": "NOT_PLACED",
+  "time_s": 0.15398539999932837,
+  "attempt": 1
+}

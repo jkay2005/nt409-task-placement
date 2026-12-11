@@ -80,6 +80,10 @@ Giới hạn cần nói từ đầu: lấp tham lam theo từng host không đ�
 - **Q5**: test 96 bài, dev 88 bài như mục 4 (đã kiểm: không trùng id hay nội dung; nhãn MILP có cho cả hai).
 - **Q6**: chỉ số = tỉ lệ đạt số host MILP mỗi bài, trung bình 3 seed (0, 1, 2). H1: B-QAOA > B-p0 (1024 shot). H2: B-QAOA > max(FF, BFD). H3: B-QAOA > RL tốt nhất. Kiểm định dấu một phía theo cặp bài, bỏ cặp hòa, α = 0,05, hiệu chỉnh Holm cho 3 giả thuyết. B-exact và B-p0 ngân sách lớn (`1024·(1+maxiter)` shot mỗi bước) chỉ báo cáo mô tả.
 
+### Trạng thái (2026-12-11)
+
+Bước 1–6 xong. α=4 (dev), người dùng chọn p1/1024 shot, protocol test commit `372f359`, test chạy một lần. H1 không đạt, H2 và H3 đạt. Chi tiết: `B1_README_FIRST.md`, `B1_VALIDATION.md`. Việc mở: giảm tham lam của vòng lặp (17/96 bài `NOT_PLACED`), khớp năng lượng QUBO với tiêu chí chọn shot, đối chiếu A với B, hướng lai A+B.
+
 ## 7. Các bước
 
 1. Hỏi và chốt Q1–Q6 với người dùng.
