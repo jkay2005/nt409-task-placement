@@ -73,6 +73,8 @@ H1 thay đổi hai thứ cùng lúc: cách đặt bài toán và luật nhận n
 
 **N39b — cân ngân sách shot.** QAOA p2 (71,5%) tương đương lấy mẫu ngẫu nhiên p=0 với khoảng 2.048 shot, tức gấp đôi 1.024 shot (p=0 khi đó đạt 71,3%). Khi tính cả các lần đánh giá COBYLA vào ngân sách, p=0 cùng ngân sách đạt 97,1% với S = 100 shot mỗi lần đánh giá (QAOA thắng/hòa/thua 15/42/39), và 100% với S = 1.024. Vậy H1 của N39 chỉ đúng khi chưa tính chi phí huấn luyện góc. Nguồn: `N39b_VALIDATION.md`, `data/reference_results/phase8_decision/n39b_budget/`.
 
+**N39c (thử nghiệm) — góc chuyển.** Một bộ góc p2 được chọn từ các góc COBYLA của N38 theo năng lượng trung bình, không dùng nhãn. Bộ góc này được dùng cố định trên 96 bài N39, không huấn luyện trên bài đích, nên chi phí trên bài đích chỉ là 1024 shot, bằng p=0. Kết quả: 69,8% so với p=0 61,5% (25/62/9, p = 0,0045, mô tả) và COBYLA 71,5% (13/69/14). Khuếch đại xác suất shot khả thi có trung vị ×1,93. Đây là hiệu quả mẫu khoảng ×2, chưa khóa giả thuyết, và nguồn với đích cùng một họ bài. Nguồn: `N39c_VALIDATION.md`, `data/reference_results/phase8_decision/n39c_transfer/`.
+
 ## 3. Mạch trình bày đề xuất
 
 Mỗi dòng là một slide; giữ lời nói ở cột thông điệp, dùng hình để chỉ vào bằng chứng. Đường dẫn hình đối chiếu qua `figures/*/figure_manifest.json`.
@@ -96,7 +98,8 @@ Mỗi dòng là một slide; giữ lời nói ở cột thông điệp, dùng h�
 | 15 | N38: bài toán quyết định | Vòng lặp tăng k từ LB, QAOA chỉ kiểm khả thi. Duyệt hết khớp MILP 96/96. H1 đạt, nhưng mức tăng chủ yếu từ vòng lặp; p1 ngang p=0. | Bảng N38 ở mục 2 (chưa có hình). |
 | 16 | N39: xác nhận trên bài mới | p2 khóa trước: hơn p=0, FF/BFD và RL trên 96 bài mới. | Bảng N39 ở mục 2 (chưa có hình). |
 | 17 | Cân ngân sách (N39b) | QAOA p2 tương đương p=0 với gấp đôi shot; tính cả chi phí COBYLA thì p=0 thắng. | Bảng N39b ở mục 2. |
-| 18 | Kết luận và việc tiếp theo | Không có lợi thế lượng tử. Cách đặt bài toán quyết định giúp mọi bộ lấy mẫu; QAOA p2 khuếch đại khoảng ×2 ở cùng số shot cuối, nhưng không bù được chi phí huấn luyện góc. Câu hỏi mở: góc chuyển và xu hướng theo cỡ bài. | Không cần hình. |
+| 18 | Góc chuyển (N39c, thử nghiệm) | Không huấn luyện trên bài đích mà vẫn hơn p=0 ở cùng 1024 shot, gần bằng COBYLA. | Bảng N39c ở mục 2. |
+| 19 | Kết luận và việc tiếp theo | Không có lợi thế lượng tử. Cách đặt bài toán quyết định giúp mọi bộ lấy mẫu. QAOA p2 khuếch đại khoảng ×2; với góc chuyển, mức này đạt được ở cùng chi phí trên bài đích. Câu hỏi mở: khuếch đại có tăng theo cỡ bài không; hướng B (phân rã knapsack). | Không cần hình. |
 
 ## 4. Mục lục hình
 
@@ -337,6 +340,7 @@ Bảng và hình trên dùng bản cuối trong `figures/n37/`; bản tạm cùn
 | N38 | 96 bài 4 host cũ: p=0 / QAOA p1 / QAOA p2 / QAOA p1 cũ | 64,2% / 66,0% / 76,4% / 25,0%; H1 đạt, H2 và H3 không đạt. |
 | N39 | 96 bài 4 host mới: p=0 / QAOA p1 / QAOA p2 / FF/BFD / RL | 61,5% / 62,2% / 71,5% / 56,3% / 50,0%; H1, H2, H3 đạt. |
 | N39b | p=0 theo K shot: 1.024 / 2.048 / 16.384; cùng ngân sách S=100 | 61,3% / 71,3% / 95,7%; p=0 cùng ngân sách 97,1%, QAOA p2 thua 15/42/39. |
+| N39c (thử nghiệm) | Góc chuyển / p=0 / COBYLA, cùng 1024 shot cuối | 69,8% / 61,5% / 71,5%; so với p=0 thắng/hòa/thua 25/62/9. |
 
 Nguồn bảng: `N31_VALIDATION.md`, `N32_VALIDATION.md`, `N33_VALIDATION.md`, `N33b_VALIDATION.md`, `N33c_VALIDATION.md`, `N34_VALIDATION.md`, `N36_VALIDATION.md`, `N37_VALIDATION.md`; chi tiết N36/N37 tại `data/reference_results/phase7_hard/n36_report/run_20261210T225426028098Z/summary.json`, `hypotheses.json`, `scenarios.csv`.
 

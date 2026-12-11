@@ -1,0 +1,17 @@
+{
+  "status": "FROZEN",
+  "created_utc": "2026-12-11T09:44:17.934121+00:00",
+  "step": "N39c (trial)",
+  "question": "QAOA p2 with transferred angles vs p=0 at the same 1024 final shots",
+  "source": "N38 COBYLA p2 points; choose lowest mean scaled expected energy on the N38 cases (first subset the loop tries); no labels",
+  "target": "N39 cases, same search loop, seeds 0..2, 1024 shots",
+  "exploratory": true,
+  "input_sha256": {
+    "data/reference_results/phase8_decision/n38_qaoa/protocol.json": "571a4469164daef294f98830b51ad1110f4bd891e7dbd459666df2c3bab6ceb3",
+    "data/reference_results/phase8_decision/n39_qaoa/protocol.json": "3a7df1523d9c582232888967b264c199308584ec556b1e1a53e722f871308614"
+  },
+  "source_sha256": {
+    "experiments/hard6/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/hard6/transfer.py": "427dfb2cf516f54c0a4d17b552f7d0fa4eb7a1f598b7c4932e5357d83aefda5a"
+  }
+}
