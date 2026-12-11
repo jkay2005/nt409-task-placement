@@ -1,0 +1,113 @@
+{
+  "tier": 2,
+  "benchmark": "v3",
+  "case": "L3H_0.9_pos_9050003",
+  "method": "p0",
+  "p": 0,
+  "status": "done",
+  "seeds": {
+    "0": {
+      "found": false,
+      "k": null,
+      "subset": null,
+      "hosts": null,
+      "placement": null,
+      "attempts": [
+        {
+          "k": 4,
+          "subset": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "found": false,
+          "feasible_shots": 0,
+          "p_feasible": 0.0015869140625
+        }
+      ]
+    },
+    "1": {
+      "found": true,
+      "k": 4,
+      "subset": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "hosts": 4,
+      "placement": [
+        "h0",
+        "h1",
+        "h2",
+        "h1",
+        "h3",
+        "h2",
+        "h3",
+        "h3"
+      ],
+      "attempts": [
+        {
+          "k": 4,
+          "subset": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "found": true,
+          "feasible_shots": 3,
+          "p_feasible": 0.0015869140625,
+          "code": 64356,
+          "used": 4,
+          "energy": -1.831637077849199
+        }
+      ]
+    },
+    "2": {
+      "found": true,
+      "k": 4,
+      "subset": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "hosts": 4,
+      "placement": [
+        "h0",
+        "h3",
+        "h1",
+        "h1",
+        "h3",
+        "h2",
+        "h2",
+        "h0"
+      ],
+      "attempts": [
+        {
+          "k": 4,
+          "subset": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "found": true,
+          "feasible_shots": 2,
+          "p_feasible": 0.0015869140625,
+          "code": 11100,
+          "used": 4,
+          "energy": -2.194846954392409
+        }
+      ]
+    }
+  },
+  "training": {},
+  "qaoa_runs": 0,
+  "nfev_total": 0,
+  "time_s": 0.03835199999957695,
+  "peak_rss_mb": 202.5703125,
+  "attempt": 1
+}

@@ -1,0 +1,136 @@
+{
+  "tier": 2,
+  "benchmark": "v3",
+  "case": "L4_0.9_pos_9190011",
+  "method": "p0",
+  "p": 0,
+  "status": "done",
+  "seeds": {
+    "0": {
+      "found": true,
+      "k": 4,
+      "subset": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "hosts": 4,
+      "placement": [
+        "h3",
+        "h1",
+        "h0",
+        "h0",
+        "h2",
+        "h3",
+        "h3",
+        "h2",
+        "h1",
+        "h2"
+      ],
+      "attempts": [
+        {
+          "k": 4,
+          "subset": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "found": true,
+          "feasible_shots": 3,
+          "p_feasible": 0.0027923583984375,
+          "code": 638471,
+          "used": 4,
+          "energy": -2.2839302112029385
+        }
+      ]
+    },
+    "1": {
+      "found": true,
+      "k": 4,
+      "subset": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "hosts": 4,
+      "placement": [
+        "h0",
+        "h3",
+        "h1",
+        "h0",
+        "h1",
+        "h3",
+        "h3",
+        "h0",
+        "h2",
+        "h2"
+      ],
+      "attempts": [
+        {
+          "k": 4,
+          "subset": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "found": true,
+          "feasible_shots": 4,
+          "p_feasible": 0.0027923583984375,
+          "code": 671004,
+          "used": 4,
+          "energy": -2.420073461891644
+        }
+      ]
+    },
+    "2": {
+      "found": true,
+      "k": 4,
+      "subset": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "hosts": 4,
+      "placement": [
+        "h0",
+        "h2",
+        "h1",
+        "h3",
+        "h0",
+        "h1",
+        "h3",
+        "h0",
+        "h2",
+        "h1"
+      ],
+      "attempts": [
+        {
+          "k": 4,
+          "subset": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "found": true,
+          "feasible_shots": 2,
+          "p_feasible": 0.0027923583984375,
+          "code": 406744,
+          "used": 4,
+          "energy": -2.2106290174471996
+        }
+      ]
+    }
+  },
+  "training": {},
+  "qaoa_runs": 0,
+  "nfev_total": 0,
+  "time_s": 0.698688199998287,
+  "peak_rss_mb": 202.5703125,
+  "attempt": 1
+}

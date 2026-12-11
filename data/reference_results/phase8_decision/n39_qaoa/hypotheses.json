@@ -1,0 +1,35 @@
+{
+  "H1": {
+    "n": 96,
+    "win": 29,
+    "tie": 60,
+    "loss": 7,
+    "ours_mean": 0.7152777777777777,
+    "theirs_mean": 0.6145833333333334,
+    "p": 0.00015627557877451181,
+    "passed": true,
+    "statement": "N39 QAOA p2 optimal rate > p=0 sampler in the same search loop"
+  },
+  "H2": {
+    "n": 96,
+    "win": 27,
+    "tie": 60,
+    "loss": 9,
+    "ours_mean": 0.7152777777777777,
+    "theirs_mean": 0.5625,
+    "p": 0.001966586511116475,
+    "passed": true,
+    "statement": "N39 QAOA p2 optimal rate > max(FF, BFD)"
+  },
+  "H3": {
+    "n": 96,
+    "win": 46,
+    "tie": 42,
+    "loss": 8,
+    "ours_mean": 0.7152777777777777,
+    "theirs_mean": 0.5,
+    "p": 6.92167748672645e-08,
+    "passed": true,
+    "statement": "N39 QAOA p2 optimal rate > best RL per case: max(DQN, PPO mean over seeds 70-72)"
+  }
+}

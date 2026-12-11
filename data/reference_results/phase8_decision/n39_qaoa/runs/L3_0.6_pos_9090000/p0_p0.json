@@ -1,0 +1,124 @@
+{
+  "tier": 2,
+  "benchmark": "v3",
+  "case": "L3_0.6_pos_9090000",
+  "method": "p0",
+  "p": 0,
+  "status": "done",
+  "seeds": {
+    "0": {
+      "found": true,
+      "k": 3,
+      "subset": [
+        1,
+        2,
+        3
+      ],
+      "hosts": 3,
+      "placement": [
+        "h2",
+        "h3",
+        "h1",
+        "h3",
+        "h2",
+        "h1",
+        "h3",
+        "h2"
+      ],
+      "attempts": [
+        {
+          "k": 3,
+          "subset": [
+            1,
+            2,
+            3
+          ],
+          "found": true,
+          "feasible_shots": 268,
+          "p_feasible": 0.26017375400091414,
+          "code": 3787,
+          "used": 3,
+          "energy": -2.9358677685950414
+        }
+      ]
+    },
+    "1": {
+      "found": true,
+      "k": 3,
+      "subset": [
+        1,
+        2,
+        3
+      ],
+      "hosts": 3,
+      "placement": [
+        "h2",
+        "h2",
+        "h3",
+        "h1",
+        "h2",
+        "h1",
+        "h3",
+        "h1"
+      ],
+      "attempts": [
+        {
+          "k": 3,
+          "subset": [
+            1,
+            2,
+            3
+          ],
+          "found": true,
+          "feasible_shots": 296,
+          "p_feasible": 0.26017375400091414,
+          "code": 1561,
+          "used": 3,
+          "energy": -2.9358677685950414
+        }
+      ]
+    },
+    "2": {
+      "found": true,
+      "k": 3,
+      "subset": [
+        1,
+        2,
+        3
+      ],
+      "hosts": 3,
+      "placement": [
+        "h2",
+        "h3",
+        "h1",
+        "h3",
+        "h3",
+        "h2",
+        "h1",
+        "h2"
+      ],
+      "attempts": [
+        {
+          "k": 3,
+          "subset": [
+            1,
+            2,
+            3
+          ],
+          "found": true,
+          "feasible_shots": 244,
+          "p_feasible": 0.26017375400091414,
+          "code": 2653,
+          "used": 3,
+          "energy": -2.9358677685950414
+        }
+      ]
+    }
+  },
+  "training": {},
+  "qaoa_runs": 0,
+  "nfev_total": 0,
+  "time_s": 0.007041400000161957,
+  "peak_rss_mb": 202.5703125,
+  "attempt": 1
+}

@@ -1,0 +1,65 @@
+{
+  "tier": 1,
+  "benchmark": "v3",
+  "case": "L4_0.9_anti_9180008",
+  "method": "exhaustive",
+  "p": 0,
+  "status": "done",
+  "seeds": {
+    "all": {
+      "found": true,
+      "k": 4,
+      "subset": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "hosts": 4,
+      "placement": [
+        "h1",
+        "h2",
+        "h1",
+        "h3",
+        "h2",
+        "h0",
+        "h0",
+        "h3",
+        "h2",
+        "h1"
+      ],
+      "attempts": [
+        {
+          "k": 4,
+          "subset": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "found": true,
+          "code": 443097,
+          "used": 4
+        }
+      ]
+    }
+  },
+  "diagnostics": [
+    {
+      "k": 4,
+      "subset": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "states": 1048576,
+      "feasible_states": 48,
+      "ground_feasible": false,
+      "false_minimum": true
+    }
+  ],
+  "time_s": 0.6777954000026511,
+  "peak_rss_mb": 202.5703125,
+  "attempt": 1
+}

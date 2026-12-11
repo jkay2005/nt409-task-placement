@@ -1,0 +1,136 @@
+{
+  "tier": 4,
+  "benchmark": "v3",
+  "case": "L3H_0.95_pos_9070007",
+  "method": "qaoa",
+  "p": 1,
+  "status": "done",
+  "seeds": {
+    "0": {
+      "found": false,
+      "k": null,
+      "subset": null,
+      "hosts": null,
+      "placement": null,
+      "attempts": [
+        {
+          "k": 4,
+          "subset": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "found": false,
+          "feasible_shots": 0,
+          "p_feasible": 0.00019902887887397107
+        }
+      ]
+    },
+    "1": {
+      "found": false,
+      "k": null,
+      "subset": null,
+      "hosts": null,
+      "placement": null,
+      "attempts": [
+        {
+          "k": 4,
+          "subset": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "found": false,
+          "feasible_shots": 0,
+          "p_feasible": 0.00019902887887397107
+        }
+      ]
+    },
+    "2": {
+      "found": false,
+      "k": null,
+      "subset": null,
+      "hosts": null,
+      "placement": null,
+      "attempts": [
+        {
+          "k": 4,
+          "subset": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "found": false,
+          "feasible_shots": 0,
+          "p_feasible": 0.00019902887887397107
+        }
+      ]
+    }
+  },
+  "training": {
+    "0-1-2-3": {
+      "point": [
+        1.5681164266293797,
+        1.719876537869589
+      ],
+      "nfev": 33,
+      "scaled_energy": -4.033991871940775,
+      "optimizer_stop": {
+        "status": 0,
+        "success": true,
+        "message": "Return from COBYLA because the trust region radius reaches its lower bound.",
+        "nfev": 33
+      },
+      "history": [
+        -3.0548553512698327,
+        -3.7138613448438096,
+        -3.81928114413184,
+        -2.847550417964839,
+        -2.848865231221886,
+        -4.03278578295759,
+        -3.8545824399617454,
+        -4.031923047418858,
+        -3.9873371030250824,
+        -4.01069978150857,
+        -4.018181443275295,
+        -4.033844344745582,
+        -4.0307142859774,
+        -4.033857363838451,
+        -4.033075010851502,
+        -4.033940234308896,
+        -4.033349699426332,
+        -4.033937631777767,
+        -4.033901021708297,
+        -4.033985648717168,
+        -4.03398699468369,
+        -4.033986850852442,
+        -4.033981969891954,
+        -4.0339917558074605,
+        -4.0339894594820125,
+        -4.033991411496631,
+        -4.033991565110907,
+        -4.03399185042919,
+        -4.033991799783462,
+        -4.033991836950646,
+        -4.03399180731122,
+        -4.033991871940775,
+        -4.03399181799826
+      ],
+      "qubits": 24,
+      "scaling": {
+        "method": "max_abs",
+        "scale": 22.827777777777776,
+        "raw_max_abs_coefficient": 22.827777777777776,
+        "execution_max_abs_coefficient": 1.0
+      }
+    }
+  },
+  "qaoa_runs": 1,
+  "nfev_total": 33,
+  "time_s": 0.28959709999980987,
+  "peak_rss_mb": 248.66796875,
+  "attempt": 1
+}

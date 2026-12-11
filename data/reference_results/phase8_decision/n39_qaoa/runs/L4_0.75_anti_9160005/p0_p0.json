@@ -1,0 +1,130 @@
+{
+  "tier": 2,
+  "benchmark": "v3",
+  "case": "L4_0.75_anti_9160005",
+  "method": "p0",
+  "p": 0,
+  "status": "done",
+  "seeds": {
+    "0": {
+      "found": true,
+      "k": 3,
+      "subset": [
+        0,
+        1,
+        2
+      ],
+      "hosts": 3,
+      "placement": [
+        "h1",
+        "h1",
+        "h0",
+        "h2",
+        "h2",
+        "h1",
+        "h0",
+        "h2",
+        "h0",
+        "h0"
+      ],
+      "attempts": [
+        {
+          "k": 3,
+          "subset": [
+            0,
+            1,
+            2
+          ],
+          "found": true,
+          "feasible_shots": 3,
+          "p_feasible": 0.0014733526393334356,
+          "code": 4837,
+          "used": 3,
+          "energy": -0.6725206611570249
+        }
+      ]
+    },
+    "1": {
+      "found": true,
+      "k": 3,
+      "subset": [
+        0,
+        1,
+        2
+      ],
+      "hosts": 3,
+      "placement": [
+        "h2",
+        "h2",
+        "h1",
+        "h1",
+        "h0",
+        "h0",
+        "h1",
+        "h0",
+        "h0",
+        "h2"
+      ],
+      "attempts": [
+        {
+          "k": 3,
+          "subset": [
+            0,
+            1,
+            2
+          ],
+          "found": true,
+          "feasible_shots": 3,
+          "p_feasible": 0.0014733526393334356,
+          "code": 40139,
+          "used": 3,
+          "energy": -0.695
+        }
+      ]
+    },
+    "2": {
+      "found": true,
+      "k": 3,
+      "subset": [
+        0,
+        1,
+        2
+      ],
+      "hosts": 3,
+      "placement": [
+        "h0",
+        "h2",
+        "h0",
+        "h1",
+        "h2",
+        "h0",
+        "h1",
+        "h0",
+        "h1",
+        "h2"
+      ],
+      "attempts": [
+        {
+          "k": 3,
+          "subset": [
+            0,
+            1,
+            2
+          ],
+          "found": true,
+          "feasible_shots": 2,
+          "p_feasible": 0.0014733526393334356,
+          "code": 46851,
+          "used": 3,
+          "energy": -0.6725206611570249
+        }
+      ]
+    }
+  },
+  "training": {},
+  "qaoa_runs": 0,
+  "nfev_total": 0,
+  "time_s": 0.0430954000003112,
+  "peak_rss_mb": 202.5703125,
+  "attempt": 1
+}
