@@ -1,0 +1,112 @@
+{
+  "benchmark": "v1",
+  "case": "L3_0.6_anti_2190002",
+  "method": "qaoa",
+  "p": 1,
+  "seed": 1,
+  "shots": 16,
+  "status": "done",
+  "placement": [
+    2,
+    0,
+    2,
+    2,
+    0,
+    1,
+    1,
+    0
+  ],
+  "hosts": 3,
+  "unplaced": [],
+  "fallbacks": 0,
+  "nfev": 176,
+  "total_shots": 48,
+  "steps": [
+    {
+      "host": 2,
+      "k": 8,
+      "nfev": 55,
+      "shots": 16,
+      "point": [
+        1.7898320496957556,
+        1.949497256908386
+      ],
+      "optimizer_stop": {
+        "status": 0,
+        "success": true,
+        "message": "Return from COBYLA because the trust region radius reaches its lower bound.",
+        "nfev": 55
+      },
+      "expected_energy": -0.2808442804542993,
+      "first_energy": 2.524805562796501,
+      "p_feasible": 0.24896653945450972,
+      "feasible_shots": 5,
+      "source": "sample",
+      "chosen": [
+        0,
+        2,
+        3
+      ],
+      "fill": 1.722222222222222,
+      "exact_fill": 1.7499999999999998
+    },
+    {
+      "host": 0,
+      "k": 5,
+      "nfev": 75,
+      "shots": 16,
+      "point": [
+        1.5659590996502033,
+        1.7445879655368535
+      ],
+      "optimizer_stop": {
+        "status": 0,
+        "success": true,
+        "message": "Return from COBYLA because the trust region radius reaches its lower bound.",
+        "nfev": 75
+      },
+      "expected_energy": -0.00022654241345881898,
+      "first_energy": 2.030192470338495,
+      "p_feasible": 0.7492769416135601,
+      "feasible_shots": 12,
+      "source": "sample",
+      "chosen": [
+        1,
+        4,
+        7
+      ],
+      "fill": 1.784090909090909,
+      "exact_fill": 1.784090909090909
+    },
+    {
+      "host": 1,
+      "k": 2,
+      "nfev": 46,
+      "shots": 16,
+      "point": [
+        0.7795766473506505,
+        2.391318059832317
+      ],
+      "optimizer_stop": {
+        "status": 0,
+        "success": true,
+        "message": "Return from COBYLA because the trust region radius reaches its lower bound.",
+        "nfev": 46
+      },
+      "expected_energy": -1.4479602842292252,
+      "first_energy": 1.0823104342324117,
+      "p_feasible": 0.9191257671837761,
+      "feasible_shots": 15,
+      "source": "sample",
+      "chosen": [
+        5,
+        6
+      ],
+      "fill": 1.125,
+      "exact_fill": 1.125
+    }
+  ],
+  "outcome": "PLACED",
+  "time_s": 0.12409630000001926,
+  "attempt": 1
+}

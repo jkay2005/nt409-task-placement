@@ -1,0 +1,76 @@
+{
+  "benchmark": "v1",
+  "case": "L3_0.6_pos_2180003",
+  "method": "p0",
+  "p": null,
+  "seed": 1,
+  "shots": 64,
+  "status": "done",
+  "placement": [
+    1,
+    2,
+    2,
+    2,
+    1,
+    0,
+    0,
+    2
+  ],
+  "hosts": 3,
+  "unplaced": [],
+  "fallbacks": 0,
+  "nfev": 0,
+  "total_shots": 192,
+  "steps": [
+    {
+      "host": 2,
+      "k": 8,
+      "nfev": 0,
+      "shots": 64,
+      "p_feasible": 0.37890625,
+      "feasible_shots": 22,
+      "source": "sample",
+      "chosen": [
+        1,
+        2,
+        3,
+        7
+      ],
+      "fill": 2.0,
+      "exact_fill": 2.0
+    },
+    {
+      "host": 1,
+      "k": 4,
+      "nfev": 0,
+      "shots": 64,
+      "p_feasible": 0.625,
+      "feasible_shots": 39,
+      "source": "sample",
+      "chosen": [
+        0,
+        4
+      ],
+      "fill": 1.4363636363636365,
+      "exact_fill": 1.4363636363636365
+    },
+    {
+      "host": 0,
+      "k": 2,
+      "nfev": 0,
+      "shots": 64,
+      "p_feasible": 0.75,
+      "feasible_shots": 52,
+      "source": "sample",
+      "chosen": [
+        5,
+        6
+      ],
+      "fill": 1.303030303030303,
+      "exact_fill": 1.303030303030303
+    }
+  ],
+  "outcome": "PLACED",
+  "time_s": 0.0005563999998230429,
+  "attempt": 1
+}

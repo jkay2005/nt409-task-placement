@@ -1,0 +1,112 @@
+{
+  "benchmark": "v1",
+  "case": "L3_0.6_anti_2190006",
+  "method": "qaoa",
+  "p": 1,
+  "seed": 2,
+  "shots": 16,
+  "status": "done",
+  "placement": [
+    0,
+    2,
+    0,
+    1,
+    0,
+    2,
+    2,
+    1
+  ],
+  "hosts": 3,
+  "unplaced": [],
+  "fallbacks": 0,
+  "nfev": 441,
+  "total_shots": 48,
+  "steps": [
+    {
+      "host": 0,
+      "k": 8,
+      "nfev": 200,
+      "shots": 16,
+      "point": [
+        1.5508242699258936,
+        2.049878061527426
+      ],
+      "optimizer_stop": {
+        "status": 3,
+        "success": false,
+        "message": "Return from COBYLA because the objective function has been evaluated MAXFUN times.",
+        "nfev": 200
+      },
+      "expected_energy": -0.005175358870552038,
+      "first_energy": 2.5082734496187253,
+      "p_feasible": 0.3250343686686492,
+      "feasible_shots": 9,
+      "source": "sample",
+      "chosen": [
+        0,
+        2,
+        4
+      ],
+      "fill": 1.6363636363636362,
+      "exact_fill": 1.6363636363636362
+    },
+    {
+      "host": 2,
+      "k": 5,
+      "nfev": 200,
+      "shots": 16,
+      "point": [
+        1.5585151294219595,
+        1.864972346915887
+      ],
+      "optimizer_stop": {
+        "status": 3,
+        "success": false,
+        "message": "Return from COBYLA because the objective function has been evaluated MAXFUN times.",
+        "nfev": 200
+      },
+      "expected_energy": -0.000954552292459887,
+      "first_energy": 2.1066541578639515,
+      "p_feasible": 0.624118785321442,
+      "feasible_shots": 8,
+      "source": "sample",
+      "chosen": [
+        1,
+        5,
+        6
+      ],
+      "fill": 1.6868686868686869,
+      "exact_fill": 1.7777777777777777
+    },
+    {
+      "host": 1,
+      "k": 2,
+      "nfev": 41,
+      "shots": 16,
+      "point": [
+        0.7282884218191439,
+        2.269765928365995
+      ],
+      "optimizer_stop": {
+        "status": 0,
+        "success": true,
+        "message": "Return from COBYLA because the trust region radius reaches its lower bound.",
+        "nfev": 41
+      },
+      "expected_energy": -1.004133978701495,
+      "first_energy": 1.0851371615019634,
+      "p_feasible": 0.8552979743407838,
+      "feasible_shots": 14,
+      "source": "sample",
+      "chosen": [
+        3,
+        7
+      ],
+      "fill": 1.3333333333333335,
+      "exact_fill": 1.3333333333333335
+    }
+  ],
+  "outcome": "PLACED",
+  "time_s": 0.3441107999997257,
+  "attempt": 1
+}

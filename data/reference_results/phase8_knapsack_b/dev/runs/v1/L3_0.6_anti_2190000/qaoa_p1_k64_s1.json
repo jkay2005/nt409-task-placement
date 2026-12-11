@@ -1,0 +1,112 @@
+{
+  "benchmark": "v1",
+  "case": "L3_0.6_anti_2190000",
+  "method": "qaoa",
+  "p": 1,
+  "seed": 1,
+  "shots": 64,
+  "status": "done",
+  "placement": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    3,
+    3,
+    1
+  ],
+  "hosts": 3,
+  "unplaced": [],
+  "fallbacks": 0,
+  "nfev": 316,
+  "total_shots": 192,
+  "steps": [
+    {
+      "host": 1,
+      "k": 8,
+      "nfev": 70,
+      "shots": 64,
+      "point": [
+        1.3755530650916414,
+        0.16754101147214967
+      ],
+      "optimizer_stop": {
+        "status": 0,
+        "success": true,
+        "message": "Return from COBYLA because the trust region radius reaches its lower bound.",
+        "nfev": 70
+      },
+      "expected_energy": -1.4881981954975378,
+      "first_energy": 3.0171373820432636,
+      "p_feasible": 0.06824393794301141,
+      "feasible_shots": 1,
+      "source": "sample",
+      "chosen": [
+        2,
+        4,
+        7
+      ],
+      "fill": 1.727272727272727,
+      "exact_fill": 1.8181818181818181
+    },
+    {
+      "host": 0,
+      "k": 5,
+      "nfev": 200,
+      "shots": 64,
+      "point": [
+        1.5790846230651838,
+        1.8351612698488624
+      ],
+      "optimizer_stop": {
+        "status": 3,
+        "success": false,
+        "message": "Return from COBYLA because the objective function has been evaluated MAXFUN times.",
+        "nfev": 200
+      },
+      "expected_energy": -0.0005432174209673568,
+      "first_energy": 1.9614070591274986,
+      "p_feasible": 0.6261221875458498,
+      "feasible_shots": 44,
+      "source": "sample",
+      "chosen": [
+        0,
+        1,
+        3
+      ],
+      "fill": 1.8333333333333335,
+      "exact_fill": 1.8333333333333335
+    },
+    {
+      "host": 3,
+      "k": 2,
+      "nfev": 46,
+      "shots": 64,
+      "point": [
+        0.7614243272637188,
+        2.2872024866822995
+      ],
+      "optimizer_stop": {
+        "status": 0,
+        "success": true,
+        "message": "Return from COBYLA because the trust region radius reaches its lower bound.",
+        "nfev": 46
+      },
+      "expected_energy": -1.219147824095654,
+      "first_energy": 1.115400755158621,
+      "p_feasible": 0.8681156490513403,
+      "feasible_shots": 58,
+      "source": "sample",
+      "chosen": [
+        5,
+        6
+      ],
+      "fill": 1.1,
+      "exact_fill": 1.1
+    }
+  ],
+  "outcome": "PLACED",
+  "time_s": 0.22061689999964074,
+  "attempt": 1
+}

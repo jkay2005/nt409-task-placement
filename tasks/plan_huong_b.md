@@ -70,6 +70,16 @@ Giới hạn cần nói từ đầu: lấp tham lam theo từng host không đ�
 - **Q5** — Xác nhận bộ test và bộ phát triển ở mục 4.
 - **Q6** — Giả thuyết khóa trước. Gợi ý: B-QAOA hơn B-p=0; B-QAOA hơn max(FF, BFD); B-QAOA hơn RL tốt nhất. Kiểm định dấu một phía theo cặp bài, α = 0,05, n = 96.
 
+### Đã chốt với người dùng (2026-12-11)
+
+- **Q1**: `v_i = α·(cpu_i/C_cpu + ram_i/C_ram)` theo host đang lấp. α chọn trong {2, 3, 4, 5, 6} trên dev bằng duyệt hết 2ⁿ, không cần QAOA. Tiêu chí: tỉ lệ bước (trên quỹ đạo của B-exact) mà ground state QUBO khả thi và có giá trị lấp bằng nghiệm knapsack ràng buộc tối ưu. Hòa thì lấy α nhỏ hơn. Lý do: với `lam1=4, lam2=8`, năng lượng mỗi tài nguyên ≈ `−α(1−g) − 4g + 8g²`, cực tiểu tại `g = (4−α)/16`; α=1 kéo host về lấp ~81%.
+- **Q2**: lấp host theo `cpu/max_cpu + ram/max_ram` giảm dần (max trên các host của bài), hòa thì theo chỉ số host.
+- **Q3**: COBYLA riêng từng bước trên statevector chính xác, maxiter 200, rhobeg 1, tol 1e-4, góc đầu `[0.3]*p + [0.7]*p`, Hamiltonian chia max_abs hệ số Ising. 1024 shot. p chọn trong {1, 2, 3} trên dev theo tỉ lệ đạt MILP trung bình, hòa thì lấy p nhỏ hơn. Ghi nfev.
+- **Q3b — quét shot (chốt sau bước 2)**: mỗi bước có tối đa 2¹⁰ = 1024 trạng thái nên 1024 shot gần như duyệt hết, p0 cũng đạt như B-exact. Dev quét shot ∈ {16, 64, 1024} cho cả p0 và QAOA. Cặp (p, shot) được chọn sau khi xem bảng dev, ghi lý do qua `select-config` (lưu hash `dev/summary.json`). Test chạy đủ 3 mức shot với p đã chọn; giả thuyết chỉ dùng mức shot đã chọn, các mức khác là mô tả.
+- **Q4**: chọn shot khả thi, không rỗng, có tổng `cpu/C_cpu + ram/C_ram` lớn nhất (hòa: chỉ số nhỏ hơn). Không có shot như vậy thì đặt task còn lại lớn nhất (cùng thước đo) vừa với host, ghi `fallback`. Không task nào vừa host thì bỏ qua host đó. Hết host mà còn task thì `NOT_PLACED`. p=0 dùng cùng luật.
+- **Q5**: test 96 bài, dev 88 bài như mục 4 (đã kiểm: không trùng id hay nội dung; nhãn MILP có cho cả hai).
+- **Q6**: chỉ số = tỉ lệ đạt số host MILP mỗi bài, trung bình 3 seed (0, 1, 2). H1: B-QAOA > B-p0 (1024 shot). H2: B-QAOA > max(FF, BFD). H3: B-QAOA > RL tốt nhất. Kiểm định dấu một phía theo cặp bài, bỏ cặp hòa, α = 0,05, hiệu chỉnh Holm cho 3 giả thuyết. B-exact và B-p0 ngân sách lớn (`1024·(1+maxiter)` shot mỗi bước) chỉ báo cáo mô tả.
+
 ## 7. Các bước
 
 1. Hỏi và chốt Q1–Q6 với người dùng.

@@ -1,0 +1,116 @@
+{
+  "benchmark": "v1",
+  "case": "L4_0.75_pos_2260006",
+  "method": "qaoa",
+  "p": 1,
+  "seed": 0,
+  "shots": 64,
+  "status": "done",
+  "placement": [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1
+  ],
+  "hosts": 3,
+  "unplaced": [],
+  "fallbacks": 0,
+  "nfev": 294,
+  "total_shots": 192,
+  "steps": [
+    {
+      "host": 2,
+      "k": 10,
+      "nfev": 200,
+      "shots": 64,
+      "point": [
+        1.5075571566216877,
+        1.051335900319441
+      ],
+      "optimizer_stop": {
+        "status": 3,
+        "success": false,
+        "message": "Return from COBYLA because the objective function has been evaluated MAXFUN times.",
+        "nfev": 200
+      },
+      "expected_energy": -0.043806303408505165,
+      "first_energy": 3.0135286275768864,
+      "p_feasible": 0.2957485996649412,
+      "feasible_shots": 23,
+      "source": "sample",
+      "chosen": [
+        0,
+        1,
+        2
+      ],
+      "fill": 1.916666666666667,
+      "exact_fill": 2.0
+    },
+    {
+      "host": 0,
+      "k": 7,
+      "nfev": 44,
+      "shots": 64,
+      "point": [
+        1.3380149804497492,
+        0.3132129763144089
+      ],
+      "optimizer_stop": {
+        "status": 0,
+        "success": true,
+        "message": "Return from COBYLA because the trust region radius reaches its lower bound.",
+        "nfev": 44
+      },
+      "expected_energy": -0.8239106471564875,
+      "first_energy": 2.258393484882774,
+      "p_feasible": 0.8754881763307033,
+      "feasible_shots": 54,
+      "source": "sample",
+      "chosen": [
+        3,
+        4,
+        5,
+        7
+      ],
+      "fill": 2.0,
+      "exact_fill": 2.0
+    },
+    {
+      "host": 1,
+      "k": 3,
+      "nfev": 50,
+      "shots": 64,
+      "point": [
+        0.5202066074231712,
+        3.383663004427223
+      ],
+      "optimizer_stop": {
+        "status": 0,
+        "success": true,
+        "message": "Return from COBYLA because the trust region radius reaches its lower bound.",
+        "nfev": 50
+      },
+      "expected_energy": -0.218920126502419,
+      "first_energy": 1.0084186287549073,
+      "p_feasible": 0.991694672056992,
+      "feasible_shots": 63,
+      "source": "sample",
+      "chosen": [
+        6,
+        8,
+        9
+      ],
+      "fill": 1.7777777777777777,
+      "exact_fill": 1.7777777777777777
+    }
+  ],
+  "outcome": "PLACED",
+  "time_s": 0.24516700000003766,
+  "attempt": 1
+}

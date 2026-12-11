@@ -1,0 +1,112 @@
+{
+  "benchmark": "v1",
+  "case": "L3_0.6_anti_2190007",
+  "method": "qaoa",
+  "p": 1,
+  "seed": 2,
+  "shots": 1024,
+  "status": "done",
+  "placement": [
+    3,
+    1,
+    3,
+    1,
+    3,
+    0,
+    1,
+    0
+  ],
+  "hosts": 3,
+  "unplaced": [],
+  "fallbacks": 0,
+  "nfev": 274,
+  "total_shots": 3072,
+  "steps": [
+    {
+      "host": 3,
+      "k": 8,
+      "nfev": 30,
+      "shots": 1024,
+      "point": [
+        1.5697428409531966,
+        1.7025968766770252
+      ],
+      "optimizer_stop": {
+        "status": 0,
+        "success": true,
+        "message": "Return from COBYLA because the trust region radius reaches its lower bound.",
+        "nfev": 30
+      },
+      "expected_energy": -1.612258449543158e-05,
+      "first_energy": 2.7739474772393127,
+      "p_feasible": 0.28524001678000493,
+      "feasible_shots": 300,
+      "source": "sample",
+      "chosen": [
+        0,
+        2,
+        4
+      ],
+      "fill": 1.75,
+      "exact_fill": 1.75
+    },
+    {
+      "host": 1,
+      "k": 5,
+      "nfev": 200,
+      "shots": 1024,
+      "point": [
+        1.5540661035362855,
+        1.5369290621897869
+      ],
+      "optimizer_stop": {
+        "status": 3,
+        "success": false,
+        "message": "Return from COBYLA because the objective function has been evaluated MAXFUN times.",
+        "nfev": 200
+      },
+      "expected_energy": -0.002564611194688149,
+      "first_energy": 1.9464827028190084,
+      "p_feasible": 0.6527537998616157,
+      "feasible_shots": 670,
+      "source": "sample",
+      "chosen": [
+        1,
+        3,
+        6
+      ],
+      "fill": 1.8181818181818183,
+      "exact_fill": 1.8181818181818183
+    },
+    {
+      "host": 0,
+      "k": 2,
+      "nfev": 44,
+      "shots": 1024,
+      "point": [
+        0.7416158810602098,
+        2.224448019193497
+      ],
+      "optimizer_stop": {
+        "status": 0,
+        "success": true,
+        "message": "Return from COBYLA because the trust region radius reaches its lower bound.",
+        "nfev": 44
+      },
+      "expected_energy": -1.1025693912947345,
+      "first_energy": 1.1293857967155887,
+      "p_feasible": 0.8525755160135731,
+      "feasible_shots": 878,
+      "source": "sample",
+      "chosen": [
+        5,
+        7
+      ],
+      "fill": 1.2323232323232323,
+      "exact_fill": 1.2323232323232323
+    }
+  ],
+  "outcome": "PLACED",
+  "time_s": 0.18885679999993954,
+  "attempt": 1
+}

@@ -1,0 +1,116 @@
+{
+  "benchmark": "v1",
+  "case": "L4_0.75_pos_2260043",
+  "method": "qaoa",
+  "p": 1,
+  "seed": 2,
+  "shots": 1024,
+  "status": "done",
+  "placement": [
+    3,
+    2,
+    2,
+    3,
+    3,
+    3,
+    1,
+    2,
+    1,
+    1
+  ],
+  "hosts": 3,
+  "unplaced": [],
+  "fallbacks": 0,
+  "nfev": 147,
+  "total_shots": 3072,
+  "steps": [
+    {
+      "host": 2,
+      "k": 10,
+      "nfev": 46,
+      "shots": 1024,
+      "point": [
+        1.5855705940818017,
+        1.7777657639210338
+      ],
+      "optimizer_stop": {
+        "status": 0,
+        "success": true,
+        "message": "Return from COBYLA because the trust region radius reaches its lower bound.",
+        "nfev": 46
+      },
+      "expected_energy": -0.0018050789789518795,
+      "first_energy": 3.308681608256965,
+      "p_feasible": 0.19496178723959012,
+      "feasible_shots": 211,
+      "source": "sample",
+      "chosen": [
+        1,
+        2,
+        7
+      ],
+      "fill": 2.0,
+      "exact_fill": 2.0
+    },
+    {
+      "host": 3,
+      "k": 7,
+      "nfev": 47,
+      "shots": 1024,
+      "point": [
+        1.3104921634314195,
+        0.3111824057996272
+      ],
+      "optimizer_stop": {
+        "status": 0,
+        "success": true,
+        "message": "Return from COBYLA because the trust region radius reaches its lower bound.",
+        "nfev": 47
+      },
+      "expected_energy": -1.074569421271196,
+      "first_energy": 2.038902765960726,
+      "p_feasible": 0.669793280048851,
+      "feasible_shots": 703,
+      "source": "sample",
+      "chosen": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "fill": 1.9,
+      "exact_fill": 1.9
+    },
+    {
+      "host": 1,
+      "k": 3,
+      "nfev": 54,
+      "shots": 1024,
+      "point": [
+        2.4740743024007594,
+        3.0450706474555793
+      ],
+      "optimizer_stop": {
+        "status": 0,
+        "success": true,
+        "message": "Return from COBYLA because the trust region radius reaches its lower bound.",
+        "nfev": 54
+      },
+      "expected_energy": -0.4419664145057044,
+      "first_energy": 1.0927029283343435,
+      "p_feasible": 0.9769931179394171,
+      "feasible_shots": 1004,
+      "source": "sample",
+      "chosen": [
+        6,
+        8,
+        9
+      ],
+      "fill": 1.888888888888889,
+      "exact_fill": 1.888888888888889
+    }
+  ],
+  "outcome": "PLACED",
+  "time_s": 0.11696350000056555,
+  "attempt": 1
+}

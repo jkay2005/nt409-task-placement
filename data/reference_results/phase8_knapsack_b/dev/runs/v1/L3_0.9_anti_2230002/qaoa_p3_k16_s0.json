@@ -1,0 +1,154 @@
+{
+  "benchmark": "v1",
+  "case": "L3_0.9_anti_2230002",
+  "method": "qaoa",
+  "p": 3,
+  "seed": 0,
+  "shots": 16,
+  "status": "done",
+  "placement": [
+    3,
+    3,
+    1,
+    2,
+    -1,
+    -1,
+    1,
+    0
+  ],
+  "hosts": null,
+  "unplaced": [
+    4,
+    5
+  ],
+  "fallbacks": 0,
+  "nfev": 800,
+  "total_shots": 64,
+  "steps": [
+    {
+      "host": 1,
+      "k": 8,
+      "nfev": 200,
+      "shots": 16,
+      "point": [
+        0.32208082825077206,
+        1.2216208623543077,
+        0.5881752127961696,
+        0.8066894592254379,
+        1.7140012156623645,
+        0.47871275297223403
+      ],
+      "optimizer_stop": {
+        "status": 3,
+        "success": false,
+        "message": "Return from COBYLA because the objective function has been evaluated MAXFUN times.",
+        "nfev": 200
+      },
+      "expected_energy": -1.2687601662602612,
+      "first_energy": 2.777452043088088,
+      "p_feasible": 0.22682316792398938,
+      "feasible_shots": 1,
+      "source": "sample",
+      "chosen": [
+        2,
+        6
+      ],
+      "fill": 1.5454545454545454,
+      "exact_fill": 1.7424242424242422
+    },
+    {
+      "host": 2,
+      "k": 6,
+      "nfev": 200,
+      "shots": 16,
+      "point": [
+        -0.6819933383334716,
+        2.3783551684256037,
+        -0.3195288849463734,
+        0.06697763197753594,
+        0.14709229953153732,
+        0.46055807905241153
+      ],
+      "optimizer_stop": {
+        "status": 3,
+        "success": false,
+        "message": "Return from COBYLA because the objective function has been evaluated MAXFUN times.",
+        "nfev": 200
+      },
+      "expected_energy": -1.6150753187832279,
+      "first_energy": 1.0256262309174784,
+      "p_feasible": 0.11323166680651381,
+      "feasible_shots": 4,
+      "source": "sample",
+      "chosen": [
+        3
+      ],
+      "fill": 1.0555555555555556,
+      "exact_fill": 1.0555555555555556
+    },
+    {
+      "host": 3,
+      "k": 5,
+      "nfev": 200,
+      "shots": 16,
+      "point": [
+        1.1449994158966061,
+        1.3516686688889457,
+        0.41310466181366756,
+        0.7107629698457072,
+        0.9253387808983633,
+        0.46872117016775555
+      ],
+      "optimizer_stop": {
+        "status": 3,
+        "success": false,
+        "message": "Return from COBYLA because the objective function has been evaluated MAXFUN times.",
+        "nfev": 200
+      },
+      "expected_energy": -1.298631543086631,
+      "first_energy": 1.565559211433313,
+      "p_feasible": 0.2858086066300804,
+      "feasible_shots": 5,
+      "source": "sample",
+      "chosen": [
+        0,
+        1
+      ],
+      "fill": 1.9090909090909092,
+      "exact_fill": 1.9090909090909092
+    },
+    {
+      "host": 0,
+      "k": 3,
+      "nfev": 200,
+      "shots": 16,
+      "point": [
+        1.7056650659527701,
+        1.4486227827908782,
+        0.5108339094761647,
+        1.9048468990353762,
+        0.43942986437300247,
+        0.8475443586540966
+      ],
+      "optimizer_stop": {
+        "status": 3,
+        "success": false,
+        "message": "Return from COBYLA because the objective function has been evaluated MAXFUN times.",
+        "nfev": 200
+      },
+      "expected_energy": -1.5357842245052211,
+      "first_energy": 0.8225794436190857,
+      "p_feasible": 0.10644250644893277,
+      "feasible_shots": 1,
+      "source": "sample",
+      "chosen": [
+        7
+      ],
+      "fill": 0.8585858585858586,
+      "exact_fill": 1.0707070707070707
+    }
+  ],
+  "outcome": "NOT_PLACED",
+  "time_s": 0.7547837999995863,
+  "attempt": 1
+}

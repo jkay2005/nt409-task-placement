@@ -1,0 +1,106 @@
+{
+  "benchmark": "v2",
+  "case": "M4_0.6_anti_6040001",
+  "method": "qaoa",
+  "p": 1,
+  "seed": 1,
+  "shots": 1024,
+  "status": "done",
+  "placement": [
+    0,
+    0,
+    2,
+    1,
+    2
+  ],
+  "hosts": 3,
+  "unplaced": [],
+  "fallbacks": 0,
+  "nfev": 113,
+  "total_shots": 3072,
+  "steps": [
+    {
+      "host": 0,
+      "k": 5,
+      "nfev": 32,
+      "shots": 1024,
+      "point": [
+        1.826713163693538,
+        -0.23063315333802908
+      ],
+      "optimizer_stop": {
+        "status": 0,
+        "success": true,
+        "message": "Return from COBYLA because the trust region radius reaches its lower bound.",
+        "nfev": 32
+      },
+      "expected_energy": -1.4201024341014465,
+      "first_energy": 1.8357063456289393,
+      "p_feasible": 0.2627118112388098,
+      "feasible_shots": 280,
+      "source": "sample",
+      "chosen": [
+        0,
+        1
+      ],
+      "fill": 1.8333333333333335,
+      "exact_fill": 1.8333333333333335
+    },
+    {
+      "host": 2,
+      "k": 3,
+      "nfev": 41,
+      "shots": 1024,
+      "point": [
+        1.1258629261195654,
+        2.0817099527104146
+      ],
+      "optimizer_stop": {
+        "status": 0,
+        "success": true,
+        "message": "Return from COBYLA because the trust region radius reaches its lower bound.",
+        "nfev": 41
+      },
+      "expected_energy": -1.0394902625876263,
+      "first_energy": 1.008803544856641,
+      "p_feasible": 0.22725737254672806,
+      "feasible_shots": 242,
+      "source": "sample",
+      "chosen": [
+        2,
+        4
+      ],
+      "fill": 1.8166666666666667,
+      "exact_fill": 1.8166666666666667
+    },
+    {
+      "host": 1,
+      "k": 1,
+      "nfev": 40,
+      "shots": 1024,
+      "point": [
+        0.7853627299168701,
+        2.3561869842595864
+      ],
+      "optimizer_stop": {
+        "status": 0,
+        "success": true,
+        "message": "Return from COBYLA because the trust region radius reaches its lower bound.",
+        "nfev": 40
+      },
+      "expected_energy": -0.999999997376259,
+      "first_energy": 0.5564267729471538,
+      "p_feasible": 0.9999999986881296,
+      "feasible_shots": 1024,
+      "source": "sample",
+      "chosen": [
+        3
+      ],
+      "fill": 0.9722222222222223,
+      "exact_fill": 0.9722222222222223
+    }
+  ],
+  "outcome": "PLACED",
+  "time_s": 0.07243250000010448,
+  "attempt": 1
+}
