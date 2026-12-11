@@ -87,6 +87,39 @@ Mỗi hình dưới đây là PNG; SVG cùng tên có trong các thư mục hi�
 | `figures/legacy_restyled/three_families.png` | N30, so ba họ phương pháp; cột tỉ lệ tối ưu theo nhóm khó, màu theo phương pháp. | 8: “So các họ trên cùng tập của hình.” | Không suy ra hơn thua trên bộ hard N31. |
 | `figures/legacy_restyled/tuning.png` | N30, RL tune; ngang là chỉ số cấu hình, dọc là tỉ lệ tối ưu, màu theo agent. | 8: “Cấu hình được sàng lọc trên tune.” | Không gọi điểm tune là điểm test. |
 
+**`figures/legacy_restyled/classical.png`**
+
+![classical.png](figures/legacy_restyled/classical.png)
+
+**`figures/legacy_restyled/heldout.png`**
+
+![heldout.png](figures/legacy_restyled/heldout.png)
+
+**`figures/legacy_restyled/learning.png`**
+
+![learning.png](figures/legacy_restyled/learning.png)
+
+**`figures/legacy_restyled/pilot.png`**
+
+![pilot.png](figures/legacy_restyled/pilot.png)
+
+**`figures/legacy_restyled/qaoa_variants.png`**
+
+![qaoa_variants.png](figures/legacy_restyled/qaoa_variants.png)
+
+**`figures/legacy_restyled/rl_time.png`**
+
+![rl_time.png](figures/legacy_restyled/rl_time.png)
+
+**`figures/legacy_restyled/three_families.png`**
+
+![three_families.png](figures/legacy_restyled/three_families.png)
+
+**`figures/legacy_restyled/tuning.png`**
+
+![tuning.png](figures/legacy_restyled/tuning.png)
+
+
 Nguồn bảng hình cũ: `figures/legacy_restyled/figure_manifest.json` (liệt kê đầu vào từng hình); mã vẽ `experiments/replot_legacy.py`.
 
 ### N31 — sinh bài khó
@@ -98,6 +131,23 @@ Nguồn bảng hình cũ: `figures/legacy_restyled/figure_manifest.json` (liệt
 | `figures/n31/qubits.png` | N31; ngang là cấp, dọc là qubit; màu theo Q-std/Q-DW/Q-DW-UP, đường đỏ là trần protocol. | 4: “Mã hóa quyết định bài nào vừa ngân sách mô phỏng.” | Không hiểu `BLOCKED` là QAOA thua. |
 | `figures/n31/host_comparison.png` | N31; cột chồng theo cấp và FF/BFD; dọc là số bài, màu là tối ưu/gap/không đặt được. | 6: “Heuristic vẫn trượt một số bài.” | Không gộp “không đặt được” vào gap hữu hạn. |
 
+**`figures/n31/achieved_rho.png`**
+
+![achieved_rho.png](figures/n31/achieved_rho.png)
+
+**`figures/n31/trap_rate.png`**
+
+![trap_rate.png](figures/n31/trap_rate.png)
+
+**`figures/n31/qubits.png`**
+
+![qubits.png](figures/n31/qubits.png)
+
+**`figures/n31/host_comparison.png`**
+
+![host_comparison.png](figures/n31/host_comparison.png)
+
+
 Nguồn bảng N31: `figures/n31/figure_manifest.json`, `N31_VALIDATION.md`; mã vẽ `experiments/hard/figures.py`.
 
 ### N32 — encoding
@@ -107,6 +157,19 @@ Nguồn bảng N31: `figures/n31/figure_manifest.json`, `N31_VALIDATION.md`; mã
 | `figures/n32/qubits.png` | N32; ngang là cấp, dọc là qubit; màu theo encoding, đường ngân sách qubit. | 4: “Q-DW-UP gọn hơn trên bộ này.” | Không suy ra ít qubit thì tự động giải tốt. |
 | `figures/n32/ground_outcomes.png` | N32; cột chồng theo cấp/nhóm bẫy, dọc là số bài; màu là loại cực tiểu đúng/sai. | 3: “Cực tiểu năng lượng có thể là placement sai.” | Không gọi penalty đã bảo đảm nghiệm đúng. |
 | `figures/n32/uniform_opt.png` | N32; ngang là cấp, dọc log là xác suất lấy mẫu đều trúng tối ưu; màu theo phân phối/nhóm. | 9: “Cần baseline lấy mẫu trên đúng miền.” | Không coi xác suất một mẫu là tỉ lệ quyết định nhiều shot. |
+
+**`figures/n32/qubits.png`**
+
+![qubits.png](figures/n32/qubits.png)
+
+**`figures/n32/ground_outcomes.png`**
+
+![ground_outcomes.png](figures/n32/ground_outcomes.png)
+
+**`figures/n32/uniform_opt.png`**
+
+![uniform_opt.png](figures/n32/uniform_opt.png)
+
 
 Nguồn bảng N32: `figures/n32/figure_manifest.json`, `N32_VALIDATION.md`; mã vẽ `experiments/hard/figures_n32.py`.
 
@@ -123,6 +186,39 @@ Nguồn bảng N32: `figures/n32/figure_manifest.json`, `N32_VALIDATION.md`; mã
 | `figures/n33/pareto.png` | N33/N33b; ngang log là thời gian giải, vòng rỗng là train; dọc là tỉ lệ tối ưu, màu theo chính sách. | 8: “Nhìn chất lượng cùng chi phí.” | Không so thời gian train như thời gian inference. |
 | `figures/n33/difficulty_heatmap.png` | N33; trục là ρ và tương quan, màu là tỉ lệ tối ưu theo chính sách. | 10: “Hiệu quả phụ thuộc ô bài.” | Không dùng ô nhỏ làm kiểm định xác nhận. |
 
+**`figures/n33/optimal_rate.png`**
+
+![optimal_rate.png](figures/n33/optimal_rate.png)
+
+**`figures/n33/win_tie_loss.png`**
+
+![win_tie_loss.png](figures/n33/win_tie_loss.png)
+
+**`figures/n33/gap_ecdf.png`**
+
+![gap_ecdf.png](figures/n33/gap_ecdf.png)
+
+**`figures/n33/feasibility.png`**
+
+![feasibility.png](figures/n33/feasibility.png)
+
+**`figures/n33/amplification.png`**
+
+![amplification.png](figures/n33/amplification.png)
+
+**`figures/n33/depth.png`**
+
+![depth.png](figures/n33/depth.png)
+
+**`figures/n33/pareto.png`**
+
+![pareto.png](figures/n33/pareto.png)
+
+**`figures/n33/difficulty_heatmap.png`**
+
+![difficulty_heatmap.png](figures/n33/difficulty_heatmap.png)
+
+
 Nguồn bảng N33: `figures/n33/figure_manifest.json`, `N33_VALIDATION.md`, `N33b_VALIDATION.md`; mã vẽ `experiments/hard_report.py`.
 
 ### N33c — sampling và nơi QAOA có thể giúp
@@ -132,6 +228,15 @@ Nguồn bảng N33: `figures/n33/figure_manifest.json`, `N33_VALIDATION.md`, `N3
 | `figures/n33c/sampling_baseline.png` | N33c; ô A ngang là cấp, ô B ngang log là số mẫu K; dọc là tỉ lệ/xác suất quyết định tối ưu, màu theo sampler và QAOA. | 9: “So cùng số mẫu và cùng luật chọn.” | Không coi sampler chính xác là một lần Monte Carlo. |
 | `figures/n33c/where_qaoa_helps.png` | N33c; ô nhiệt theo ρ và tương quan là chênh lệch điểm %, ô C theo ρ/cấp là QAOA trừ p=0; màu phân biệt chênh lệch/cấp. | 10: “Tín hiệu anti và mật độ cao cần kiểm tra trên bài mới.” | Không tuyên bố giả thuyết đã được N33c chứng minh. |
 
+**`figures/n33c/sampling_baseline.png`**
+
+![sampling_baseline.png](figures/n33c/sampling_baseline.png)
+
+**`figures/n33c/where_qaoa_helps.png`**
+
+![where_qaoa_helps.png](figures/n33c/where_qaoa_helps.png)
+
+
 Nguồn bảng N33c: `figures/n33c/figure_manifest.json`, `N33c_VALIDATION.md`; mã vẽ `experiments/sampling_baseline.py`, `experiments/qaoa_where.py`.
 
 ### N34 — khả năng mô phỏng
@@ -140,22 +245,54 @@ Nguồn bảng N33c: `figures/n33c/figure_manifest.json`, `N33c_VALIDATION.md`; 
 |---|---|---|---|
 | `figures/n34/tractability.png` | N34; ngang là qubit, dọc log là MiB và giây/lần đánh giá; màu/ký hiệu phân biệt statevector lý thuyết, RSS đo và p. | 13: “L3 vượt guard đã đặt.” | Không gọi guard là giới hạn vật lý chung. |
 
+**`figures/n34/tractability.png`**
+
+![tractability.png](figures/n34/tractability.png)
+
+
 Nguồn bảng N34: `figures/n34/figure_manifest.json`, `N34_VALIDATION.md`; mã vẽ `experiments/hard/tractability.py`.
 
 ### N36/N37 — xác nhận và bài lớn
 
 | PNG | Notebook/bước; hình nói gì, đọc trục/màu | Slide; câu nên nói | Không nói |
 |---|---|---|---|
-| `figures/n36/scenario_optimal_rate.png` | N36; ngang là kịch bản cỡ/ρ/tương quan, dọc là tỉ lệ tối ưu; màu theo QAOA, FF/BFD, p=0, RL và random. | 11: “Kết quả thay đổi mạnh giữa kịch bản.” | Không coi mỗi ô ít bài là kiểm định riêng. |
-| `figures/n36/hypotheses.png` | N36; ngang là số bài, dọc là H1–H4; xanh thắng, xám hòa, đỏ thua; p và trạng thái ghi bên cạnh. | 11: “Chỉ H3 đạt kiểm định đã khóa.” | Không đổi dấu/đuôi kiểm định sau khi xem số. |
-| `figures/n36/heatmap_vs_classic.png` | N36; dọc là cỡ bài, ngang là ρ/tương quan; màu PuOr quanh 0 là QAOA trừ FF/BFD hoặc p=0. | 11: “Có ô QAOA thua rõ đối chứng.” | Không chọn ô đẹp thay cho kết quả H1–H4. |
-| `figures/n36/transfer_vs_cobyla.png` | N36; ngang là cỡ bài và p, dọc là tỉ lệ tối ưu; màu so góc chuyển với COBYLA. | 12: “Góc chuyển không thay được kiểm tra trên bài đích.” | Không gọi góc chuyển là tối ưu lại. |
-| `figures/n36/resources.png` | N36/N37; ngang là qubit, dọc log là thời gian/RSS; màu và đường theo mode/p, vạch đỏ là ngân sách RAM. | 13: “Chi phí tăng khi lên bài lớn.” | Không so trực tiếp với thời gian phần cứng lượng tử. |
-| `figures/n36/n37_large.png` | N37; hai ô L3/L4, dọc là tỉ lệ tối ưu, màu theo họ phương pháp; C=COBYLA, T=góc chuyển. | 12: “Ở L4, QAOA thấp hơn rõ FF/BFD và RL.” | L4 p2 không chạy; không suy ra xu hướng theo p ở L4. |
-
+| `figures/n37/scenario_optimal_rate.png` | N36; ngang là kịch bản cỡ/ρ/tương quan, dọc là tỉ lệ tối ưu; màu theo QAOA, FF/BFD, p=0, RL và random. | 11: “Kết quả thay đổi mạnh giữa kịch bản.” | Không coi mỗi ô ít bài là kiểm định riêng. |
+| `figures/n37/hypotheses.png` | N36; ngang là số bài, dọc là H1–H4; xanh thắng, xám hòa, đỏ thua; p và trạng thái ghi bên cạnh. | 11: “Chỉ H3 đạt kiểm định đã khóa.” | Không đổi dấu/đuôi kiểm định sau khi xem số. |
+| `figures/n37/heatmap_vs_classic.png` | N36; dọc là cỡ bài, ngang là ρ/tương quan; màu PuOr quanh 0 là QAOA trừ FF/BFD hoặc p=0. | 11: “Có ô QAOA thua rõ đối chứng.” | Không chọn ô đẹp thay cho kết quả H1–H4. |
+| `figures/n37/transfer_vs_cobyla.png` | N36; ngang là cỡ bài và p, dọc là tỉ lệ tối ưu; màu so góc chuyển với COBYLA. | 12: “Góc chuyển không thay được kiểm tra trên bài đích.” | Không gọi góc chuyển là tối ưu lại. |
+| `figures/n37/resources.png` | N36/N37; ngang là qubit, dọc log là thời gian/RSS; màu và đường theo mode/p, vạch đỏ là ngân sách RAM. | 13: “Chi phí tăng khi lên bài lớn.” | Không so trực tiếp với thời gian phần cứng lượng tử. |
+| `figures/n37/n37_large.png` | N37; hai ô L3/L4, dọc là tỉ lệ tối ưu, màu theo họ phương pháp; C=COBYLA, T=góc chuyển. | 12: “Ở L4, QAOA thấp hơn rõ FF/BFD và RL.” | L4 p2 không chạy; không suy ra xu hướng theo p ở L4. |
 | `figures/n37/diagnose_4host.png` | Chẩn đoán; mỗi nhóm cỡ/p là một cột, chia OK / E (encoding) / S (lấy mẫu); kèm tỉ lệ O và khuếch đại. | 14: “Ở 4 host, đa số lần trượt là do lấy mẫu, không phải encoding.” | Không nói encoding không có lỗi: E vẫn chiếm 17,4% run trượt. |
 
-Các hình trên dùng bản cuối trong `figures/n37/` (cùng tên file); bản tạm trong `figures/n36/` giữ nguyên. Hash hình cuối nằm trong `manifest.json` của `n36_report/run_20261210T225426028098Z/` và `n36_report/diagnose_20261211T001702494071Z/`. Nguồn số: `N36_VALIDATION.md`, `N37_VALIDATION.md`; mã vẽ `experiments/hard2_report.py`, `experiments/hard2_diagnose.py`.
+**`figures/n37/scenario_optimal_rate.png`**
+
+![scenario_optimal_rate.png](figures/n37/scenario_optimal_rate.png)
+
+**`figures/n37/hypotheses.png`**
+
+![hypotheses.png](figures/n37/hypotheses.png)
+
+**`figures/n37/heatmap_vs_classic.png`**
+
+![heatmap_vs_classic.png](figures/n37/heatmap_vs_classic.png)
+
+**`figures/n37/transfer_vs_cobyla.png`**
+
+![transfer_vs_cobyla.png](figures/n37/transfer_vs_cobyla.png)
+
+**`figures/n37/resources.png`**
+
+![resources.png](figures/n37/resources.png)
+
+**`figures/n37/n37_large.png`**
+
+![n37_large.png](figures/n37/n37_large.png)
+
+**`figures/n37/diagnose_4host.png`**
+
+![diagnose_4host.png](figures/n37/diagnose_4host.png)
+
+Bảng và hình trên dùng bản cuối trong `figures/n37/`; bản tạm cùng tên trong `figures/n36/` giữ nguyên. Hash hình cuối nằm trong `manifest.json` của `n36_report/run_20261210T225426028098Z/` và `n36_report/diagnose_20261211T001702494071Z/`. Nguồn số: `N36_VALIDATION.md`, `N37_VALIDATION.md`; mã vẽ `experiments/hard2_report.py`, `experiments/hard2_diagnose.py`.
 
 ## 5. Bảng số chính và nguồn
 
