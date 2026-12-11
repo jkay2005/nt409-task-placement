@@ -105,6 +105,8 @@ Mô tả: B2-exact so với B1-exact, B2-p0, số `NOT_PLACED`, ngân sách.
 
 Mã: `experiments/knapsack_b2/` (import từ `experiments/knapsack_b`, không sửa nó). Kết quả: `data/reference_results/phase8_knapsack_b2/`.
 
+Trạng thái B2 (2026-12-11): xong. Dev chọn `retry`; người dùng duyệt; protocol test commit `769ee54`; test chạy một lần. H1–H3 đạt; B2-QAOA 94,8%, B2-exact 96,9%. Chi tiết: `B2_README_FIRST.md`, `B2_VALIDATION.md`. Việc mở: lệch năng lượng QUBO và tiêu chí chọn shot (2 bài), bài thừa host không được thử lại, đối chiếu A với B, lai A+B.
+
 ## 7. Các bước
 
 1. Hỏi và chốt Q1–Q6 với người dùng.

@@ -1,0 +1,73 @@
+{
+  "stage": "test",
+  "variant": "retry",
+  "cases": 96,
+  "counts": {
+    "exact": {
+      "done": 96,
+      "failed": 0,
+      "pending": 0
+    },
+    "p0": {
+      "done": 288,
+      "failed": 0,
+      "pending": 0
+    },
+    "qaoa": {
+      "done": 288,
+      "failed": 0,
+      "pending": 0
+    }
+  },
+  "not_placed": {
+    "exact": 2,
+    "p0": 6,
+    "qaoa": 6
+  },
+  "mean_rate": {
+    "exact": 0.96875,
+    "p0": 0.96875,
+    "qaoa": 0.9479166666666666,
+    "b1_exact": 0.8125,
+    "b1_p0": 0.8125,
+    "b1_qaoa": 0.7916666666666666,
+    "best_ffbfd": 0.5833333333333334,
+    "best_rl": 0.5
+  },
+  "mean_nfev": {
+    "exact": 0.0,
+    "p0": 0.0,
+    "qaoa": 287.375
+  },
+  "mean_attempts": {
+    "exact": 1.28125,
+    "p0": 1.28125,
+    "qaoa": 1.28125
+  },
+  "hypotheses": {
+    "H1": {
+      "wins": 15,
+      "losses": 0,
+      "ties": 81,
+      "p": 3.0517578125e-05,
+      "p_holm": 3.0517578125e-05,
+      "supported": true
+    },
+    "H2": {
+      "wins": 38,
+      "losses": 3,
+      "ties": 55,
+      "p": 5.2395989769138396e-09,
+      "p_holm": 1.0479197953827679e-08,
+      "supported": true
+    },
+    "H3": {
+      "wins": 62,
+      "losses": 3,
+      "ties": 31,
+      "p": 1.2421162189080182e-15,
+      "p_holm": 3.7263486567240545e-15,
+      "supported": true
+    }
+  }
+}

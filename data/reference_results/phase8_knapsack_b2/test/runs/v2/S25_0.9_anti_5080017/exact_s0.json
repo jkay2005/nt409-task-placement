@@ -1,0 +1,284 @@
+{
+  "benchmark": "v2",
+  "case": "S25_0.9_anti_5080017",
+  "variant": "retry",
+  "method": "exact",
+  "p": null,
+  "seed": 0,
+  "shots": 0,
+  "status": "done",
+  "placement": [
+    3,
+    1,
+    2,
+    0,
+    1,
+    0,
+    -1
+  ],
+  "hosts": null,
+  "unplaced": [
+    6
+  ],
+  "fallbacks": 0,
+  "attempts_used": 4,
+  "nfev": 0,
+  "total_shots": 0,
+  "attempts": [
+    {
+      "order": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "unplaced": [
+        6
+      ],
+      "steps": [
+        {
+          "host": 1,
+          "k": 7,
+          "nfev": 0,
+          "shots": 0,
+          "source": "exact",
+          "preferred": false,
+          "chosen": [
+            1,
+            4
+          ],
+          "fill": 1.8333333333333333
+        },
+        {
+          "host": 0,
+          "k": 5,
+          "nfev": 0,
+          "shots": 0,
+          "source": "exact",
+          "preferred": false,
+          "chosen": [
+            0,
+            3
+          ],
+          "fill": 1.9090909090909092
+        },
+        {
+          "host": 2,
+          "k": 3,
+          "nfev": 0,
+          "shots": 0,
+          "source": "exact",
+          "preferred": false,
+          "chosen": [
+            5
+          ],
+          "fill": 1.0888888888888888
+        },
+        {
+          "host": 3,
+          "k": 2,
+          "nfev": 0,
+          "shots": 0,
+          "source": "exact",
+          "preferred": false,
+          "chosen": [
+            2
+          ],
+          "fill": 1.25
+        }
+      ]
+    },
+    {
+      "order": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "unplaced": [
+        3
+      ],
+      "steps": [
+        {
+          "host": 0,
+          "k": 7,
+          "nfev": 0,
+          "shots": 0,
+          "source": "exact",
+          "preferred": false,
+          "chosen": [
+            1,
+            2
+          ],
+          "fill": 2.0
+        },
+        {
+          "host": 2,
+          "k": 5,
+          "nfev": 0,
+          "shots": 0,
+          "source": "exact",
+          "preferred": false,
+          "chosen": [
+            0
+          ],
+          "fill": 1.0888888888888888
+        },
+        {
+          "host": 3,
+          "k": 4,
+          "nfev": 0,
+          "shots": 0,
+          "source": "exact",
+          "preferred": false,
+          "chosen": [
+            4
+          ],
+          "fill": 1.25
+        },
+        {
+          "host": 1,
+          "k": 3,
+          "nfev": 0,
+          "shots": 0,
+          "source": "exact",
+          "preferred": false,
+          "chosen": [
+            5,
+            6
+          ],
+          "fill": 1.8
+        }
+      ]
+    },
+    {
+      "order": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "unplaced": [
+        6
+      ],
+      "steps": [
+        {
+          "host": 2,
+          "k": 7,
+          "nfev": 0,
+          "shots": 0,
+          "source": "exact",
+          "preferred": false,
+          "chosen": [
+            1,
+            3
+          ],
+          "fill": 2.0
+        },
+        {
+          "host": 3,
+          "k": 5,
+          "nfev": 0,
+          "shots": 0,
+          "source": "exact",
+          "preferred": false,
+          "chosen": [
+            0
+          ],
+          "fill": 1.25
+        },
+        {
+          "host": 1,
+          "k": 4,
+          "nfev": 0,
+          "shots": 0,
+          "source": "exact",
+          "preferred": false,
+          "chosen": [
+            4,
+            5
+          ],
+          "fill": 1.8166666666666667
+        },
+        {
+          "host": 0,
+          "k": 2,
+          "nfev": 0,
+          "shots": 0,
+          "source": "exact",
+          "preferred": false,
+          "chosen": [
+            2
+          ],
+          "fill": 1.0303030303030303
+        }
+      ]
+    },
+    {
+      "order": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "unplaced": [
+        6
+      ],
+      "steps": [
+        {
+          "host": 3,
+          "k": 7,
+          "nfev": 0,
+          "shots": 0,
+          "source": "exact",
+          "preferred": false,
+          "chosen": [
+            0
+          ],
+          "fill": 1.25
+        },
+        {
+          "host": 1,
+          "k": 6,
+          "nfev": 0,
+          "shots": 0,
+          "source": "exact",
+          "preferred": false,
+          "chosen": [
+            1,
+            4
+          ],
+          "fill": 1.8333333333333333
+        },
+        {
+          "host": 0,
+          "k": 4,
+          "nfev": 0,
+          "shots": 0,
+          "source": "exact",
+          "preferred": false,
+          "chosen": [
+            3,
+            5
+          ],
+          "fill": 1.9090909090909092
+        },
+        {
+          "host": 2,
+          "k": 2,
+          "nfev": 0,
+          "shots": 0,
+          "source": "exact",
+          "preferred": false,
+          "chosen": [
+            2
+          ],
+          "fill": 1.0444444444444443
+        }
+      ]
+    }
+  ],
+  "outcome": "NOT_PLACED",
+  "time_s": 0.0008843000014167046,
+  "attempt": 1
+}

@@ -1,0 +1,87 @@
+{
+  "benchmark": "v1",
+  "case": "L4_0.6_anti_1250017",
+  "variant": "retry",
+  "method": "exact",
+  "p": null,
+  "seed": 0,
+  "shots": 0,
+  "status": "done",
+  "placement": [
+    0,
+    0,
+    3,
+    3,
+    0,
+    3,
+    3,
+    0,
+    2,
+    0
+  ],
+  "hosts": 3,
+  "unplaced": [],
+  "fallbacks": 0,
+  "attempts_used": 1,
+  "nfev": 0,
+  "total_shots": 0,
+  "attempts": [
+    {
+      "order": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "unplaced": [],
+      "steps": [
+        {
+          "host": 0,
+          "k": 10,
+          "nfev": 0,
+          "shots": 0,
+          "source": "exact",
+          "preferred": false,
+          "chosen": [
+            0,
+            1,
+            4,
+            7,
+            9
+          ],
+          "fill": 2.0
+        },
+        {
+          "host": 3,
+          "k": 5,
+          "nfev": 0,
+          "shots": 0,
+          "source": "exact",
+          "preferred": false,
+          "chosen": [
+            2,
+            3,
+            5,
+            6
+          ],
+          "fill": 1.8333333333333333
+        },
+        {
+          "host": 2,
+          "k": 1,
+          "nfev": 0,
+          "shots": 0,
+          "source": "exact",
+          "preferred": false,
+          "chosen": [
+            8
+          ],
+          "fill": 0.5111111111111111
+        }
+      ]
+    }
+  ],
+  "outcome": "PLACED",
+  "time_s": 0.000606700001299032,
+  "attempt": 1
+}
