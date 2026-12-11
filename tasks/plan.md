@@ -1,4 +1,8 @@
-## Kế hoạch hiện hành — chỉ nhánh A, protocol v1.1 (10/10/2026)
+## Kế hoạch hiện hành — hướng B, knapsack từng host (11/12/2026)
+
+Branch `feat/b-knapsack`. Đọc `tasks/plan_huong_b.md` trước khi làm. File đó có ưu tiên cao hơn mọi phần bên dưới. "Hướng A/B" trong file đó khác với "nhánh A/B/C" của các phần lịch sử bên dưới.
+
+## Kế hoạch lịch sử — chỉ nhánh A, protocol v1.1 (10/10/2026)
 
 Yêu cầu mới nhất của Khiêm: thực hiện A, không triển khai hoặc chờ B/C. Phần
 này có ưu tiên so với các kế hoạch lịch sử bên dưới. Dùng cùng bốn input v1;
