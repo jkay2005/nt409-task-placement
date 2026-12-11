@@ -84,6 +84,27 @@ Giới hạn cần nói từ đầu: lấp tham lam theo từng host không đ�
 
 Bước 1–6 xong. α=4 (dev), người dùng chọn p1/1024 shot, protocol test commit `372f359`, test chạy một lần. H1 không đạt, H2 và H3 đạt. Chi tiết: `B1_README_FIRST.md`, `B1_VALIDATION.md`. Việc mở: giảm tham lam của vòng lặp (17/96 bài `NOT_PLACED`), khớp năng lượng QUBO với tiêu chí chọn shot, đối chiếu A với B, hướng lai A+B.
 
+## 6b. B2 — giảm tham lam của vòng lặp (thiết kế trên dev, chốt 2026-12-11)
+
+Lý do: B1-exact trượt 17/96 bài test (dev 6/88), gần như toàn bài cần đủ 4 host. **Đã xem kết quả test B1 trước khi thiết kế B2**, nên kết quả test B2 là phân tích sau khi xem test, không phải xác nhận độc lập. Mọi lựa chọn của B2 chỉ dùng dev.
+
+Giữ nguyên B1: α=4, p1, 1024 shot, COBYLA, QUBO, thứ tự host, luật fallback. Đổi đúng một thứ, chọn một trong ba biến thể:
+- `lookahead`: trong các shot khả thi không rỗng, ưu tiên shot mà phần task còn lại vẫn "có thể vừa" các host chưa dùng: tổng CPU và tổng RAM còn lại không vượt tổng dung lượng các host chưa dùng, và mỗi task còn lại vừa ít nhất một host chưa dùng. Sau đó mới xét độ lấp.
+- `largest`: ưu tiên shot có chứa task còn lại lớn nhất (`cpu/max_cpu + ram/max_ram` của bài) nếu task đó vừa host đang lấp. Sau đó mới xét độ lấp.
+- `retry`: giữ luật B1; nếu kết thúc `NOT_PLACED` thì chạy lại với thứ tự host xoay vòng (tối đa 4 thứ tự). Ngân sách nfev và shot cộng dồn.
+
+Không dùng FF/BFD, MILP hay duyệt bin packing trong phép nhìn trước.
+
+Luật chọn (khóa trước khi chạy): chạy B-exact cho `base` (B1) và ba biến thể trên 88 bài dev. Chọn biến thể có tỉ lệ đạt MILP cao nhất; hòa thì theo thứ tự `lookahead`, `largest`, `retry`. Nếu không biến thể nào **cao hơn hẳn** `base` trên dev thì dừng B2, không chạy test. Sau đó chạy dev với biến thể đã chọn (exact, p0 1024, QAOA p1 1024, 3 seed) để xác nhận, rồi người dùng duyệt trước khi khóa test.
+
+Giả thuyết test (dấu một phía theo cặp, Holm, α=0,05; B2-QAOA = biến thể đã chọn, p1, 1024 shot, trung bình 3 seed):
+- H1: B2-QAOA > B1-QAOA (đọc từ `phase8_knapsack_b/test/per_case.csv`, cột `qaoa`).
+- H2: B2-QAOA > max(FF, BFD).
+- H3: B2-QAOA > RL tốt nhất.
+Mô tả: B2-exact so với B1-exact, B2-p0, số `NOT_PLACED`, ngân sách.
+
+Mã: `experiments/knapsack_b2/` (import từ `experiments/knapsack_b`, không sửa nó). Kết quả: `data/reference_results/phase8_knapsack_b2/`.
+
 ## 7. Các bước
 
 1. Hỏi và chốt Q1–Q6 với người dùng.

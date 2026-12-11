@@ -1,0 +1,42 @@
+{
+  "stage": "dev",
+  "variant": "retry",
+  "cases": 88,
+  "counts": {
+    "exact": {
+      "done": 88,
+      "failed": 0,
+      "pending": 0
+    },
+    "p0": {
+      "done": 264,
+      "failed": 0,
+      "pending": 0
+    },
+    "qaoa": {
+      "done": 264,
+      "failed": 0,
+      "pending": 0
+    }
+  },
+  "not_placed": {
+    "exact": 0,
+    "p0": 0,
+    "qaoa": 0
+  },
+  "mean_rate": {
+    "exact": 0.9886363636363636,
+    "p0": 0.9886363636363636,
+    "qaoa": 0.9886363636363636
+  },
+  "mean_nfev": {
+    "exact": 0.0,
+    "p0": 0.0,
+    "qaoa": 228.11363636363637
+  },
+  "mean_attempts": {
+    "exact": 1.0909090909090908,
+    "p0": 1.071969696969697,
+    "qaoa": 1.0757575757575757
+  }
+}
