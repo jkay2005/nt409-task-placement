@@ -1,7 +1,7 @@
 """N39c trial: QAOA p2 with transferred angles (no COBYLA on the target case).
 
 Source: the p2 angles COBYLA found on the N38 cases. One point is chosen by mean scaled
-expected energy on the N38 cases (first subset tried at k = LB); no labels. Target: the
+expected energy on the N38 cases (first subset the loop tries); no labels. Target: the
 N39 cases, same search loop, seeds and shots; the only cost on a target is its shots.
 Exploratory: the comparison is not a pre-registered hypothesis.
 """
@@ -41,11 +41,17 @@ def candidates(output=n38.OUTPUT):
     return points
 
 
+def first_subset(case):
+    """The first subset the search loop tries: smallest k >= LB that has a covering subset."""
+    return next(subsets(case, k)[0] for k in range(lower_bound(case), len(case['hosts']) + 1)
+                if subsets(case, k))
+
+
 def choose(points, sources):
     """Lowest mean scaled expected energy over source cases; uses no labels."""
     evaluators = []
     for case in sources:
-        subset = subsets(case, lower_bound(case))[0]
+        subset = first_subset(case)
         evaluators.append(SubsetEvaluator(case, subset, enumerate_subset(case, subset)['energy'], P))
     scores = [float(np.mean([e.expectation(c['point']) for e in evaluators])) for c in points]
     return int(np.argmin(scores)), scores
@@ -80,7 +86,7 @@ def run(output=OUTPUT):
         status='FROZEN', created_utc=datetime.now(timezone.utc).isoformat(), step='N39c (trial)',
         question='QAOA p2 with transferred angles vs p=0 at the same 1024 final shots',
         source='N38 COBYLA p2 points; choose lowest mean scaled expected energy on the N38 cases '
-               '(first subset at k=LB); no labels', target='N39 cases, same search loop, seeds 0..2, 1024 shots',
+               '(first subset the loop tries); no labels', target='N39 cases, same search loop, seeds 0..2, 1024 shots',
         exploratory=True, input_sha256=hashes([n38.OUTPUT / 'protocol.json', n39.OUTPUT / 'protocol.json']),
         source_sha256=hashes(sorted((ROOT / 'experiments/hard6').glob('*.py')))))
     write(output / 'angles.json', dict(candidates=points, scores=scores, chosen=chosen, point=point,

@@ -40,6 +40,17 @@ class TransferTest(unittest.TestCase):
         expected = SubsetEvaluator(c, subset, d['energy'], 2).probabilities(point)
         self.assertAlmostEqual(outcome['attempts'][0]['p_feasible'], float(expected @ d['feasible']), places=12)
 
+    def test_first_subset_skips_empty_lower_bound(self):
+        # LB=2 per resource (CPU from h0+h1, RAM from h2+h3) but no 2-host subset covers both.
+        c = {'schema_version': 1, 'objective': 'min_active_hosts', 'instance_id': 'x',
+             'tasks': [{'id': 't0', 'cpu': 9, 'ram': 9}],
+             'hosts': [{'id': 'h0', 'cpu': 9, 'ram': 1}, {'id': 'h1', 'cpu': 9, 'ram': 1},
+                       {'id': 'h2', 'cpu': 1, 'ram': 9}, {'id': 'h3', 'cpu': 1, 'ram': 9}]}
+        c['tasks'] = [{'id': 't0', 'cpu': 15, 'ram': 15}]
+        self.assertEqual(transfer.lower_bound(c), 2)
+        self.assertEqual(transfer.subsets(c, 2), [])
+        self.assertEqual(len(transfer.first_subset(c)), 4)
+
     def test_selection_reads_no_labels(self):
         for function in (transfer.choose, transfer.candidates, transfer.solve_fixed):
             self.assertNotIn('labels.json', inspect.getsource(function))
