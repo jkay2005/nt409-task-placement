@@ -1,0 +1,167 @@
+{
+  "status": "FROZEN",
+  "created_utc": "2026-12-12T04:08:46.908925+00:00",
+  "step": "N40",
+  "generator": "n31_v2",
+  "per_cell": {
+    "S25": 18,
+    "L3H": 18,
+    "L3": 12,
+    "L4": 12
+  },
+  "seed_start": 40000000,
+  "cell_seed_stride": 10000,
+  "acceptance": "N31 diversity rule, not identical to any v1/v2/v3 case, MILP optimal within 30 s",
+  "counts": {
+    "S25_0.9_anti": {
+      "accepted": 18,
+      "first_seed": 40000000,
+      "rejected": {
+        "infeasible": 74,
+        "diversity": 16
+      }
+    },
+    "S25_0.9_pos": {
+      "accepted": 18,
+      "first_seed": 40010000,
+      "rejected": {
+        "diversity": 6,
+        "infeasible": 12
+      }
+    },
+    "S25_0.95_anti": {
+      "accepted": 18,
+      "first_seed": 40020000,
+      "rejected": {
+        "infeasible": 3861,
+        "diversity": 462
+      }
+    },
+    "S25_0.95_pos": {
+      "accepted": 18,
+      "first_seed": 40030000,
+      "rejected": {
+        "infeasible": 45,
+        "diversity": 23
+      }
+    },
+    "L3H_0.9_anti": {
+      "accepted": 18,
+      "first_seed": 40040000,
+      "rejected": {
+        "infeasible": 3
+      }
+    },
+    "L3H_0.9_pos": {
+      "accepted": 18,
+      "first_seed": 40050000,
+      "rejected": {
+        "diversity": 6,
+        "infeasible": 3
+      }
+    },
+    "L3H_0.95_anti": {
+      "accepted": 18,
+      "first_seed": 40060000,
+      "rejected": {
+        "infeasible": 22,
+        "diversity": 1
+      }
+    },
+    "L3H_0.95_pos": {
+      "accepted": 18,
+      "first_seed": 40070000,
+      "rejected": {
+        "infeasible": 25,
+        "diversity": 3
+      }
+    },
+    "L3_0.6_anti": {
+      "accepted": 12,
+      "first_seed": 40080000,
+      "rejected": {
+        "diversity": 2
+      }
+    },
+    "L3_0.6_pos": {
+      "accepted": 12,
+      "first_seed": 40090000,
+      "rejected": {
+        "diversity": 6
+      }
+    },
+    "L3_0.75_anti": {
+      "accepted": 12,
+      "first_seed": 40100000,
+      "rejected": {
+        "diversity": 2
+      }
+    },
+    "L3_0.75_pos": {
+      "accepted": 12,
+      "first_seed": 40110000,
+      "rejected": {
+        "diversity": 2
+      }
+    },
+    "L3_0.9_anti": {
+      "accepted": 12,
+      "first_seed": 40120000,
+      "rejected": {
+        "infeasible": 7,
+        "diversity": 1
+      }
+    },
+    "L3_0.9_pos": {
+      "accepted": 12,
+      "first_seed": 40130000,
+      "rejected": {
+        "infeasible": 4
+      }
+    },
+    "L4_0.6_anti": {
+      "accepted": 12,
+      "first_seed": 40140000,
+      "rejected": {
+        "diversity": 120
+      }
+    },
+    "L4_0.6_pos": {
+      "accepted": 12,
+      "first_seed": 40150000,
+      "rejected": {
+        "diversity": 318
+      }
+    },
+    "L4_0.75_anti": {
+      "accepted": 12,
+      "first_seed": 40160000,
+      "rejected": {
+        "diversity": 17
+      }
+    },
+    "L4_0.75_pos": {
+      "accepted": 12,
+      "first_seed": 40170000,
+      "rejected": {
+        "diversity": 30
+      }
+    },
+    "L4_0.9_anti": {
+      "accepted": 12,
+      "first_seed": 40180000,
+      "rejected": {
+        "diversity": 21,
+        "infeasible": 8
+      }
+    },
+    "L4_0.9_pos": {
+      "accepted": 12,
+      "first_seed": 40190000,
+      "rejected": {
+        "diversity": 13
+      }
+    }
+  },
+  "runtime_seconds": 24.561590900000738
+}
