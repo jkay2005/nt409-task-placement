@@ -1,0 +1,38 @@
+{
+  "H1": {
+    "n": 288,
+    "win": 81,
+    "tie": 182,
+    "loss": 25,
+    "ours_mean": 0.7013888888888888,
+    "theirs_mean": 0.6087962962962963,
+    "p": 2.2396872587839113e-08,
+    "passed": true,
+    "statement": "QAOA p2 with the one transferred angle > p=0 sampler, same loop and shots per subset",
+    "confirmed": true
+  },
+  "H2": {
+    "n": 288,
+    "win": 96,
+    "tie": 163,
+    "loss": 29,
+    "ours_mean": 0.7013888888888888,
+    "theirs_mean": 0.5555555555555556,
+    "p": 7.146382035890132e-10,
+    "passed": true,
+    "statement": "QAOA p2 with the one transferred angle > max(FF, BFD)",
+    "confirmed": true
+  },
+  "H3": {
+    "n": 288,
+    "win": 123,
+    "tie": 149,
+    "loss": 16,
+    "ours_mean": 0.7013888888888888,
+    "theirs_mean": 0.4976851851851851,
+    "p": 6.224387326880439e-22,
+    "passed": true,
+    "statement": "QAOA p2 with the one transferred angle > best RL per case: max(DQN, PPO mean over seeds 70-72)",
+    "confirmed": true
+  }
+}

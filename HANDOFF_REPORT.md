@@ -1,6 +1,6 @@
-# Bàn giao báo cáo NT409 (cập nhật 2026-12-11, thêm N38/N39)
+# Bàn giao báo cáo NT409 (cập nhật 2026-12-12, thêm N38–N40)
 
-**Cập nhật N38/N39 (branch `feat/n38-decision-k`, tách từ `rl_followup`).** Hai bước mới đổi cách đặt bài toán cho QAOA thành bài toán quyết định "vừa k host?". Kết quả của hai bước nằm ở mục 2, phần cuối, và đổi thông điệp kết luận ở slide 15–17. Mọi số N31–N37 bên dưới giữ nguyên.
+**Cập nhật N38/N39 (branch `feat/n38-decision-k`, tách từ `rl_followup`).** Hai bước mới đổi cách đặt bài toán cho QAOA thành bài toán quyết định "vừa k host?". Kết quả của hai bước nằm ở mục 2, phần cuối, và đổi thông điệp kết luận ở slide 15–20. N40 xác nhận kết quả góc chuyển bằng giả thuyết khóa trước. Mọi số N31–N37 bên dưới giữ nguyên.
 
 Tài liệu này chốt cách kể và số liệu cuối. Mọi lượt N37 L4 COBYLA p1 và seed bổ sung N37b (L3 p1/p2 seed 1–2, L4 p1 seed 1) đã chạy xong, không có lượt pending hay failed. Run báo cáo cuối: `data/reference_results/phase7_hard/n36_report/run_20261210T225426028098Z/`; hình cuối trong `figures/n37/`. Run và hình tạm ngày 2026-12-09 (`run_20261209T021504921080Z`, `figures/n36/`) được giữ nguyên để truy vết. Nguồn trạng thái: `N37_VALIDATION.md`, `tasks/overnight_logs_n37b/chain.log`.
 
@@ -75,6 +75,16 @@ H1 thay đổi hai thứ cùng lúc: cách đặt bài toán và luật nhận n
 
 **N39c (thử nghiệm) — góc chuyển.** Một bộ góc p2 được chọn từ các góc COBYLA của N38 theo năng lượng trung bình, không dùng nhãn. Bộ góc này được dùng cố định trên 96 bài N39, không huấn luyện trên bài đích, nên chi phí trên bài đích chỉ là 1024 shot, bằng p=0. Kết quả: 69,8% so với p=0 61,5% (25/62/9, p = 0,0045, mô tả) và COBYLA 71,5% (13/69/14). Khuếch đại xác suất shot khả thi có trung vị ×1,93. Đây là hiệu quả mẫu khoảng ×2, chưa khóa giả thuyết, và nguồn với đích cùng một họ bài. Nguồn: `N39c_VALIDATION.md`, `data/reference_results/phase8_decision/n39c_transfer/`.
 
+**N40 — xác nhận góc chuyển.** Giả thuyết được khóa trước, dùng đúng bộ góc của N39c trên 288 bài 4 host mới (`nt409_hard_v4`). Cả ba giả thuyết đều đạt:
+
+| So với | Góc chuyển / đối chứng | Thắng/hòa/thua | p |
+|---|---:|---:|---:|
+| H1: p=0, cùng vòng lặp và số shot | 70,1% / 60,9% | 81/182/25 | 2,2e-8 |
+| H2: FF/BFD tốt nhất | 70,1% / 55,6% | 96/163/29 | 7,1e-10 |
+| H3: RL tốt nhất | 70,1% / 49,8% | 123/149/16 | 6,2e-22 |
+
+Khuếch đại trung vị ×1,94; p=0 cần khoảng 1.815 shot để bằng góc chuyển với 1.024 shot. Chi phí chọn góc chỉ trả một lần, nhưng ở S = 100 phải dùng lại cho khoảng 3.400 bài mới hoàn vốn so với p=0. Khuếch đại không tăng theo cỡ bài: ở k = 4, nó là ×1,8 với 7–8 task và ×1,43 với 10 task (mô tả). Nguồn: `N40_VALIDATION.md`, `data/reference_results/phase8_decision/n40_transfer/`.
+
 ## 3. Mạch trình bày đề xuất
 
 Mỗi dòng là một slide; giữ lời nói ở cột thông điệp, dùng hình để chỉ vào bằng chứng. Đường dẫn hình đối chiếu qua `figures/*/figure_manifest.json`.
@@ -99,7 +109,8 @@ Mỗi dòng là một slide; giữ lời nói ở cột thông điệp, dùng h�
 | 16 | N39: xác nhận trên bài mới | p2 khóa trước: hơn p=0, FF/BFD và RL trên 96 bài mới. | Bảng N39 ở mục 2 (chưa có hình). |
 | 17 | Cân ngân sách (N39b) | QAOA p2 tương đương p=0 với gấp đôi shot; tính cả chi phí COBYLA thì p=0 thắng. | Bảng N39b ở mục 2. |
 | 18 | Góc chuyển (N39c, thử nghiệm) | Không huấn luyện trên bài đích mà vẫn hơn p=0 ở cùng 1024 shot, gần bằng COBYLA. | Bảng N39c ở mục 2. |
-| 19 | Kết luận và việc tiếp theo | Không có lợi thế lượng tử. Cách đặt bài toán quyết định giúp mọi bộ lấy mẫu. QAOA p2 khuếch đại khoảng ×2; với góc chuyển, mức này đạt được ở cùng chi phí trên bài đích. Câu hỏi mở: khuếch đại có tăng theo cỡ bài không; hướng B (phân rã knapsack). | Không cần hình. |
+| 19 | Xác nhận góc chuyển (N40) | Khóa giả thuyết trước, 288 bài mới: hơn p=0 ở cùng số shot (70,1% / 60,9%, p = 2,2e-8). | Bảng N40 ở mục 2. |
+| 20 | Kết luận và việc tiếp theo | Không có lợi thế lượng tử. Cách đặt bài toán quyết định giúp mọi bộ lấy mẫu. QAOA p2 khuếch đại khoảng ×2; với góc chuyển, mức này đạt được ở cùng chi phí trên bài đích. N40 chưa thấy khuếch đại tăng theo cỡ bài. Việc tiếp theo: hướng B (phân rã knapsack). | Không cần hình. |
 
 ## 4. Mục lục hình
 
@@ -341,6 +352,7 @@ Bảng và hình trên dùng bản cuối trong `figures/n37/`; bản tạm cùn
 | N39 | 96 bài 4 host mới: p=0 / QAOA p1 / QAOA p2 / FF/BFD / RL | 61,5% / 62,2% / 71,5% / 56,3% / 50,0%; H1, H2, H3 đạt. |
 | N39b | p=0 theo K shot: 1.024 / 2.048 / 16.384; cùng ngân sách S=100 | 61,3% / 71,3% / 95,7%; p=0 cùng ngân sách 97,1%, QAOA p2 thua 15/42/39. |
 | N39c (thử nghiệm) | Góc chuyển / p=0 / COBYLA, cùng 1024 shot cuối | 69,8% / 61,5% / 71,5%; so với p=0 thắng/hòa/thua 25/62/9. |
+| N40 | Góc chuyển / p=0 / FF-BFD / RL, 288 bài mới | 70,1% / 60,9% / 55,6% / 49,8%; so với p=0 thắng/hòa/thua 81/182/25, p = 2,2e-8. |
 
 Nguồn bảng: `N31_VALIDATION.md`, `N32_VALIDATION.md`, `N33_VALIDATION.md`, `N33b_VALIDATION.md`, `N33c_VALIDATION.md`, `N34_VALIDATION.md`, `N36_VALIDATION.md`, `N37_VALIDATION.md`; chi tiết N36/N37 tại `data/reference_results/phase7_hard/n36_report/run_20261210T225426028098Z/summary.json`, `hypotheses.json`, `scenarios.csv`.
 
@@ -383,6 +395,7 @@ Các CLI báo cáo: `python -m experiments.hard_report`, `python -m experiments.
 - Không tuyên bố lợi thế lượng tử, tốc độ lượng tử, hay hơn hẳn FF/BFD/RL. Nguồn kết quả: `N36_VALIDATION.md`, `N37_VALIDATION.md`.
 - N38/N39: Hamiltonian không chứa mục tiêu giảm host; việc giảm host do vòng lặp cổ điển làm. Chỉ riêng p=0 trong vòng lặp đã vượt FF/BFD và RL, nên H2/H3 của N39 so hai quy trình khác chi phí. Quy trình rút ít nhất 1024 mẫu và cần khoảng 241 lần đánh giá COBYLA mỗi bài ở p2, còn FF/BFD chạy một lượt. Đóng góp riêng của QAOA chỉ đọc từ H1 (so với p=0). Nguồn: `N38_VALIDATION.md`, `N39_VALIDATION.md`.
 - N38/N39: mọi lượt trượt là NOT_FOUND, tức không có lời giải nào (N39 p2: 82/288 lượt). Duyệt hết đạt 100% ở cỡ bài này. N38 so với QAOA cũ (H1) đổi cả cách đặt bài toán lẫn luật nhận nghiệm. Nguồn: như trên.
+- N40: nguồn góc và bài đích cùng một bộ sinh, mô phỏng không nhiễu. Nếu tính cả chi phí chọn góc thì trên 288 bài p=0 vẫn thắng. Không gọi đây là lợi thế lượng tử. Nguồn: `N40_VALIDATION.md`.
 - N39 RL dùng policy N33b đã train trên v1, chạy greedy, không train lại. Env `nt409-khiem` được cài thêm `torch==2.15.0+cpu` (cùng bản N33b) để chạy các policy này; các gói của QAOA stack giữ nguyên phiên bản. Nguồn: `N39_README_FIRST.md`.
 
 ## 9. Câu hỏi thường gặp từ hội đồng
@@ -403,7 +416,7 @@ Các CLI báo cáo: `python -m experiments.hard_report`, `python -m experiments.
 
 **Kết luận về 4 host đã chốt chưa?** Đã chốt trong phạm vi đã chạy. L4 COBYLA p1 đủ 24 bài × 2 seed và thua FF/BFD 0/14/10. Chẩn đoán: 82,6% run trượt ở 4 host là lỗi lấy mẫu, 17,4% là lỗi encoding. Đây là so sánh mô tả, không phải giả thuyết khóa trước. Nguồn: `N36_VALIDATION.md`, `N37_VALIDATION.md`.
 
-**N38/N39 có chứng minh QAOA tốt hơn FF/BFD không?** Không theo nghĩa thuật toán cùng chi phí. N39 cho thấy quy trình "vòng lặp quyết định + QAOA p2" đạt tỉ lệ tối ưu cao hơn FF/BFD và RL trên bài mới. Nhưng chính vòng lặp với lấy mẫu ngẫu nhiên đã vượt FF/BFD. Phần QAOA thêm vào là khoảng +10 điểm so với p=0 ở cùng 1024 shot cuối (H1 N39). Khi tính cả chi phí COBYLA, phần này mất: N39b cho thấy p=0 cùng ngân sách đạt 97–100%. Nguồn: `N39_VALIDATION.md`, `N39b_VALIDATION.md`.
+**N38/N39 có chứng minh QAOA tốt hơn FF/BFD không?** Không theo nghĩa thuật toán cùng chi phí. N39 cho thấy quy trình "vòng lặp quyết định + QAOA p2" đạt tỉ lệ tối ưu cao hơn FF/BFD và RL trên bài mới. Nhưng chính vòng lặp với lấy mẫu ngẫu nhiên đã vượt FF/BFD. Phần QAOA thêm vào là khoảng +10 điểm so với p=0 ở cùng 1024 shot cuối (H1 N39). Khi tính cả chi phí COBYLA, phần này mất: N39b cho thấy p=0 cùng ngân sách đạt 97–100%. N40 bỏ COBYLA trên bài đích bằng một bộ góc chung và vẫn hơn p=0 khoảng 9 điểm ở cùng số shot, nhưng chi phí chọn góc chỉ hoàn vốn sau hàng nghìn bài. Nguồn: `N39_VALIDATION.md`, `N39b_VALIDATION.md`, `N40_VALIDATION.md`.
 
 **Đổi cách đặt bài toán có làm mất nghiệm tối ưu không?** Không. Với bộ giải duyệt hết, vòng lặp tăng k từ LB và thử mọi tập k host đủ dung lượng cho đúng số host MILP trên 96/96 bài. Lý do: LB ≤ OPT, bước lọc chỉ bỏ tập không thể chứa nghiệm, và ở k = OPT luôn có ít nhất một tập khả thi. Nguồn: `N38_VALIDATION.md`.
 
@@ -422,6 +435,7 @@ Các CLI báo cáo: `python -m experiments.hard_report`, `python -m experiments.
 | `docs/`, `NEN_CONG_THUC.md`, `N*_README_FIRST.md`, `N*_VALIDATION.md` | Đặc tả, công thức, cách chạy và kết luận kiểm chứng. |
 | `tests/`, `tasks/` | Test, kế hoạch, script hỗ trợ và lịch N37b. |
 | `experiments/hard3/`, `experiments/hard4/` | N38 (vòng lặp quyết định, mô phỏng tập k host) và N39 (bộ bài mới, baseline, campaign xác nhận). |
+| `experiments/hard7/`, `data/benchmarks/nt409_hard_v4/` | N40: xác nhận góc chuyển trên 288 bài mới; kết quả ở `phase8_decision/n40_baselines`, `n40_transfer`. |
 | `data/benchmarks/nt409_hard_v3/`, `data/reference_results/phase8_decision/` | Bộ bài N39 và kết quả N38/N39 (`n38_qaoa`, `n39_baselines`, `n39_qaoa`). |
 
 Nguồn bản đồ: `CLAUDE.md`, các README N31–N37 và `tasks/overnight_n37b_plan.md`.

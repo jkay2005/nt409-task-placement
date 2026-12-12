@@ -1,0 +1,347 @@
+{
+  "status": "done",
+  "exhaustive": {
+    "all": {
+      "found": true,
+      "k": 3,
+      "subset": [
+        0,
+        1,
+        2
+      ],
+      "hosts": 3,
+      "placement": [
+        "h2",
+        "h1",
+        "h2",
+        "h2",
+        "h0",
+        "h2",
+        "h0",
+        "h1",
+        "h0",
+        "h1"
+      ],
+      "attempts": [
+        {
+          "k": 3,
+          "subset": [
+            0,
+            1,
+            2
+          ],
+          "found": true,
+          "code": 22433,
+          "used": 3
+        }
+      ]
+    }
+  },
+  "p0": {
+    "0": {
+      "found": true,
+      "k": 3,
+      "subset": [
+        0,
+        1,
+        2
+      ],
+      "hosts": 3,
+      "placement": [
+        "h1",
+        "h2",
+        "h1",
+        "h1",
+        "h0",
+        "h2",
+        "h0",
+        "h2",
+        "h0",
+        "h1"
+      ],
+      "attempts": [
+        {
+          "k": 3,
+          "subset": [
+            0,
+            1,
+            2
+          ],
+          "found": true,
+          "feasible_shots": 103,
+          "p_feasible": 0.10498060932445935,
+          "code": 24586,
+          "used": 3,
+          "energy": -2.640991225385165
+        }
+      ]
+    },
+    "1": {
+      "found": true,
+      "k": 3,
+      "subset": [
+        0,
+        1,
+        2
+      ],
+      "hosts": 3,
+      "placement": [
+        "h1",
+        "h1",
+        "h2",
+        "h1",
+        "h0",
+        "h1",
+        "h0",
+        "h2",
+        "h0",
+        "h2"
+      ],
+      "attempts": [
+        {
+          "k": 3,
+          "subset": [
+            0,
+            1,
+            2
+          ],
+          "found": true,
+          "feasible_shots": 97,
+          "p_feasible": 0.10498060932445935,
+          "code": 44032,
+          "used": 3,
+          "energy": -2.640991225385165
+        }
+      ]
+    },
+    "2": {
+      "found": true,
+      "k": 3,
+      "subset": [
+        0,
+        1,
+        2
+      ],
+      "hosts": 3,
+      "placement": [
+        "h1",
+        "h2",
+        "h2",
+        "h2",
+        "h0",
+        "h2",
+        "h0",
+        "h1",
+        "h0",
+        "h1"
+      ],
+      "attempts": [
+        {
+          "k": 3,
+          "subset": [
+            0,
+            1,
+            2
+          ],
+          "found": true,
+          "feasible_shots": 116,
+          "p_feasible": 0.10498060932445935,
+          "code": 22435,
+          "used": 3,
+          "energy": -2.765991225385165
+        }
+      ]
+    }
+  },
+  "transfer": {
+    "0": {
+      "found": true,
+      "k": 3,
+      "subset": [
+        0,
+        1,
+        2
+      ],
+      "hosts": 3,
+      "placement": [
+        "h0",
+        "h0",
+        "h1",
+        "h2",
+        "h0",
+        "h2",
+        "h2",
+        "h1",
+        "h1",
+        "h2"
+      ],
+      "attempts": [
+        {
+          "k": 3,
+          "subset": [
+            0,
+            1,
+            2
+          ],
+          "found": true,
+          "feasible_shots": 194,
+          "p_feasible": 0.19691358743853532,
+          "code": 50121,
+          "used": 3,
+          "energy": -2.765991225385165
+        }
+      ]
+    },
+    "1": {
+      "found": true,
+      "k": 3,
+      "subset": [
+        0,
+        1,
+        2
+      ],
+      "hosts": 3,
+      "placement": [
+        "h1",
+        "h2",
+        "h2",
+        "h2",
+        "h0",
+        "h2",
+        "h0",
+        "h1",
+        "h0",
+        "h1"
+      ],
+      "attempts": [
+        {
+          "k": 3,
+          "subset": [
+            0,
+            1,
+            2
+          ],
+          "found": true,
+          "feasible_shots": 223,
+          "p_feasible": 0.19691358743853532,
+          "code": 22435,
+          "used": 3,
+          "energy": -2.765991225385165
+        }
+      ]
+    },
+    "2": {
+      "found": true,
+      "k": 3,
+      "subset": [
+        0,
+        1,
+        2
+      ],
+      "hosts": 3,
+      "placement": [
+        "h0",
+        "h0",
+        "h1",
+        "h2",
+        "h0",
+        "h2",
+        "h2",
+        "h1",
+        "h1",
+        "h2"
+      ],
+      "attempts": [
+        {
+          "k": 3,
+          "subset": [
+            0,
+            1,
+            2
+          ],
+          "found": true,
+          "feasible_shots": 187,
+          "p_feasible": 0.19691358743853532,
+          "code": 50121,
+          "used": 3,
+          "energy": -2.765991225385165
+        }
+      ]
+    }
+  },
+  "diagnostics": [
+    {
+      "k": 3,
+      "subset": [
+        0,
+        1,
+        2
+      ],
+      "states": 59049,
+      "feasible_states": 6199,
+      "ground_feasible": true,
+      "false_minimum": false,
+      "p_feasible_uniform": 0.10498060932445935,
+      "p_feasible_transfer": 0.19691358743853565
+    },
+    {
+      "k": 3,
+      "subset": [
+        0,
+        1,
+        3
+      ],
+      "states": 59049,
+      "feasible_states": 6199,
+      "ground_feasible": true,
+      "false_minimum": false,
+      "p_feasible_uniform": 0.10498060932445935,
+      "p_feasible_transfer": 0.19691358743853565
+    },
+    {
+      "k": 3,
+      "subset": [
+        1,
+        2,
+        3
+      ],
+      "states": 59049,
+      "feasible_states": 8374,
+      "ground_feasible": true,
+      "false_minimum": false,
+      "p_feasible_uniform": 0.14181442530779523,
+      "p_feasible_transfer": 0.3011095315072988
+    },
+    {
+      "k": 3,
+      "subset": [
+        0,
+        2,
+        3
+      ],
+      "states": 59049,
+      "feasible_states": 2802,
+      "ground_feasible": true,
+      "false_minimum": false,
+      "p_feasible_uniform": 0.04745211603922166,
+      "p_feasible_transfer": 0.11194290467992775
+    },
+    {
+      "k": 4,
+      "subset": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "states": 1048576,
+      "feasible_states": 350900,
+      "ground_feasible": true,
+      "false_minimum": false,
+      "p_feasible_uniform": 0.3346443176269531,
+      "p_feasible_transfer": 0.4681314530801967
+    }
+  ],
+  "instance_id": "L4_0.6_pos_40150118",
+  "time_s": 2.3301228000000265
+}
